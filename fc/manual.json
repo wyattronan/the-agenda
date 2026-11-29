@@ -3082,5 +3082,74 @@
   "url": "https://x.com/nathanTbernard",
   "why": "Wyatt request, Nov 28 2026 (Nathan Bernard X post, screenshot supplied by Wyatt); stance unchanged, evidence refreshed",
   "note": "Source: X post by Nathan Bernard (@nathanTbernard), Nov 28, 2026, with photos of King at the protest; screenshot supplied by Wyatt. The words in quotes are Bernard's account of what King told organizers, not a recording. X blocks automated reading, so the post wasn't opened directly, and no news report of the Brunswick protest was found yet. Earlier record: statement endorsing Schumer (Nov 12, 2026); held firm under protest pressure (Portland Press Herald, Nov 23, https://www.pressherald.com/2026/11/23/maine-activists-want-angus-kings-to-oppose-schumer-it-dont-seem-to-be-working/). Weight: self-started (he showed up uninvited), specific (names the vote and the day), and said to a hostile audience, so full weight."
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "ai",
+  "new_stance": "Lean support",
+  "evidence": "Signed the AI chatbot-toy ban S9408A (Ch. 416, Nov 24, 2026) and chatbot safety rules for minors S9051B (Oct 28, 2026), but vetoed an AI accuracy-warning bill on Nov 20, 2026.",
+  "url": "https://www.nysenate.gov/legislation/bills/2025/S9408",
+  "hedge": "Vetoed S934A/A3411B, which would have required generative-AI systems to warn users that outputs may be inaccurate, on Nov 20, 2026, four days before signing the chatbot-toy ban.",
+  "hedge_url": "https://www.nysenate.gov/legislation/bills/2025/S934/amendment/A",
+  "why": "Weekly review, Nov 29 2026 (NY Senate bill records, Nov 20 and Nov 24 2026); Support → Lean support: most recent action sets the stance, softened to a Lean because an earlier action points the other way",
+  "note": "Veto: S934A (same as A3411B), delivered Nov 13, vetoed Nov 20, 2026 (veto memo 10); her stated reason not verified (WAMC page couldn't be opened). Oct 28 signing: https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby"
+ },
+ {
+  "who": "JB Pritzker",
+  "key": "vouchers",
+  "new_stance": "Support",
+  "evidence": "Declined to opt Illinois into Trump's federal tax-credit scholarship (voucher) program: 'we should not siphon money from public schools for private education' (Nov 24, 2026).",
+  "url": "https://www.chalkbeat.org/chicago/2026/11/24/illinois-governor-pritzker-says-no-to-trump-administration-federal-tax-credit-scholarship-program/",
+  "hedge": "Said in Oct 2023 he'd sign an extension of Illinois's Invest in Kids tax-credit scholarship 'in whatever form' lawmakers sent, then opted out of the federal version after his Nov 2026 re-election.",
+  "hedge_url": "https://www.illinoispolicy.org/?p=70980",
+  "why": "Weekly review, Nov 29 2026; stance unchanged, hedge replaced with his Oct 2023 statement (Illinois Policy citing the Chicago Tribune, Oct 20 2023; also Washington Examiner/Center Square, https://www.washingtonexaminer.com/?p=2771178)"
+ },
+ {
+  "who": "Ruben Gallego",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Backed Schumer: when the manager takes you to the World Series, 'you give him another contract' (Nov 11, 2026). Secret-ballot vote set for Dec 1.",
+  "url": "https://www.kjzz.org/politics/2026-11-11/arizonas-sen-gallego-backs-chuck-schumer-for-democrats-senate-leader",
+  "why": "Weekly review, Nov 29 2026 (KJZZ, Nov 11 2026); stance unchanged; quote and date corrected ('him', not 'them'; 'it's time to unify' not in the source; Nov 11, not Nov 10)"
+ },
+ {
+  "who": "Catherine Cortez Masto",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Backed Schumer in a social post: he 'was instrumental in Democrats flipping 8 – soon to be 9' Senate seats (Nov 12, 2026). Secret-ballot vote set for Dec 1.",
+  "url": "https://tennesseelookout.com/2026/11/15/repub/battle-for-us-senate-majority-leader-sets-off-with-van-hollen-uphill-challenge-to-schumer/",
+  "why": "Weekly review, Nov 29 2026 (States Newsroom, Nov 15 2026); stance unchanged; the stored quote ('I will be supporting him as our Democratic leader') wasn't found and is replaced"
+ },
+ {
+  "who": "Jacky Rosen",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Backed Schumer in a social post: he 'did the work to deliver' what will soon be a 56-seat majority (Nov 12, 2026). Secret-ballot vote set for Dec 1.",
+  "url": "https://tennesseelookout.com/2026/11/15/repub/battle-for-us-senate-majority-leader-sets-off-with-van-hollen-uphill-challenge-to-schumer/",
+  "why": "Weekly review, Nov 29 2026 (States Newsroom, Nov 15 2026); stance unchanged; the stored quote ('the experience and the fight') wasn't found and is replaced"
+ },
+ {
+  "who": "Kirsten Gillibrand",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "As DSCC chair, answered Sanders's opposition: 'this caucus is grateful for the work of Senator Schumer' (Nov 10, 2026); credits him with winning the majority. Secret-ballot vote set for Dec 1.",
+  "url": "https://www.nbcboston.com/news/politics/bernie-sanders-wont-support-chuck-schumer-senate-majority-leader/4047576/",
+  "why": "Weekly review, Nov 29 2026 (AP via NBC Boston, Nov 11 2026); stance unchanged; 'defended him against Van Hollen's challenge' was inaccurate (she spoke before Van Hollen entered)"
+ },
+ {
+  "who": "Juliana Stratton",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Said during her primary run she won't support Schumer to lead the caucus, and 'My position hasn't changed' (Mar 18, 2026, the day after her primary). Senator-elect, Illinois. Secret-ballot vote set for Dec 1.",
+  "url": "https://www.foxnews.com/politics/blue-state-democrat-fast-track-senate-defies-schumer",
+  "why": "Weekly review, Nov 29 2026 (Fox News); stance unchanged; date corrected from 'Jan 2026' to Mar 18 2026"
+ },
+ {
+  "who": "Sheldon Whitehouse",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Delivering a Democratic Senate 'certainly justifies another term as leader' (Nov 3, 2026). Secret-ballot vote set for Dec 1.",
+  "url": "https://www.newsnationnow.com/politics/2026-midterm-elections/schumer-majority-leader-democrat/amp/",
+  "why": "Weekly review, Nov 29 2026 (NewsNation, Nov 4 2026); stance unchanged; date corrected from 'Nov 2026' to Nov 3"
  }
 ]
