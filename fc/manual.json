@@ -3082,5 +3082,16 @@
   "url": "https://x.com/nathanTbernard",
   "why": "Wyatt request, Nov 28 2026 (Nathan Bernard X post, screenshot supplied by Wyatt); stance unchanged, evidence refreshed",
   "note": "Source: X post by Nathan Bernard (@nathanTbernard), Nov 28, 2026, with photos of King at the protest; screenshot supplied by Wyatt. The words in quotes are Bernard's account of what King told organizers, not a recording. X blocks automated reading, so the post wasn't opened directly, and no news report of the Brunswick protest was found yet. Earlier record: statement endorsing Schumer (Nov 12, 2026); held firm under protest pressure (Portland Press Herald, Nov 23, https://www.pressherald.com/2026/11/23/maine-activists-want-angus-kings-to-oppose-schumer-it-dont-seem-to-be-working/). Weight: self-started (he showed up uninvited), specific (names the vote and the day), and said to a hostile audience, so full weight."
+ },
+ {
+  "who": "Bernie Moreno",
+  "key": "stock",
+  "new_stance": "Lean support",
+  "evidence": "Posted on X that 'Republicans must pass an insider trading ban before year end' (Nov 29, 2026); named no bill. Voted to advance the narrower H.R. 7008 (Sep 30, 2026); original HONEST Act cosponsor.",
+  "url": "https://www.yahoo.com/news/politics/articles/moreno-calls-khanna-sell-stocks-212801866.html",
+  "why": "Daily update, Nov 30 2026 (The Hill via Yahoo, Nov 29 2026): self-started call to pass a ban this year; latest action, the Sep 30 2026 vote to advance H.R. 7008, also points toward a ban. Lean, not Support: no bill named, H.R. 7008 skips the President/VP, and he called covering the President 'a publicity show' (Jul 2025).",
+  "note": "Source: The Hill (Tara Suter, Nov 29, 2026), https://thehill.com/homenews/6247354-moreno-khanna-nvidia-stock-controversy/, read via Yahoo. Post: https://x.com/berniemoreno/status/2127098190977454275 (not opened; X blocks automated reading). Prompted by Ro Khanna's Nov 29 Meet the Press answer on his family trust's Nvidia sales; Moreno also told Khanna to 'sell all of your stocks.'",
+  "hedge": "Co-sponsored Hawley's members-only ban but called the committee version that added the President 'a publicity show' (Jul 2025); now urges an insider-trading ban without saying whom it covers (Nov 29, 2026).",
+  "hedge_url": "https://www.rawstory.com/stock-trading-bill-hawley/"
  }
 ]
