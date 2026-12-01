@@ -3416,5 +3416,24 @@
   "why": "Leader-vote follow-up scan, Dec 1 2026 (Wyatt: 'any others?'): stays Support; source upgraded (told the Associated Press he voted for Schumer, per cleveland.com).",
   "note": "Sources: cleveland.com via Yahoo (Howard Koplowitz), Dec 1, 2026: 'Scott Colom... told the Associated Press he voted for Schumer', https://www.yahoo.com/news/politics/articles/leadership-vote-goes-south-schumer-173612936.html ; Magnolia Tribune, Dec 1, https://magnoliatribune.com/2026/12/01/schumer-will-be-senate-majority-leader-in-next-congress/",
   "voted": "schumer"
+ },
+ {
+  "who": "Peggy Flanagan",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Voted for Van Hollen: 'that's why I supported Senator Van Hollen... I took that vote today, and I am clear that it is important that we all move forward' (FOX 9 interview, Dec 1, 2026).",
+  "url": "https://www.fox9.com/news/flanagan-voted-against-schumer-senate-majority-leader-citing-need-new-leadership",
+  "why": "Leader-vote scan 4 of 5, Dec 1 2026: stays Oppose; post-vote confirmation in her own words.",
+  "voted": "vh",
+  "note": "Source: FOX 9 (Madison Hunter), Dec 1, 2026, 5:00 p.m. CST, https://www.fox9.com/news/flanagan-voted-against-schumer-senate-majority-leader-citing-need-new-leadership ; post-vote statement via The Hill/Yahoo: 'Now it's time to do the hard work of governing, united as Democrats, led by Senator Schumer.'"
+ },
+ {
+  "who": "Juliana Stratton",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Her office confirmed she voted against Schumer but wouldn't say for whom; 'the face of our caucus is not Chuck Schumer, Chris Van Hollen, or any singular leader' (X, Dec 1, 2026).",
+  "url": "https://focalnews.org/chicago-il/politics/stratton-votes-against-schumer-for-senate-leader-duckworth-silent-on-secret-ballot",
+  "why": "Leader-vote scan 4 of 5, Dec 1 2026: stays Oppose (not Schumer); not counted toward the tie-out until she says Van Hollen or neither.",
+  "note": "Sources: Focal News, Dec 1, 2026, https://focalnews.org/chicago-il/politics/stratton-votes-against-schumer-for-senate-leader-duckworth-silent-on-secret-ballot ; TIME via Yahoo, Dec 1 ('did not support Senator Schumer'), https://www.yahoo.com/news/politics/articles/senators-voted-van-hollen-over-174718662.html ; Chicago Sun-Times, Dec 1."
  }
 ]
