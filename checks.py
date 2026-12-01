@@ -20,9 +20,11 @@ if m:
     st = [(s["r"].get("sch") or [""])[0] for s in d["sen"] if s.get("p") == "D"]
     voters = sum(1 for x in st if x != "N/A")
     pro = sum(1 for x in st if x in ("Support", "Lean support"))
-    con = sum(1 for x in st if x in ("Oppose", "Lean oppose"))
+    con = sum(1 for x in st if x in ("Oppose", "Lean oppose"))   # on record for Van Hollen
+    oth = sum(1 for x in st if x == "Other")                       # voted for someone else
     if pro > fy: problems.append(f"leader race: {pro} on record for Schumer but he got {fy}")
-    if con > voters - fy: problems.append(f"leader race: {con} on record against Schumer but only {voters - fy} ballots weren't his")
+    if con > fn: problems.append(f"leader race: {con} on record for Van Hollen but he got {fn}")
+    if con + oth > voters - fy: problems.append(f"leader race: {con + oth} on record against Schumer but only {voters - fy} ballots weren't his")
     if "Lean oppose" in st: problems.append("leader race is final: Lean oppose cells should be Unclear")
 L = d.get("ladder", {})
 if not L or len(L.get("G", {})) != 50: problems.append("ladder scores missing")

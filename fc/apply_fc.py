@@ -2,7 +2,7 @@ import os as _os
 _R = _os.environ.get("AGENDA_ROOT") or _os.path.abspath(_os.path.join(_os.path.dirname(__file__), ".."))
 """Merge fact-check agent outputs (fc/out/*.json) into the exported data dict."""
 import json, glob, os
-VALID = {'Support','Lean support','Mixed','Lean oppose','Oppose','Unclear','N/A'}
+VALID = {'Support','Lean support','Mixed','Lean oppose','Oppose','Unclear','N/A','Other'}   # Other: voted for someone else (leader-race write-in)
 def apply(d, log=True):
     urls = {}           # ('sen'|'gov', name, key) -> url
     stats = {'changed':0,'confirmed':0,'skipped':0,'dupes':0}
