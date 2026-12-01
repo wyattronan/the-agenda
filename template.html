@@ -2920,6 +2920,8 @@ function ttkFirst(box){ if(!box.dataset.ttkp){ box.dataset.ttkp='1'; ttkAnim(box
 // Senate measures that are already law. They drop out of the "likely to pass" counts and Top 10 rankings and carry a "Law" tag.
 const ENACTED = {};   // e.g. {k:{d:'Jul 11, 2026', how:'Became law on ...'}}
 const lawTag = k => ENACTED[k] ? `<span class="lawtag" tabindex="0" data-tip="${ENACTED[k].how}">Law · ${ENACTED[k].d}</span>` : '';
+// Leader race: how a Democratic seat marked N/A (no vote on Dec 1) is named in text: an open seat by state, a sitting senator by surname.
+const NOSCH_NAME = x => /^TBD/.test(x.n) ? (x.st==='MN' ? 'Minnesota\'s open seat' : `the open ${x.st} seat`) : x.n.split(' ').pop();
 const TTK_SEN = (()=>{
   const S0=D.sen.filter(x=>!/ppoint/.test(x.id)), onR=k=>{ const a=S0.filter(x=>['Support','Lean support'].includes((x.r[k]||[])[0])); return {n:a.length, r:a.filter(x=>x.p==='R').length}; };
   const PH={ai:'AI guardrails',stock:'a stock-trading ban',priorauth:'prior-authorization reform',datactr:'data center rules'}, SHORTN=k=>PH[k]||D.meta[k].s.toLowerCase();
@@ -2930,9 +2932,9 @@ const TTK_SEN = (()=>{
   return [
   [`${nm(sup.map(o=>SHORTN(o.k))).replace(/^./,c=>c.toUpperCase())} already have bipartisan supermajorities.`,
    `On the record: ${nm(sup.map(o=>o.n))} votes, with ${Math.min(...sup.map(o=>o.r))} to ${Math.max(...sup.map(o=>o.r))} Republicans behind each.${law.length?` Another, the ${nm(law)}, became law in July.`:''}`],
-  (()=>{ const sc=st=>Dm.filter(x=>(x.r.sch||[])[0]===st).length, yes=sc('Support'), ly=sc('Lean support'), no=sc('Oppose')+sc('Lean oppose'), lno=sc('Lean oppose'), Dv=Dm.filter(x=>(x.r.sch||[])[0]!=='N/A'), need=Math.floor(Dv.length/2)+1, un=Dv.length-yes-ly-no;
+  (()=>{ const sc=st=>Dm.filter(x=>(x.r.sch||[])[0]===st).length, yes=sc('Support'), ly=sc('Lean support'), no=sc('Oppose')+sc('Lean oppose'), lno=sc('Lean oppose'), Dv=Dm.filter(x=>(x.r.sch||[])[0]!=='N/A'), nv=Dm.filter(x=>(x.r.sch||[])[0]==='N/A').map(NOSCH_NAME), need=Math.floor(Dv.length/2)+1, un=Dv.length-yes-ly-no;
     return [`Schumer faces a challenge from Van Hollen to stay leader, with ${yes} votes locked in, his own included.`,
-   `He needs ${need} of ${Dv.length} in December's secret ballot.${Dv.length<Dm.length?' Minnesota\'s seat has no vote: Klobuchar is leaving to be governor.':''}${ly?(ly===1?' One more leans his way.':` ${ly} more lean his way.`):''} ${no} Democrats say no, including Sanders and Van Hollen (${lno} of the ${no} softly); ${un} haven't committed.`]; })(),
+   `He needs ${need} of ${Dv.length} in December's secret ballot.${nv.length?` ${nv.length===1?nv[0]+' won\'t vote.':nv.slice(0,-1).join(', ')+' and '+nv[nv.length-1]+' won\'t vote.'}`:''}${ly?(ly===1?' One more leans his way.':` ${ly} more lean his way.`):''} ${no} Democrats say no, including Sanders and Van Hollen (${lno} of the ${no} softly); ${un} haven't committed.`]; })(),
   ["Democrats may have the votes to end the filibuster. Should they? When?",
    `${fil} are on record for ending it and ${filU} haven't said. Keep it, and only ${sup.length===4?'four':sup.length===5?'five':sup.length} bills here reach 60; end it, and the next Republican majority gets the same power.`]];
 })();
@@ -3014,7 +3016,7 @@ let fmode = ST.fmode || 'auto';
 let sview = ST.sv2==='list' ? 'list' : 'map';
 let smSel = ST.smSel || 'PA';
 
-// Leader race: Republicans don't vote, and neither does a Democratic seat marked N/A (Minnesota: Klobuchar leaves to be governor, her appointee comes in January).
+// Leader race: Republicans don't vote, and neither does a Democratic seat marked N/A (Minnesota: Klobuchar leaves to be governor, her appointee comes in January; Murphy: not taking part, per his office, Nov 30).
 function noSch(s){ return s.p!=='D' || (s.r.sch||[])[0]==='N/A'; }
 function eligible(k){ return SEN.filter(s=> k==='sch' ? !noSch(s) : true); }
 function counts(k){ let y=0,n=0,u=0; eligible(k).forEach(s=>{ const v=votes[s.id][k]; if(v==='y')y++; else if(v==='n')n++; else u++; }); return {y,n,u,t:y+n+u}; }
@@ -3300,7 +3302,7 @@ function senMapSVG(k, byst){
 function renderSMap(){
   const k=cur, byst={}; SEN.forEach(s=>(byst[s.st]=byst[s.st]||[]).push(s));
   $('smtiles').innerHTML = senMapSVG(k, byst);
-  $('smkey').innerHTML = `<span><i style="background:var(--yes)"></i>Yes</span><span><i style="background:var(--no)"></i>No</span><span><i style="background:var(--neutral)"></i>Undecided</span>${k==='sch'?'<span><i style="background:repeating-linear-gradient(45deg,var(--line) 0 3px,var(--surface) 3px 6px)"></i>Doesn\'t vote (Republicans; Minnesota\'s open seat)</span>':''}<span><i class="dwk"></i>2028 Race</span><span>Each state is split down the middle between its two senators (D/R markers show whose half is whose). Click a half to cycle Undecided → Yes → No; the state's senators open on the right.</span>`;
+  $('smkey').innerHTML = `<span><i style="background:var(--yes)"></i>Yes</span><span><i style="background:var(--no)"></i>No</span><span><i style="background:var(--neutral)"></i>Undecided</span>${k==='sch'?'<span><i style="background:repeating-linear-gradient(45deg,var(--line) 0 3px,var(--surface) 3px 6px)"></i>Doesn\'t vote (Republicans; '+esc(SEN.filter(s=>s.p==='D'&&noSch(s)).map(NOSCH_NAME).join('; '))+')</span>':''}<span><i class="dwk"></i>2028 Race</span><span>Each state is split down the middle between its two senators (D/R markers show whose half is whose). Click a half to cycle Undecided → Yes → No; the state's senators open on the right.</span>`;
   const ss = byst[smSel]||[];
   $('smside').innerHTML = `<div><div class="small">Selected state</div><h2>${smSel} senators</h2></div>
     <div class="wsb"><span class="small">Whole state</span><div><button class="btn" data-all="y">Yes</button><button class="btn" data-all="n">No</button><button class="btn" data-all="u">Undecided</button><button class="btn" data-all="r">Research</button></div></div>
