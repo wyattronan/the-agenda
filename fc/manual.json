@@ -3374,5 +3374,47 @@
   "note": "Source: MLive via Yahoo, Dec 1, 2026, https://www.yahoo.com/news/politics/articles/leadership-vote-goes-south-schumer-173612664.html",
   "hedge": "Called for 'new blood' on the campaign trail; since winning says he'll meet both candidates and wants to hear Schumer's vision before committing (Nov 2026).",
   "hedge_url": "https://www.pbs.org/newshour/politics/senate-leadership-vote-tests-newly-elected-democrats-promise-of-change"
+ },
+ {
+  "who": "Annie Andrews",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Voted for Schumer 'after he committed to taking action' on her priorities: 'While neither candidate for leader represented the kind of change I've been calling for,' he 'committed to putting one of us on the leadership team' (statement, Dec 1, 2026).",
+  "url": "https://www.postandcourier.com/politics/annie-andrews-chuck-schumer-senate-vote/article_6d576863-f4a3-494b-9cfa-bd805d0e6741.html",
+  "why": "Leader-vote follow-up scan, Dec 1 2026 (Wyatt: 'any others?'): Unclear → Support (her own post-vote statement; she had refused to say to CNN earlier in the day).",
+  "note": "Source: Post and Courier (Nick Reynolds), Dec 1, 2026: she 'joined the majority in backing Schumer on Dec. 1', https://www.postandcourier.com/politics/annie-andrews-chuck-schumer-senate-vote/article_6d576863-f4a3-494b-9cfa-bd805d0e6741.html . Earlier: pledged in the campaign not to back Schumer; called for 'generational change' (Nov 17, 2026).",
+  "hedge": "Pledged during the campaign not to back Schumer and called for 'generational change' on Nov 5; now says she's talking to both candidates and hasn't decided (Nov 17, 2026).",
+  "hedge_url": "https://www.newsfromthestates.com/article/after-calling-new-generation-leadership-sc-sen-elect-andrews-undecided-her-vote",
+  "voted": "schumer"
+ },
+ {
+  "who": "Troy Jackson",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Said leaving the vote that he voted for Van Hollen (Dec 1, 2026), per KCCI; had endorsed him: 'I'll be voting for Sen. Van Hollen' (Nov 25).",
+  "url": "https://www.kcci.com/article/see-who-sen-elect-josh-turek-voted-for-schumer-wins-senate-democrat-leader/74579779",
+  "why": "Leader-vote follow-up scan, Dec 1 2026 (Wyatt: 'any others?'): stays Oppose; post-vote confirmation ('several senators declared they had voted for Van Hollen... Troy Jackson').",
+  "note": "Source: KCCI, Dec 1, 2026, 1:54 p.m. CST: 'Leaving the closed-door election, several senators declared they had voted for Van Hollen. Those included the newly elected senators from Maine and Kansas, Troy Jackson and Adam Hamilton', https://www.kcci.com/article/see-who-sen-elect-josh-turek-voted-for-schumer-wins-senate-democrat-leader/74579779",
+  "voted": "vh"
+ },
+ {
+  "who": "Bernie Sanders",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Voted for Van Hollen (VTDigger); after the vote: 'I strongly supported Chris Van Hollen... I believed he was the best person to lead' (statement, Dec 1, 2026).",
+  "url": "https://vtdigger.org/2026/12/01/vermonts-u-s-senators-back-chris-van-hollens-losing-bid-for-senate-leader/",
+  "why": "Leader-vote follow-up scan, Dec 1 2026 (Wyatt: 'any others?'): stays Oppose; post-vote confirmation (VTDigger reports both Vermont senators voted for Van Hollen; his own post-vote statement).",
+  "note": "Sources: VTDigger (Shaun Robinson), Dec 1, 2026: 'Vermont's two U.S. senators bucked the majority of their Democratic caucus Tuesday in voting for Sen. Chris Van Hollen', https://vtdigger.org/2026/12/01/vermonts-u-s-senators-back-chris-van-hollens-losing-bid-for-senate-leader/ ; Sanders statement, Dec 1 (X and senate.gov). Also WCAX, Dec 1.",
+  "voted": "vh"
+ },
+ {
+  "who": "Scott Colom",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Told the AP he voted for Schumer (Dec 1, 2026); campaign statement: 'I decided Senator Schumer is best positioned to help me get results for Mississippi.'",
+  "url": "https://www.yahoo.com/news/politics/articles/leadership-vote-goes-south-schumer-173612936.html",
+  "why": "Leader-vote follow-up scan, Dec 1 2026 (Wyatt: 'any others?'): stays Support; source upgraded (told the Associated Press he voted for Schumer, per cleveland.com).",
+  "note": "Sources: cleveland.com via Yahoo (Howard Koplowitz), Dec 1, 2026: 'Scott Colom... told the Associated Press he voted for Schumer', https://www.yahoo.com/news/politics/articles/leadership-vote-goes-south-schumer-173612936.html ; Magnolia Tribune, Dec 1, https://magnoliatribune.com/2026/12/01/schumer-will-be-senate-majority-leader-in-next-congress/",
+  "voted": "schumer"
  }
 ]
