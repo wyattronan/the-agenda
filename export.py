@@ -48,6 +48,24 @@ import sys; sys.path.insert(0, ROOT + "/champ"); sys.path.insert(0, ROOT + "/fc"
 from apply_fc import apply as _fc
 _fcurls = _fc(d)
 _sid = {s["n"]: s["id"] for s in d["sen"]}; _gst = {g["n"]: g["st"] for g in d["gov"]}
+# Finished votes: post-vote confirmed ballots ("voted": vh | other | schumer in fc/manual.json; the latest entry
+# carrying the field wins) and the "by elimination" fill-in once every non-Schumer ballot is named.
+d["decided"] = issue_meta.DECIDED
+d["voted"], d["elim"] = {}, {}
+for _m in json.load(open("fc/manual.json")):
+    if "voted" in _m and _m["who"] in _sid:
+        d["voted"].setdefault(_sid[_m["who"]], {})[_m["key"]] = _m["voted"]
+for _k, _F in issue_meta.DECIDED.items():
+    _el = [x for x in d["sen"] if x["p"] == "D" and x["r"].get(_k, ["N/A"])[0] != "N/A"]
+    _cf = [d["voted"].get(x["id"], {}).get(_k) for x in _el]
+    if _cf.count("vh") == _F["n"] and _cf.count("other") == _F["board"]["o"]:
+        d["elim"][_k] = []
+        for x, _c in zip(_el, _cf):
+            if _c: continue
+            _st, _ev = x["r"][_k][0], x["r"][_k][1]
+            if _st in ("Support", "Lean support"): continue   # said so themselves
+            x["r"][_k] = ["Support", f"By elimination: didn't say how they voted, but all {_F['n'] + _F['board']['o']} non-Schumer ballots ({_F['n']} Van Hollen, {_F['board']['o']} other) are tied to other senators' own post-vote statements, so this ballot was Schumer's ({_F['d']}). Earlier: {_ev}"]
+            d["elim"][_k].append(x["id"])
 d["curl"] = {"sen": {f"{_sid[n]}|{k}": u for (sd,n,k),u in _fcurls.items() if sd=="sen" and n in _sid}, "gov": {f"{_gst[n]}|{k}": u for (sd,n,k),u in _fcurls.items() if sd=="gov" and n in _gst}}
 if _HEG_ON: d["curl"]["sen"].update({f"{i}|heg": p[2] for i, p in _heg.POS.items()})
 # old governor keys folded into wider ones (gov2.FOLD): the stronger stance wins, with its source

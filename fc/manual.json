@@ -3120,7 +3120,8 @@
   "evidence": "Said on X he voted for Van Hollen in the secret ballot: 'Now we must unify... and deliver the bold, progressive agenda' (Dec 1, 2026). Schumer won 38–12.",
   "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race",
   "why": "Wyatt request, Dec 1 2026 (Al Jazeera, Dec 1 2026, quoting Markey's X post): Lean oppose → Oppose. Latest action is the vote itself.",
-  "note": "Source: Al Jazeera, Dec 1, 2026, https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race ; earlier record: WAMC, Nov 17, 2026 ('new strategies, new leadership')."
+  "note": "Source: Al Jazeera, Dec 1, 2026, https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race ; earlier record: WAMC, Nov 17, 2026 ('new strategies, new leadership').",
+  "voted": "vh"
  },
  {
   "who": "Josh Turek",
@@ -3198,7 +3199,8 @@
   "evidence": "Backed Schumer in the Dec 1 leader vote: 'I decided Senator Schumer is best positioned to help me get results for Mississippi' (campaign statement, Dec 1, 2026). Earlier 'in listening mode' (Nov 2026).",
   "url": "https://magnoliatribune.com/2026/12/01/schumer-will-be-senate-majority-leader-in-next-congress/",
   "why": "Wyatt request, Dec 1 2026 (leader-vote scan 1 of 5): Unclear → Support. Post-vote statement after Schumer's Capitol news conference; Wyatt also saw Colom say he voted for Schumer.",
-  "note": "Source: Magnolia Tribune, Dec 1, 2026 (updated with the campaign statement), https://magnoliatribune.com/2026/12/01/schumer-will-be-senate-majority-leader-in-next-congress/ . The statement says he decided Schumer is best positioned; the ballot itself was secret."
+  "note": "Source: Magnolia Tribune, Dec 1, 2026 (updated with the campaign statement), https://magnoliatribune.com/2026/12/01/schumer-will-be-senate-majority-leader-in-next-congress/ . The statement says he decided Schumer is best positioned; the ballot itself was secret.",
+  "voted": "schumer"
  },
  {
   "who": "Peter Welch",
@@ -3207,7 +3209,8 @@
   "evidence": "Voted for Van Hollen: 'I believe Chris Van Hollen has a clear vision for the change we need, which is why I voted for him for Senate Leader' (X post, Dec 1, 2026).",
   "url": "https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/",
   "why": "Leader-vote scan 1 of 5, Dec 1 2026: stance unchanged (Oppose); source upgraded from the Andreone screenshot to Welch's own X post as quoted by the Boston Globe.",
-  "note": "Source: Boston Globe, Dec 1, 2026, quoting Welch's X post, https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/ ; also The New Republic, Dec 1 (https://newrepublic.com/post/218460/chuck-schumer-wins-senate-leader-chris-van-hollen); earlier: Julian Andreone X post (screenshot supplied by Wyatt)."
+  "note": "Source: Boston Globe, Dec 1, 2026, quoting Welch's X post, https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/ ; also The New Republic, Dec 1 (https://newrepublic.com/post/218460/chuck-schumer-wins-senate-leader-chris-van-hollen); earlier: Julian Andreone X post (screenshot supplied by Wyatt).",
+  "voted": "vh"
  },
  {
   "who": "Elizabeth Warren",
@@ -3225,7 +3228,8 @@
   "evidence": "Said he voted for Tammy Duckworth 'because he committed to voting for someone from the Midwest' (to reporters, Dec 1, 2026, per Politico's Sarah Ferris). Write-ins weren't allowed, so it counted as spoiled.",
   "url": "https://x.com/sarahnferris/status/2127802355668422757",
   "why": "Leader-vote deep scan, Dec 1 2026: stays Other; source upgraded from Wyatt's note to Sarah Ferris's X post (also relayed as a Washington Sun report).",
-  "note": "Source: Sarah Ferris on X, Dec 1, 2026 ('Iowa Sen-elect Josh Turek says he voted for Tammy Duckworth (!) because he committed to voting for someone from the Midwest'), https://x.com/sarahnferris/status/2127802355668422757 (X blocks automated reading; wording from the post's title). Spoiled-ballot rule: a blog citing Sen. Rosen says write-ins weren't allowed and were counted as spoiled (https://www.louisvelazquez.com/democrats-elect-chuck-schumer-as-senate-majority-leader/)."
+  "note": "Source: Sarah Ferris on X, Dec 1, 2026 ('Iowa Sen-elect Josh Turek says he voted for Tammy Duckworth (!) because he committed to voting for someone from the Midwest'), https://x.com/sarahnferris/status/2127802355668422757 (X blocks automated reading; wording from the post's title). Spoiled-ballot rule: a blog citing Sen. Rosen says write-ins weren't allowed and were counted as spoiled (https://www.louisvelazquez.com/democrats-elect-chuck-schumer-as-senate-majority-leader/).",
+  "voted": "other"
  },
  {
   "who": "Elizabeth Warren",
@@ -3253,7 +3257,8 @@
   "url": "https://theintercept.com/2026/12/01/schumer-van-hollen-senate-leader-vote/",
   "why": "Leader-vote scan 2 of 5, Dec 1 2026: Unclear → Support (post-vote; he'd said Nov 30 he'd 'talk about it after the vote').",
   "hedge": "Backed Schumer in June ('one of the best majority leaders'); since Van Hollen's challenge says he's undecided while praising Schumer's win and saying voters want change (Jun 28 and Nov 16, 2026).",
-  "note": "Source: The Intercept, Dec 1, 2026, 1:33 p.m. ET: 'Sen. Tim Kaine, D-Va., told The Intercept one reason he backed Schumer was his role in helping secure a Democratic majority', https://theintercept.com/2026/12/01/schumer-van-hollen-senate-leader-vote/ . Blue Virginia's headline says he gave a nominating speech for Schumer (page not readable). Earlier: undecided (Nov 2026)."
+  "note": "Source: The Intercept, Dec 1, 2026, 1:33 p.m. ET: 'Sen. Tim Kaine, D-Va., told The Intercept one reason he backed Schumer was his role in helping secure a Democratic majority', https://theintercept.com/2026/12/01/schumer-van-hollen-senate-leader-vote/ . Blue Virginia's headline says he gave a nominating speech for Schumer (page not readable). Earlier: undecided (Nov 2026).",
+  "voted": "schumer"
  },
  {
   "who": "Jon Ossoff",
@@ -3262,7 +3267,8 @@
   "evidence": "Abstained: his spokesperson said 'Sen. Ossoff voted for neither candidate, abstaining in today's leadership election' and congratulated Schumer (Dec 1, 2026).",
   "url": "https://theworldsignal.com/article/ossoff-skips-senate-democratic-leadership-vote-abstains",
   "why": "Leader-vote scan 2 of 5, Dec 1 2026: Unclear → Other (voted for neither candidate).",
-  "note": "Source: spokesperson statement, Dec 1, 2026, reported by The Hill ('Jon Ossoff abstains from Senate Democratic leadership election', https://thehill.com/homenews/senate/6251822-ossoff-abstains-senate-leadership-vote/ , not readable here); read via The World Signal, https://theworldsignal.com/article/ossoff-skips-senate-democratic-leadership-vote-abstains and Beloud's copy (https://www.beloud.com/news/150263420). Whether an abstention counts among the 4 spoiled ballots isn't stated."
+  "note": "Source: spokesperson statement, Dec 1, 2026, reported by The Hill ('Jon Ossoff abstains from Senate Democratic leadership election', https://thehill.com/homenews/senate/6251822-ossoff-abstains-senate-leadership-vote/ , not readable here); read via The World Signal, https://theworldsignal.com/article/ossoff-skips-senate-democratic-leadership-vote-abstains and Beloud's copy (https://www.beloud.com/news/150263420). Whether an abstention counts among the 4 spoiled ballots isn't stated.",
+  "voted": "other"
  },
  {
   "who": "Adam Hamilton",
@@ -3271,7 +3277,8 @@
   "evidence": "Voted for Van Hollen: 'Today, I voted to support new leadership in the Democratic caucus' (statement after the vote, Dec 1, 2026); AP says he said he voted for Van Hollen.",
   "url": "https://johnsoncountypost.com/2026/12/01/adam-hamilton-van-hollen-vote-302933/",
   "why": "Leader-vote scan 2 of 5, Dec 1 2026: stays Oppose; post-vote confirmation replaces the campaign pledge.",
-  "note": "Sources: Johnson County Post, Dec 1, 2026 ('Kansas' Adam Hamilton voted for Van Hollen, not Schumer'), https://johnsoncountypost.com/2026/12/01/adam-hamilton-van-hollen-vote-302933/ ; KWCH, Dec 1, https://www.kwch.com/2026/12/01/hamilton-says-he-backed-van-hollen-senate-democratic-leader/ ; AP via The Item, https://www.theitem.com/stories/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen,449217 ; TIME, Dec 1."
+  "note": "Sources: Johnson County Post, Dec 1, 2026 ('Kansas' Adam Hamilton voted for Van Hollen, not Schumer'), https://johnsoncountypost.com/2026/12/01/adam-hamilton-van-hollen-vote-302933/ ; KWCH, Dec 1, https://www.kwch.com/2026/12/01/hamilton-says-he-backed-van-hollen-senate-democratic-leader/ ; AP via The Item, https://www.theitem.com/stories/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen,449217 ; TIME, Dec 1.",
+  "voted": "vh"
  },
  {
   "who": "Juliana Stratton",
@@ -3325,7 +3332,8 @@
   "evidence": "Confirmed after the vote that he voted for Van Hollen: 'It's healthy to have debates' (Daily Wire interview, Dec 1, 2026); had endorsed him Nov 12.",
   "url": "https://www.dailywire.com/news/el-sayed-insists-dems-are-united-after-backing-failed-bid-to-oust-schumer",
   "why": "Leader-vote scan 3 of 5, Dec 1 2026: stays Oppose; post-vote confirmation replaces the pre-vote pledge.",
-  "note": "Source: Daily Wire, Dec 1, 2026 ('said El-Sayed, who confirmed he voted for Van Hollen'), https://www.dailywire.com/news/el-sayed-insists-dems-are-united-after-backing-failed-bid-to-oust-schumer"
+  "note": "Source: Daily Wire, Dec 1, 2026 ('said El-Sayed, who confirmed he voted for Van Hollen'), https://www.dailywire.com/news/el-sayed-insists-dems-are-united-after-backing-failed-bid-to-oust-schumer",
+  "voted": "vh"
  },
  {
   "who": "Roy Cooper",

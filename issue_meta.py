@@ -67,6 +67,17 @@ META = [
 # Hot buttons: on the site even though fewer 2026 Democratic winners campaigned on them than on the top 30.
 HOT = {"fil", "sch", "dcpr", "m4a", "pfl", "gerry"}
 # Measures dropped Nov 15 2026 when the list was re-based on the campaign census (their old research stays in fc/out).
+# Finished votes (not laws): the result replaces the live verdict on the site.
+# y/n = reported tally; board = the pop-up scoreboard (o = ballots for neither candidate).
+# Elimination (Wyatt, Dec 1 2026): once every non-Schumer ballot (n "vh" + board.o "other") is tied to a
+# senator's own post-vote word ("voted" in fc/manual.json), everyone else eligible who hasn't said is
+# shown as Support "by elimination". Pre-vote pledges never count toward the tie-out.
+DECIDED = {"sch": {"d": "Dec 1, 2026", "y": 38, "n": 12, "win": "Schumer re-elected",
+                   "other": "Turek wrote in Duckworth and three ballots were spoiled",
+                   "board": {"title": "Leader vote", "yl": "Schumer", "nl": "Van Hollen", "o": 4,
+                             "ol": "Spoiled ballots", "os": "(1 confirmed write-in)"},
+                   "how": "Senate Democrats re-elected Schumer leader for the next Congress by secret ballot on Dec 1, 2026, 38–12 over Van Hollen (MS NOW via Yahoo News)."}}
+
 DROPPED = {"gastax", "meat", "repair", "termlim", "gouge", "downpay", "heg", "road"}
 
 WHY = {

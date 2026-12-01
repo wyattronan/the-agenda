@@ -2909,6 +2909,7 @@ const hedgeOf = key=>{ const h=hedgeRec(key); return h ? h.t : ''; };
 const hedgeUrl = key=>{ const h=hedgeRec(key); return h&&h.u || ''; };
 const hgSrc = u=> u ? ` <a class="srcln" href="${esc(u)}" target="_blank" rel="noopener">Source ↗</a>` : '';
 const hgTag = key=>{ const h=hedgeOf(key); return h ? `<span class="hgtag" tabindex="0" data-tiph="${esc(TT('Hedging', esc(h)))}">Hedging</span>` : ''; };
+const elimTag = key=>{ const m=/^sen:(.+)\|(\w+)$/.exec(key||''); return m && (ELIM[m[2]]||[]).includes(m[1]) ? `<span class="hgtag" tabindex="0" data-tiph="${esc(TT('By elimination', 'Didn\'t say how they voted. Every non-Schumer ballot is accounted for by other senators\' own post-vote statements, so this ballot was Schumer\'s.'))}">By elimination</span>` : ''; };
 const nsTag = key=>{ const d=newSince(key); if(!d) return ''; const t=new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}); return `<span class="nstag" title="Stance updated ${t}">New stance</span>`; };
 const LS = 'whip2027-v3';
 const DW26 = new Set(["AK", "AZ", "CA", "CO", "CT", "DE", "GA", "HI", "IA", "IL", "KS", "MA", "MD", "ME", "MI", "MN", "MS", "NC", "NH", "NJ", "NM", "NV", "NY", "OH", "OR", "PA", "RI", "SC", "TX", "VA", "WI"]); // states Democrats won statewide (Senate or Governor) in 2026
@@ -2946,10 +2947,9 @@ function ttkFirst(box){ if(!box.dataset.ttkp){ box.dataset.ttkp='1'; ttkAnim(box
 const ENACTED = {};   // e.g. {k:{d:'Jul 11, 2026', how:'Became law on ...'}}
 // Senate votes that are over and final (not laws), e.g. the leader election. The result replaces the live verdict and the measure carries a "Final" tag.
 // y/n are the reported tally; other = votes cast for neither candidate. Cells keep each senator's public record (the ballot was secret).
-// board: the pop-up scoreboard over the vote panel (yl/nl = column names; o = ballots for neither, ol/os = that column's label and note).
-const DECIDED = {sch:{d:'Dec 1, 2026', y:38, n:12, win:'Schumer re-elected', other:'Turek wrote in Duckworth and three ballots were spoiled',
-  board:{title:'Leader vote', yl:'Schumer', nl:'Van Hollen', o:4, ol:'Spoiled ballots', os:'(1 confirmed write-in)'},
-  how:'Senate Democrats re-elected Schumer leader for the next Congress by secret ballot on Dec 1, 2026, 38–12 over Van Hollen (MS NOW via Yahoo News).'}};
+// Finished votes and the elimination list come from issue_meta.DECIDED via export.py.
+const DECIDED = D.decided || {};
+const ELIM = D.elim || {};   // {measure: [senator ids shown as Support by elimination]}
 const lawTag = k => ENACTED[k] ? `<span class="lawtag" tabindex="0" data-tip="${ENACTED[k].how}">Law · ${ENACTED[k].d}</span>`
   : DECIDED[k] ? `<span class="lawtag" tabindex="0" data-tip="${esc(DECIDED[k].how)}">Final · ${DECIDED[k].d}</span>` : '';
 // Leader race: how a Democratic seat marked N/A (no vote on Dec 1) is named in text: an open seat by state, a sitting senator by surname.
@@ -3257,7 +3257,7 @@ function card({id, vid, top, stance, ev, note, v, asm, dw, src, nm, iss, nk}){
   const tip = TT(`${esc(nm||'')} · ${esc(stance)}`, esc(empty?'No statement on record yet.':ev.length>150?ev.slice(0,147).replace(/\s+\S*$/,'')+'…':ev), note?esc(note):'', asm?'Assumed No: a measure that could add to Democratic power.':'', TFT(`Click for the full record${src?' and source':''}`));
   return `<div class="mc v${v==='x'?'u':v}${dw?' dw':''}" data-card="${id}"${dw?` title="${DWTIP}"`:''}>
     <div class="mtop">${top}${asm?'<span class="asmtag" title="Starts as No under our rule for power measures">Assumed No</span>':''}<span class="vote" role="group">${b('n','No')}${b('u','?')}${b('y','Yes')}</span></div>
-    <div class="ev"><button type="button" class="tag stbtn ${tagCls(stance)}" data-stk="${esc(key)}" data-tiph="${esc(tip)}" aria-haspopup="dialog">${esc(stance)}<span class="stmore" aria-hidden="true">›</span></button>${mem}${nk?nsTag(nk)+hgTag(nk):''}</div></div>`;
+    <div class="ev"><button type="button" class="tag stbtn ${tagCls(stance)}" data-stk="${esc(key)}" data-tiph="${esc(tip)}" aria-haspopup="dialog">${esc(stance)}<span class="stmore" aria-hidden="true">›</span></button>${mem}${nk?nsTag(nk)+hgTag(nk)+elimTag(nk):''}</div></div>`;
 }
 function openStance(key){
   const r = STK[key]; if(!r) return;
