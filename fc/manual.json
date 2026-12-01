@@ -3217,5 +3217,32 @@
   "url": "https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/",
   "why": "Leader-vote scan 1 of 5, Dec 1 2026: stays Unclear; evidence refreshed (Boston Globe, Dec 1 2026).",
   "note": "Source: Boston Globe, Dec 1, 2026, https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/ ; AP via WGBH, Dec 1: she 'didn't immediately respond to a request for comment' on how she voted."
+ },
+ {
+  "who": "Josh Turek",
+  "key": "sch",
+  "new_stance": "Other",
+  "evidence": "Said he voted for Tammy Duckworth 'because he committed to voting for someone from the Midwest' (to reporters, Dec 1, 2026, per Politico's Sarah Ferris). Write-ins weren't allowed, so it counted as spoiled.",
+  "url": "https://x.com/sarahnferris/status/2127802355668422757",
+  "why": "Leader-vote deep scan, Dec 1 2026: stays Other; source upgraded from Wyatt's note to Sarah Ferris's X post (also relayed as a Washington Sun report).",
+  "note": "Source: Sarah Ferris on X, Dec 1, 2026 ('Iowa Sen-elect Josh Turek says he voted for Tammy Duckworth (!) because he committed to voting for someone from the Midwest'), https://x.com/sarahnferris/status/2127802355668422757 (X blocks automated reading; wording from the post's title). Spoiled-ballot rule: a blog citing Sen. Rosen says write-ins weren't allowed and were counted as spoiled (https://www.louisvelazquez.com/democrats-elect-chuck-schumer-as-senate-majority-leader/)."
+ },
+ {
+  "who": "Elizabeth Warren",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Declined to say how she voted: 'No comment' when CNN's Manu Raju asked after the Dec 1 vote; also no comment to reporters leaving the meeting. Schumer won 38–12.",
+  "url": "https://hotair.com/ed-morrissey/2026/12/01/breaking-the-schumer-shimmy-shake-succeeds-for-now-n3821501",
+  "why": "Leader-vote deep scan, Dec 1 2026: stays Unclear; adds Manu Raju's report (via Hot Air) to the Boston Globe's.",
+  "note": "Sources: Manu Raju (CNN) on X, Dec 1, 2026, quoted by Hot Air: 'Just asked Elizabeth Warren who she voted for. No comment', https://hotair.com/ed-morrissey/2026/12/01/breaking-the-schumer-shimmy-shake-succeeds-for-now-n3821501 ; Boston Globe, Dec 1, 2026, https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/"
+ },
+ {
+  "who": "Ben Ray Luján",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Didn't say how he voted: his Dec 1, 2026 statement congratulates 'Leader Schumer on his reelection' and thanks Van Hollen for running. Schumer won 38–12.",
+  "url": "https://www.lujan.senate.gov/newsroom/press-releases/lujan-statement-on-democratic-leadership-election/",
+  "why": "Leader-vote deep scan, Dec 1 2026: stays Unclear; evidence refreshed with his post-vote press release.",
+  "note": "Source: Luján press release, Dec 1, 2026, https://www.lujan.senate.gov/newsroom/press-releases/lujan-statement-on-democratic-leadership-election/"
  }
 ]
