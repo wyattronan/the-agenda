@@ -1,6 +1,6 @@
 {
- "as_of": "2026-11-29",
- "window": "2026-11-03/2026-11-29",
+ "as_of": "2026-11-30",
+ "window": "2026-11-03/2026-11-30",
  "scales": {
   "trump_alignment": "-2 open critic … +2 loyal",
   "economic": "-2 free-market/technocratic … +2 state-directed/populist",
@@ -1232,11 +1232,11 @@
    "role": "Senate GOP leader; unopposed for minority leader (Nov 10)",
    "posture": "Defender",
    "issues": {
-    "midterm_loss": "Defended the record (taxes, border, Cabinet, judges); named no causes at first; on Nov 18 said it was \"about the war\" and \"the economy\" (see Iran war). Called it a \"tough night\" in his first floor remarks (Nov 9). Re-elected leader unopposed Nov 10; promised to \"finish this legislative session strong\" and extend the calendar.",
+    "midterm_loss": "Defended the record (taxes, border, Cabinet, judges); named no causes at first; on Nov 18 said it was \"about the war\" and \"the economy\" (see Iran war). Called it a \"tough night\" in his first floor remarks (Nov 9). Re-elected leader unopposed Nov 10; promised to \"finish this legislative session strong\" and extend the calendar. Nov 30 (Senate floor, self-started): \"for the next two years we're going to have a Democrat-controlled Congress and a Republican president,\" and \"the only way... that anything meaningful is going to get done around here is through bipartisanship,\" but \"it will be up to Democrats whether they embrace that.\"",
     "trump": "Praised Trump.",
     "tariffs": null,
     "healthcare": null,
-    "immigration": null,
+    "immigration": "Nov 30 (Senate floor, self-started): accused Democrats of shutting down the Department of Homeland Security and trying to \"defund Border Patrol and immigration enforcement.\"",
     "iran_war": "Nov 18 (Fox): exit polls show \"it was about the war, it was about the economy... none of which any of our candidates had much control over\"; Nov 19: voted no on H.Con.Res. 93.",
     "stock_trading": null,
     "ai": null,
@@ -1244,7 +1244,7 @@
     "israel": null
    },
    "other_themes": "Vowed not to stand idly by against Democratic extremism.",
-   "sources": "Thune X post, Nov 4; AP, Nov 10; CBS News and AP, Nov 10; WJLA/Sinclair, Nov 19 (https://wjla.com/news/nation-world/gop-republican-reset-appears-unlikely-as-senate-house-congress-party-leaders-john-thune-mike-johnson-president-trump-dodge-blame-for-midterm-election-losses-rrt); U.S. Senate roll call 269, Nov 19 (https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00269.htm)",
+   "sources": "Thune X post, Nov 4; AP, Nov 10; CBS News and AP, Nov 10; WJLA/Sinclair, Nov 19 (https://wjla.com/news/nation-world/gop-republican-reset-appears-unlikely-as-senate-house-congress-party-leaders-john-thune-mike-johnson-president-trump-dodge-blame-for-midterm-election-losses-rrt); U.S. Senate roll call 269, Nov 19 (https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00269.htm); Thune floor remarks, Nov 30 (https://www.republicanleader.senate.gov/newsroom/remarks/thune-will-democrats-embrace-bipartisanship-in-the-next-congress/)",
    "map": {
     "trump_alignment": {
      "pre": 1,
