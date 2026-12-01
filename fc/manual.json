@@ -3317,5 +3317,54 @@
   "url": "https://www.washingtonsun.com/newsletters/schumers-big-morning",
   "why": "Leader-vote scan 2 of 5, Dec 1 2026: stays Unclear; refusal to disclose added.",
   "note": "Source: Washington Sun newsletter, Dec 1, 2026, https://www.washingtonsun.com/newsletters/schumers-big-morning (said the morning of the vote)."
+ },
+ {
+  "who": "Abdul El-Sayed",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Confirmed after the vote that he voted for Van Hollen: 'It's healthy to have debates' (Daily Wire interview, Dec 1, 2026); had endorsed him Nov 12.",
+  "url": "https://www.dailywire.com/news/el-sayed-insists-dems-are-united-after-backing-failed-bid-to-oust-schumer",
+  "why": "Leader-vote scan 3 of 5, Dec 1 2026: stays Oppose; post-vote confirmation replaces the pre-vote pledge.",
+  "note": "Source: Daily Wire, Dec 1, 2026 ('said El-Sayed, who confirmed he voted for Van Hollen'), https://www.dailywire.com/news/el-sayed-insists-dems-are-united-after-backing-failed-bid-to-oust-schumer"
+ },
+ {
+  "who": "Roy Cooper",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Wouldn't disclose his vote; leaving the Capitol said there's 'a lot of unity in the Democratic Caucus' (Dec 1, 2026).",
+  "url": "https://www.carolinajournal.com/coopers-senate-leadership-vote-undisclosed-as-schumer-wins/",
+  "why": "Leader-vote scan 3 of 5, Dec 1 2026: stays Unclear; post-vote non-disclosure added.",
+  "note": "Sources: Carolina Journal, Dec 1, 2026 ('Cooper's Senate leadership vote undisclosed as Schumer wins'), https://www.carolinajournal.com/coopers-senate-leadership-vote-undisclosed-as-schumer-wins/ ; Queen City News via Yahoo, Dec 1, https://www.yahoo.com/news/politics/articles/schumer-elected-senate-majority-leader-171854726.html"
+ },
+ {
+  "who": "Annie Andrews",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Refused to say how she voted in the Dec 1 secret ballot (CNN's Manu Raju, per Alaska's News Source); earlier called for 'generational change' (Nov 17, 2026).",
+  "url": "https://www.alaskasnewssource.com/2026/12/01/peltola-yet-say-how-she-voted-senate-democrat-leadership-election/",
+  "why": "Leader-vote scan 3 of 5, Dec 1 2026: stays Unclear; post-vote refusal added.",
+  "note": "Sources: Alaska's News Source, Dec 1, 2026, paraphrasing a Manu Raju X post that senators including Warren, Peltola and Andrews refused to say how they voted, https://www.alaskasnewssource.com/2026/12/01/peltola-yet-say-how-she-voted-senate-democrat-leadership-election/ ; MLive via Yahoo, Dec 1 ('did not publicly say who they voted for'), https://www.yahoo.com/news/politics/articles/leadership-vote-goes-south-schumer-173612664.html",
+  "hedge": "Pledged during the campaign not to back Schumer and called for 'generational change' on Nov 5; now says she's talking to both candidates and hasn't decided (Nov 17, 2026).",
+  "hedge_url": "https://www.newsfromthestates.com/article/after-calling-new-generation-leadership-sc-sen-elect-andrews-undecided-her-vote"
+ },
+ {
+  "who": "Mary Peltola",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Refused to say how she voted (CNN's Manu Raju, Dec 1, 2026); her office 'did not say how she voted' (Alaska Story). Earlier: 'I don't know' (Nov 2026).",
+  "url": "https://www.alaskasnewssource.com/2026/12/01/peltola-yet-say-how-she-voted-senate-democrat-leadership-election/",
+  "why": "Leader-vote scan 3 of 5, Dec 1 2026: stays Unclear; adds Raju's report of her refusal.",
+  "note": "Sources: Alaska's News Source, Dec 1, 2026, https://www.alaskasnewssource.com/2026/12/01/peltola-yet-say-how-she-voted-senate-democrat-leadership-election/ ; The Alaska Story, Dec 1, https://thealaskastory.com/peltola-back-in-washington-as-senate-democrats-pick-schumer-to-lead-new-majority/"
+ },
+ {
+  "who": "James Talarico",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Didn't publicly say how he voted in the Dec 1 secret ballot (MLive, Dec 1, 2026). Earlier: called for 'new blood,' then wanted to hear Schumer's vision (Nov 2026).",
+  "url": "https://www.yahoo.com/news/politics/articles/leadership-vote-goes-south-schumer-173612664.html",
+  "why": "Leader-vote scan 3 of 5, Dec 1 2026: stays Unclear; post-vote non-disclosure added.",
+  "note": "Source: MLive via Yahoo, Dec 1, 2026, https://www.yahoo.com/news/politics/articles/leadership-vote-goes-south-schumer-173612664.html",
+  "hedge": "Called for 'new blood' on the campaign trail; since winning says he'll meet both candidates and wants to hear Schumer's vision before committing (Nov 2026).",
+  "hedge_url": "https://www.pbs.org/newshour/politics/senate-leadership-vote-tests-newly-elected-democrats-promise-of-change"
  }
 ]
