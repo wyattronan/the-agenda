@@ -2940,7 +2940,7 @@ const TTK_SEN = (()=>{
   (()=>{ const sc=st=>Dm.filter(x=>(x.r.sch||[])[0]===st).length, yes=sc('Support'), ly=sc('Lean support'), no=sc('Oppose')+sc('Lean oppose'), lno=sc('Lean oppose'), Dv=Dm.filter(x=>(x.r.sch||[])[0]!=='N/A'), nv=Dm.filter(x=>(x.r.sch||[])[0]==='N/A').map(NOSCH_NAME), need=Math.floor(Dv.length/2)+1, un=Dv.length-yes-ly-no;
     const F=DECIDED.sch, nvT=nv.length?` ${nv.length===1?nv[0]+' didn\'t vote.':nv.slice(0,-1).join(', ')+' and '+nv[nv.length-1]+' didn\'t vote.'}`:'';
     if(F) return [`It's final: Schumer keeps the gavel, re-elected Democratic leader ${F.y}–${F.n} over Van Hollen on ${F.d.replace(/, \d{4}$/,'')}.`,
-   `He needed ${need} of ${Dv.length} in the secret ballot.${nvT} ${F.other[0].toUpperCase()+F.other.slice(1)}. ${no} Democrats are on record against him (${lno} of them softly); ${yes+ly} were on record for him, his own vote included.`];
+   `He needed ${need} of ${Dv.length} in the secret ballot.${nvT} ${F.other[0].toUpperCase()+F.other.slice(1)}. ${no} Democrats are on record against him${lno?` (${lno} of them softly)`:''} and ${yes+ly} for him, his own vote included; the other ${Dv.length-yes-ly-no} didn't say.`];
     return [`Schumer faces a challenge from Van Hollen to stay leader, with ${yes} votes locked in, his own included.`,
    `He needs ${need} of ${Dv.length} in December's secret ballot.${nv.length?` ${nv.length===1?nv[0]+' won\'t vote.':nv.slice(0,-1).join(', ')+' and '+nv[nv.length-1]+' won\'t vote.'}`:''}${ly?(ly===1?' One more leans his way.':` ${ly} more lean his way.`):''} ${no} Democrats say no, including Sanders and Van Hollen (${lno} of the ${no} softly); ${un} haven't committed.`]; })(),
   ["Democrats may have the votes to end the filibuster. Should they? When?",

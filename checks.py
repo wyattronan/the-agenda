@@ -12,6 +12,18 @@ for s in d["sen"]:
     for k, v in s["r"].items():
         if not (isinstance(v, list) and len(v) >= 2 and v[0]):
             problems.append(f"bad Senate cell {s['n']}/{k}")
+# A decided leader vote: the public record can't claim more votes than either side got.
+import re
+m = re.search(r"const DECIDED = \{sch:\{[^}]*?y:(\d+), n:(\d+)", html)
+if m:
+    fy, fn = int(m.group(1)), int(m.group(2))
+    st = [(s["r"].get("sch") or [""])[0] for s in d["sen"] if s.get("p") == "D"]
+    voters = sum(1 for x in st if x != "N/A")
+    pro = sum(1 for x in st if x in ("Support", "Lean support"))
+    con = sum(1 for x in st if x in ("Oppose", "Lean oppose"))
+    if pro > fy: problems.append(f"leader race: {pro} on record for Schumer but he got {fy}")
+    if con > voters - fy: problems.append(f"leader race: {con} on record against Schumer but only {voters - fy} ballots weren't his")
+    if "Lean oppose" in st: problems.append("leader race is final: Lean oppose cells should be Unclear")
 L = d.get("ladder", {})
 if not L or len(L.get("G", {})) != 50: problems.append("ladder scores missing")
 if problems:

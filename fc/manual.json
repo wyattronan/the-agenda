@@ -3148,5 +3148,38 @@
   "url": "https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html",
   "why": "Wyatt request, Dec 1 2026: result recorded; stance unchanged, evidence refreshed",
   "note": "Result: Yahoo News citing MS NOW, Dec 1, 2026, https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html ; AP: Democrats 'reelected Schumer behind closed doors by secret ballot' (Dec 1, 2026)."
+ },
+ {
+  "who": "Chris Pappas",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Didn't say how he voted in the Dec 1 secret ballot (Schumer won 38–12). Earlier: voters want 'a new generation of leadership in the Senate' (Nov 4, 2026); still undecided Nov 16 (NHPR).",
+  "url": "https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen",
+  "why": "Wyatt request, Dec 1 2026: Lean oppose → Unclear. The vote is over and by secret ballot; a lean from earlier remarks isn't a vote, and the record must square with the final 38–12 count (Van Hollen got 12).",
+  "note": "Source: https://www.nhpr.org/nh-news/2026-11-16/hassan-and-pappas-newhampshire-senate-majority-leader-schumer-vanhollen (NHPR, Nov 16, 2026); clip https://grabien.com/story?id=609582 (undated). Result: Yahoo News citing MS NOW, Dec 1, 2026, https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html",
+  "hedge": "Pitched 'a new generation of leadership' to New Hampshire voters (Nov 4, 2026); asked about Schumer since, says 'I appreciate his work, but I'm not going to make a decision now' (undated clip).",
+  "hedge_url": "https://grabien.com/story?id=609582"
+ },
+ {
+  "who": "Annie Andrews",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Didn't say how she voted in the Dec 1 secret ballot (Schumer won 38–12). Earlier: 'it's time for generational change' but undecided and talking to both candidates (Nov 17, 2026).",
+  "url": "https://www.newsfromthestates.com/article/after-calling-new-generation-leadership-sc-sen-elect-andrews-undecided-her-vote",
+  "why": "Wyatt request, Dec 1 2026: Lean oppose → Unclear. The vote is over and by secret ballot; a lean from earlier remarks isn't a vote, and the record must square with the final 38–12 count (Van Hollen got 12).",
+  "note": "Source: https://www.newsfromthestates.com/article/after-calling-new-generation-leadership-sc-sen-elect-andrews-undecided-her-vote (SC Daily Gazette, Nov 17, 2026); also https://www.pbs.org/newshour/politics/senate-leadership-vote-tests-newly-elected-democrats-promise-of-change (AP, Nov 23: no decision yet). Prompted, specific, press call with reporters. Result: Yahoo News citing MS NOW, Dec 1, 2026, https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html",
+  "hedge": "Pledged during the campaign not to back Schumer and called for 'generational change' on Nov 5; now says she's talking to both candidates and hasn't decided (Nov 17, 2026).",
+  "hedge_url": "https://www.newsfromthestates.com/article/after-calling-new-generation-leadership-sc-sen-elect-andrews-undecided-her-vote"
+ },
+ {
+  "who": "James Talarico",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Didn't say how he voted in the Dec 1 secret ballot (Schumer won 38–12). Earlier: called for 'new blood,' then wanted to hear Schumer's vision before committing (Nov 2026); uncommitted Nov 23 (AP).",
+  "url": "https://www.pbs.org/newshour/politics/senate-leadership-vote-tests-newly-elected-democrats-promise-of-change",
+  "why": "Wyatt request, Dec 1 2026: Lean oppose → Unclear. The vote is over and by secret ballot; a lean from earlier remarks isn't a vote, and the record must square with the final 38–12 count (Van Hollen got 12).",
+  "note": "Source: https://www.pbs.org/newshour/politics/senate-leadership-vote-tests-newly-elected-democrats-promise-of-change (AP, Nov 23, 2026). Result: Yahoo News citing MS NOW, Dec 1, 2026, https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html",
+  "hedge": "Called for 'new blood' on the campaign trail; since winning says he'll meet both candidates and wants to hear Schumer's vision before committing (Nov 2026).",
+  "hedge_url": "https://www.pbs.org/newshour/politics/senate-leadership-vote-tests-newly-elected-democrats-promise-of-change"
  }
 ]
