@@ -431,6 +431,27 @@ footer{border-top:3px solid var(--ink);padding-top:12px}
 @media (prefers-reduced-motion:reduce){.vbar i{transition:none}}
 /* pass / win celebration */
 .detail,.pscore{position:relative;overflow:hidden}
+/* final-result scoreboard: pops up over a decided measure's vote panel; close it to inspect each vote */
+.fbo{position:absolute;inset:0;z-index:25;display:grid;place-items:center;padding:14px;background:color-mix(in srgb,var(--bg) 74%,transparent)}
+.fbo[hidden]{display:none}
+.fbo-card{width:min(540px,100%);background:var(--ink);border:3px solid var(--ink);border-radius:12px;box-shadow:6px 6px 0 color-mix(in srgb,var(--ink) 35%,transparent);overflow:hidden;color:#FFFCF3}
+.fbo-hd{display:flex;align-items:center;gap:10px;padding:6px 6px 6px 18px;background:var(--hl);color:var(--hl-ink)}
+.fbo-hd b{font-family:var(--poster);font-weight:400;font-size:26px;text-transform:uppercase;letter-spacing:.04em;line-height:1}
+.fbo-hd span{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-left:auto}
+.fbo-x{width:44px;height:44px;flex:none;display:grid;place-items:center;border:2px solid var(--ink);border-radius:8px;background:var(--surface);color:var(--ink);cursor:pointer}
+.fbo-x:hover,.fbo-x:focus-visible{background:var(--ink);color:var(--hl)}
+.fbo-x svg{width:18px;height:18px;stroke:currentColor;stroke-width:2.6;fill:none;stroke-linecap:round}
+.fbo-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--ink)}
+.fbo-c{background:#232C44;padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;border-top:6px solid var(--neutral);min-width:0}
+.fbo-c.y{border-top-color:var(--yes)}.fbo-c.n{border-top-color:var(--no)}.fbo-c.o{border-top-color:var(--oth)}
+.fbo-c small{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#C9D1E0}
+.fbo-c strong{font-family:var(--poster);font-weight:400;font-size:clamp(44px,7vw,72px);line-height:.9;color:#FFFCF3}
+.fbo-c em{font-style:normal;font-size:12px;font-weight:700;line-height:1.3;color:#C9D1E0;min-height:1.3em}
+.fbo-c.y em{color:#9FD0B2;text-transform:uppercase;letter-spacing:.08em}
+.fbo-ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 14px;padding:8px 18px 10px;font-size:12.5px;color:#C9D1E0}
+.fbo-ft button{border:0;background:none;padding:6px 0;font:inherit;font-weight:800;color:#FFFCF3;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.fbo-ft button:hover,.fbo-ft button:focus-visible{color:var(--hl)}
+@media (max-width:520px){.fbo-c{padding:10px 10px 12px}.fbo-c small{font-size:10.5px;letter-spacing:.06em}.fbo-hd b{font-size:22px}.fbo-hd span{font-size:10.5px}}
 .stamp{position:absolute;inset:0;display:grid;place-items:center;z-index:30;pointer-events:none;background:color-mix(in srgb,var(--bg) 55%,transparent);animation:stampbg .25s ease-out}
 .stamp-in{display:grid;gap:4px;text-align:center;padding:12px 26px;border:5px solid var(--ink);background:var(--hl);color:var(--hl-ink);transform:rotate(-4deg);box-shadow:8px 8px 0 var(--ink);animation:stampin .5s cubic-bezier(.2,1.6,.4,1)}
 .stamp.dem .stamp-in{background:var(--dem);color:#fff}.stamp.rep .stamp-in{background:var(--rep);color:#fff}
@@ -2934,7 +2955,9 @@ function ttkFirst(box){ if(!box.dataset.ttkp){ box.dataset.ttkp='1'; ttkAnim(box
 const ENACTED = {};   // e.g. {k:{d:'Jul 11, 2026', how:'Became law on ...'}}
 // Senate votes that are over and final (not laws), e.g. the leader election. The result replaces the live verdict and the measure carries a "Final" tag.
 // y/n are the reported tally; other = votes cast for neither candidate. Cells keep each senator's public record (the ballot was secret).
+// board: the pop-up scoreboard over the vote panel (yl/nl = column names; o = ballots for neither, ol/os = that column's label and note).
 const DECIDED = {sch:{d:'Dec 1, 2026', y:38, n:12, win:'Schumer re-elected', other:'Turek wrote in Duckworth and three ballots were spoiled',
+  board:{title:'Leader vote', yl:'Schumer', nl:'Van Hollen', o:4, ol:'Spoiled ballots', os:'(1 confirmed write-in)'},
   how:'Senate Democrats re-elected Schumer leader for the next Congress by secret ballot on Dec 1, 2026, 38–12 over Van Hollen (MS NOW via Yahoo News).'}};
 const lawTag = k => ENACTED[k] ? `<span class="lawtag" tabindex="0" data-tip="${ENACTED[k].how}">Law · ${ENACTED[k].d}</span>`
   : DECIDED[k] ? `<span class="lawtag" tabindex="0" data-tip="${esc(DECIDED[k].how)}">Final · ${DECIDED[k].d}</span>` : '';
@@ -3158,6 +3181,18 @@ function paintChamber(svg, vals, label){
 }
 let lastPass = {k:null, pass:false, t:0};
 const PASSMSG = {fil:['The filibuster is gone','From now on, bills need only a simple majority (51) unless you adjust the rules'], sch:['Schumer keeps the gavel','Re-elected Democratic leader'], heg:['Hegseth convicted','Removed from office by the Senate'], termlim:['Passed the Senate','On to the House and 38 states']};
+const FBO_KEY = k=>'agenda.fbo.closed.'+k;
+function fboClosed(k){ try{ return sessionStorage.getItem(FBO_KEY(k))==='1'; }catch(e){ return !!(fboClosed.mem||{})[k]; } }
+function fboSet(k, closed){ fboClosed.mem=Object.assign(fboClosed.mem||{}, {[k]:closed}); try{ closed ? sessionStorage.setItem(FBO_KEY(k),'1') : sessionStorage.removeItem(FBO_KEY(k)); }catch(e){} }
+function fboHtml(k){
+  const F=DECIDED[k], B=F&&F.board; if(!B) return '';
+  const tot=F.y+F.n+B.o, col=(c,l,v,note)=>`<div class="fbo-c ${c}"><small>${esc(l)}</small><strong>${v}</strong><em>${note?esc(note):'&#160;'}</em></div>`;
+  return `<div class="fbo" role="region" aria-label="Final result"${fboClosed(k)?' hidden':''}><div class="fbo-card">
+    <div class="fbo-hd"><b>Final</b><span>${esc(B.title)} · ${esc(F.d)}</span><button type="button" class="fbo-x" data-fbo-close aria-label="Close the final result to inspect each vote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="fbo-g">${col('y',B.yl,F.y,F.y>=need(k)?'Winner':'')}${col('n',B.nl,F.n,F.n>=need(k)?'Winner':'')}${col('o',B.ol,B.o,B.os)}</div>
+    <div class="fbo-ft"><span>${tot} ballots · ${need(k)} needed · secret ballot</span><button type="button" data-fbo-close>Inspect each vote ↓</button></div>
+  </div></div>`;
+}
 function renderDetail(){
   const k=cur, v=verdict(k), c=v.c, el=eligible(k), N=el.length;
   const pct = n=>(100*n/N).toFixed(3)+'%';
@@ -3177,7 +3212,7 @@ function renderDetail(){
       <div class="dhead"><div class="ttl"><h2 class="dttl"><span class="dico" title="${esc(tc(a[1]))}">${icon(a[0])}</span><span>${mtitle('sen',k,FULL(k))}${topTag('sen',k)}${lawTag(k)}</span></h2>${descHtml('sen',k)}${dBtns('sen',k)}</div></div>
       <div class="vrow"><div class="nums3"><div><div class="big y" id="d-y"></div><div class="small">yes</div></div><div><div class="big u" id="d-u"></div><div class="small">undecided</div></div><div><div class="big n" id="d-n"></div><div class="small">no</div></div><div id="d-ow" hidden><div class="big o" id="d-o"></div><div class="small">other</div></div></div><span class="pill" id="d-pill"></span></div>
       <div class="vbar-wrap"><div class="vbar" id="d-bar" style="--n:${N}"><i class="sy" id="d-sy"></i><i class="su" id="d-su"></i><i class="so" id="d-so"></i><i class="sn" id="d-sn"></i><span class="vhit" id="d-hit" style="grid-template-columns:repeat(${N},minmax(0,1fr))"></span></div><div class="marks">${marks.join('')}</div></div>
-      ${DECIDED[k]?`<p class="explain"><b>Final result, ${DECIDED[k].d}:</b> ${esc(DECIDED[k].win)} ${DECIDED[k].y}–${DECIDED[k].n} by secret ballot; ${esc(DECIDED[k].other)}. The bar and cards show each senator's public record, not their ballot.</p>`:''}
+      ${DECIDED[k]?`<p class="explain"><b>Final result, ${DECIDED[k].d}:</b> ${esc(DECIDED[k].win)} ${DECIDED[k].y}–${DECIDED[k].n} by secret ballot; ${esc(DECIDED[k].other)}. The bar and cards show each senator's public record, not their ballot.${DECIDED[k].board?` <button type="button" class="linkbtn" data-fbo-open>Show the final scoreboard</button>`:''}</p>${fboHtml(k)}`:''}
 `;
   }
   $('d-y').textContent=c.y; $('d-u').textContent=c.u; $('d-n').textContent=c.n;
@@ -3364,6 +3399,13 @@ $('smside').addEventListener('click',e=>{
 $('sview').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; sview=b.dataset.v; renderList(); persist(); });
 function renderSenate(){ if(!$('sttk').firstChild){ $('sttk').innerHTML = ttkHtml(TTK_SEN, 'Counts are researched positions, before your edits.'); ttkFirst($('sttk')); } sNav.draw(); renderRules(); renderDetail(); renderList(); persist(); }
 $('list').addEventListener('click',e=>onCardClick(e,(id,v)=>{ votes[id][cur]=v; sNav.draw(); renderRules(); renderDetail(); renderList(); persist(); }));
+// Final-result scoreboard: close it to inspect each vote; "Show the final scoreboard" brings it back.
+$('detail').addEventListener('click',e=>{
+  const box=$('detail'), ov=box.querySelector('.fbo'); if(!ov) return;
+  if(e.target.closest('[data-fbo-close]')){ ov.hidden=true; fboSet(cur,true); const o=box.querySelector('[data-fbo-open]'); if(o) o.focus(); }
+  else if(e.target.closest('[data-fbo-open]')){ ov.hidden=false; fboSet(cur,false); const x=ov.querySelector('.fbo-x'); if(x) x.focus(); }
+});
+$('detail').addEventListener('keydown',e=>{ const ov=$('detail').querySelector('.fbo'); if(e.key==='Escape' && ov && !ov.hidden && ov.contains(document.activeElement)){ ov.hidden=true; fboSet(cur,true); const o=$('detail').querySelector('[data-fbo-open]'); if(o) o.focus(); } });
 $('fmode').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; fmode=b.dataset.m; renderSenate(); });
 ['q','fp','fv'].forEach(id=>$(id).addEventListener('input',renderList));
 // Sorting only orders the cards, so picking a sort while on the map switches to the card list.
