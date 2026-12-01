@@ -3244,5 +3244,78 @@
   "url": "https://www.lujan.senate.gov/newsroom/press-releases/lujan-statement-on-democratic-leadership-election/",
   "why": "Leader-vote deep scan, Dec 1 2026: stays Unclear; evidence refreshed with his post-vote press release.",
   "note": "Source: Luján press release, Dec 1, 2026, https://www.lujan.senate.gov/newsroom/press-releases/lujan-statement-on-democratic-leadership-election/"
+ },
+ {
+  "who": "Tim Kaine",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Backed Schumer in the Dec 1 vote, telling The Intercept one reason was his role in winning the majority: 'nobody whose name wasn't on the ballot worked any harder than Chuck Schumer' (Dec 1, 2026).",
+  "url": "https://theintercept.com/2026/12/01/schumer-van-hollen-senate-leader-vote/",
+  "why": "Leader-vote scan 2 of 5, Dec 1 2026: Unclear → Support (post-vote; he'd said Nov 30 he'd 'talk about it after the vote').",
+  "hedge": "Backed Schumer in June ('one of the best majority leaders'); since Van Hollen's challenge says he's undecided while praising Schumer's win and saying voters want change (Jun 28 and Nov 16, 2026).",
+  "note": "Source: The Intercept, Dec 1, 2026, 1:33 p.m. ET: 'Sen. Tim Kaine, D-Va., told The Intercept one reason he backed Schumer was his role in helping secure a Democratic majority', https://theintercept.com/2026/12/01/schumer-van-hollen-senate-leader-vote/ . Blue Virginia's headline says he gave a nominating speech for Schumer (page not readable). Earlier: undecided (Nov 2026)."
+ },
+ {
+  "who": "Jon Ossoff",
+  "key": "sch",
+  "new_stance": "Other",
+  "evidence": "Abstained: his spokesperson said 'Sen. Ossoff voted for neither candidate, abstaining in today's leadership election' and congratulated Schumer (Dec 1, 2026).",
+  "url": "https://theworldsignal.com/article/ossoff-skips-senate-democratic-leadership-vote-abstains",
+  "why": "Leader-vote scan 2 of 5, Dec 1 2026: Unclear → Other (voted for neither candidate).",
+  "note": "Source: spokesperson statement, Dec 1, 2026, reported by The Hill ('Jon Ossoff abstains from Senate Democratic leadership election', https://thehill.com/homenews/senate/6251822-ossoff-abstains-senate-leadership-vote/ , not readable here); read via The World Signal, https://theworldsignal.com/article/ossoff-skips-senate-democratic-leadership-vote-abstains and Beloud's copy (https://www.beloud.com/news/150263420). Whether an abstention counts among the 4 spoiled ballots isn't stated."
+ },
+ {
+  "who": "Adam Hamilton",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Voted for Van Hollen: 'Today, I voted to support new leadership in the Democratic caucus' (statement after the vote, Dec 1, 2026); AP says he said he voted for Van Hollen.",
+  "url": "https://johnsoncountypost.com/2026/12/01/adam-hamilton-van-hollen-vote-302933/",
+  "why": "Leader-vote scan 2 of 5, Dec 1 2026: stays Oppose; post-vote confirmation replaces the campaign pledge.",
+  "note": "Sources: Johnson County Post, Dec 1, 2026 ('Kansas' Adam Hamilton voted for Van Hollen, not Schumer'), https://johnsoncountypost.com/2026/12/01/adam-hamilton-van-hollen-vote-302933/ ; KWCH, Dec 1, https://www.kwch.com/2026/12/01/hamilton-says-he-backed-van-hollen-senate-democratic-leader/ ; AP via The Item, https://www.theitem.com/stories/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen,449217 ; TIME, Dec 1."
+ },
+ {
+  "who": "Juliana Stratton",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Said after the vote she 'did not support Senator Schumer' but didn't say whom she voted for; 'the face of our caucus is not Chuck Schumer, Chris Van Hollen, or any singular leader' (X, Dec 1, 2026).",
+  "url": "https://www.yahoo.com/news/politics/articles/senators-voted-van-hollen-over-174718662.html",
+  "why": "Leader-vote scan 2 of 5, Dec 1 2026: stays Oppose (didn't vote for Schumer); post-vote statement added. Her pick (Van Hollen or a spoiled ballot) isn't stated.",
+  "note": "Sources: TIME via Yahoo, Dec 1, 2026, https://www.yahoo.com/news/politics/articles/senators-voted-van-hollen-over-174718662.html ; Chicago Sun-Times, Dec 1 ('has not confirmed whether she supported Van Hollen, or any other senator'), https://chicago.suntimes.com/us-senate/2026/12/01/chuck-schumer-democratic-senate-leader-van-hollen-duckworth-stratton"
+ },
+ {
+  "who": "Bernie Sanders",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "After the vote: 'Obviously the results were not what I wanted, but our job is now to go forward' (Dec 1, 2026); had said Nov 10 he wouldn't support Schumer.",
+  "url": "https://www.wcax.com/2026/12/01/sanders-disappointed-schumer-wins-senate-leadership-race/",
+  "why": "Leader-vote scan 2 of 5, Dec 1 2026: stays Oppose; post-vote reaction added.",
+  "note": "Sources: WCAX, Dec 1, 2026, https://www.wcax.com/2026/12/01/sanders-disappointed-schumer-wins-senate-leadership-race/ ; USA TODAY via Central Oregon Daily, Dec 1, https://www.centraloregondaily.com/news/politics/democrats-elect-chuck-schumer-as-leader-in-vote-that-pitted-progressives-vs-establishment/article_6fce1370-0969-5fb2-b70e-2d660a0b7118.html"
+ },
+ {
+  "who": "Mary Peltola",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Didn't say how she voted: 'Peltola's office did not say how she voted' (Alaska Story, Dec 1, 2026). Earlier: 'I don't know... to be continued after Thanksgiving' (Nov 2026).",
+  "url": "https://thealaskastory.com/peltola-back-in-washington-as-senate-democrats-pick-schumer-to-lead-new-majority/",
+  "why": "Leader-vote scan 2 of 5, Dec 1 2026: stays Unclear; post-vote non-answer added.",
+  "note": "Source: The Alaska Story, Dec 1, 2026, https://thealaskastory.com/peltola-back-in-washington-as-senate-democrats-pick-schumer-to-lead-new-majority/"
+ },
+ {
+  "who": "Tammy Duckworth",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Hasn't said how she voted; her office didn't respond to a request for comment after the Dec 1 ballot (Chicago Sun-Times). Turek wrote her in.",
+  "url": "https://chicago.suntimes.com/us-senate/2026/12/01/chuck-schumer-democratic-senate-leader-van-hollen-duckworth-stratton",
+  "why": "Leader-vote scan 2 of 5, Dec 1 2026: stays Unclear; post-vote non-answer added.",
+  "note": "Source: Chicago Sun-Times / WBEZ, Dec 1, 2026, https://chicago.suntimes.com/us-senate/2026/12/01/chuck-schumer-democratic-senate-leader-van-hollen-duckworth-stratton"
+ },
+ {
+  "who": "John Hickenlooper",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Won't say: 'It's a private ballot for a reason'; asked if he'd reveal his pick, 'Probably not' (Washington Sun, Dec 1, 2026). Earlier joked about flipping a coin.",
+  "url": "https://www.washingtonsun.com/newsletters/schumers-big-morning",
+  "why": "Leader-vote scan 2 of 5, Dec 1 2026: stays Unclear; refusal to disclose added.",
+  "note": "Source: Washington Sun newsletter, Dec 1, 2026, https://www.washingtonsun.com/newsletters/schumers-big-morning (said the morning of the vote)."
  }
 ]
