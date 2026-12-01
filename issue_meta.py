@@ -71,7 +71,7 @@ DROPPED = {"gastax", "meat", "repair", "termlim", "gouge", "downpay", "heg", "ro
 
 WHY = {
     "fil": "Changing the rule by precedent (the 'nuclear option') needs a simple majority. At 50–50, VP Vance breaks the tie against it, so 51 is the real number.",
-    "sch": "Decided by secret ballot inside the Democratic caucus in early December. Schumer needs a simple majority of caucus members; Republicans don't vote.",
+    "sch": "Decided by secret ballot inside the Democratic caucus on Dec 1, 2026: Schumer was re-elected 38–12 over Van Hollen. He needed a simple majority of the members voting; Republicans don't vote.",
     "isr": "Arms-sale disapproval resolutions are privileged under the Arms Export Control Act, so they can't be filibustered: 51 passes the Senate. Trump would veto, which takes 67 to override.",
     "iran": "War Powers Act joint resolutions get expedited, filibuster-proof votes, so 51 passes the Senate. Trump would veto, which takes 67 to override.",
     "tariff": "Resolutions ending a national emergency under the National Emergencies Act are privileged, so ending the tariff emergencies takes 51. The Trade Review Act itself is an ordinary bill (60 while the filibuster stands). Trump would veto either; 67 overrides.",

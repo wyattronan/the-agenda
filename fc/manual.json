@@ -3103,5 +3103,50 @@
   "why": "Wyatt request, Nov 30 2026 (Igor Bobic X post, screenshot supplied by Wyatt; NBC Connecticut, Nov 30): Murphy won't take part in the Dec 1 leader election",
   "note": "Sources: NBC Connecticut, Nov 30, 2026: Murphy 'will not vote by proxy' and his office said he 'remains focused on his rehabilitation and will not be participating in tomorrow's election', https://www.nbcconnecticut.com/news/local/blumenthal-backs-schumer-for-majority-leader-murphy-not-voting/3800755/ ; Igor Bobic (HuffPost) on X, Nov 30, 2026, quoting the same spokesperson statement and 'will be back next year' (screenshot supplied by Wyatt; X blocks automated reading). He never stated a position on Schumer vs. Van Hollen; earlier record: told NH Democrats 'we need more effective leadership' (Nov 2025) but on Meet the Press said only that the caucus is 'united' (Mar 22, 2026).",
   "hedge": ""
+ },
+ {
+  "who": "Peter Welch",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Revealed after the secret ballot that he voted for Van Hollen (Dec 1, 2026); had told Punchbowl he was undecided (Nov 17). Schumer won 38–12.",
+  "url": "https://x.com/JulianAndreone",
+  "why": "Wyatt request, Dec 1 2026 (Julian Andreone X post listing Welch under 'Revealed Van Hollen vote after', screenshot supplied by Wyatt): Unclear → Oppose. Latest action is the vote itself.",
+  "note": "Source: X post by Julian Andreone (@JulianAndreone), Dec 1, 2026; screenshot supplied by Wyatt (X blocks automated reading). No news report of Welch's vote found yet. Result: Yahoo News citing MS NOW, Dec 1, 2026, https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html"
+ },
+ {
+  "who": "Ed Markey",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Said on X he voted for Van Hollen in the secret ballot: 'Now we must unify... and deliver the bold, progressive agenda' (Dec 1, 2026). Schumer won 38–12.",
+  "url": "https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race",
+  "why": "Wyatt request, Dec 1 2026 (Al Jazeera, Dec 1 2026, quoting Markey's X post): Lean oppose → Oppose. Latest action is the vote itself.",
+  "note": "Source: Al Jazeera, Dec 1, 2026, https://www.aljazeera.com/news/2026/12/1/democrats-pick-old-guard-schumer-in-senate-majority-leader-race ; earlier record: WAMC, Nov 17, 2026 ('new strategies, new leadership')."
+ },
+ {
+  "who": "Josh Turek",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Wrote in Tammy Duckworth rather than vote for Schumer in the secret ballot (Dec 1, 2026); had said 'I like both' (Nov 16). Schumer won 38–12.",
+  "url": "https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html",
+  "why": "Wyatt request, Dec 1 2026: Unclear → Oppose (a vote for someone other than Schumer). Latest action is the vote itself.",
+  "note": "Source for the Duckworth write-in: Wyatt, Dec 1, 2026; not yet confirmed in a news report found (Iowa GOP release, Dec 1, says only that he 'cast his vote behind closed doors': https://iowagop.org/who-did-josh-turek-support-for-senate-majority-leader-iowans-deserve-answers/). Result: Yahoo News citing MS NOW, Dec 1, 2026, https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html"
+ },
+ {
+  "who": "Chuck Schumer",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Re-elected Democratic leader for the next Congress, 38–12 over Van Hollen, by secret ballot (Dec 1, 2026).",
+  "url": "https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html",
+  "why": "Wyatt request, Dec 1 2026: result recorded; stance unchanged, evidence refreshed",
+  "note": "Result: Yahoo News citing MS NOW, Dec 1, 2026, https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html ; AP: Democrats 'reelected Schumer behind closed doors by secret ballot' (Dec 1, 2026)."
+ },
+ {
+  "who": "Chris Van Hollen",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Challenged Schumer for leader ('we need new leadership,' Nov 12, 2026) and lost the caucus secret ballot 38–12 (Dec 1, 2026).",
+  "url": "https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html",
+  "why": "Wyatt request, Dec 1 2026: result recorded; stance unchanged, evidence refreshed",
+  "note": "Result: Yahoo News citing MS NOW, Dec 1, 2026, https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html ; AP: Democrats 'reelected Schumer behind closed doors by secret ballot' (Dec 1, 2026)."
  }
 ]

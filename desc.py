@@ -2,7 +2,7 @@
 SEN = {
     "heg": "If the House impeaches Defense Secretary Pete Hegseth, a Senate trial decides whether to remove him; Rep. Thomas Massie's impeachment resolution was referred to committee 211–204 on Nov 10, 2026, effectively ending it this Congress.",
  "fil": "Changes Senate rules so most bills can pass with a simple majority instead of 60 votes, which would let a Democratic majority move much of this agenda without Republican support.",
- "sch": "Decides whether Chuck Schumer stays as leader of the Senate Democratic caucus, which shapes who sets the floor schedule and the party's strategy for the next two years.",
+ "sch": "Decided whether Chuck Schumer stays as leader of the Senate Democratic caucus, which shapes who sets the floor schedule and the party's strategy for the next two years. Democrats re-elected him on Dec 1, 2026.",
  "m4a": "Replaces private insurance with a single public plan covering every American, ending premiums and deductibles but requiring large new federal taxes to pay for it.",
  "aca": "Brings back the larger ACA marketplace subsidies that expired after 2025, lowering premiums for millions of people who buy their own coverage.",
  "medicaid": "Reverses the Medicaid funding cuts and new work requirements in the 2025 One Big Beautiful Bill Act, keeping coverage for people projected to lose it.",
