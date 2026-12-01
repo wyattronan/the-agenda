@@ -782,7 +782,7 @@
  "sen:Colom|road": ["Unclear", null],
  "sen:Colom|roe": ["Mixed", null],
  "sen:Colom|rural": ["Support", null],
- "sen:Colom|sch": ["Unclear", null],
+ "sen:Colom|sch": ["Support", "2026-12-01"],
  "sen:Colom|snap": ["Unclear", null],
  "sen:Colom|ssm": ["Unclear", null],
  "sen:Colom|stock": ["Lean support", null],

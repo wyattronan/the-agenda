@@ -3190,5 +3190,32 @@
   "url": "https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html",
   "why": "Wyatt request, Dec 1 2026: Oppose → Other. He voted for neither candidate (wrote in Duckworth), so he isn't counted as a Van Hollen vote; shown in the 'Other' color.",
   "note": "Source for the Duckworth write-in: Wyatt, Dec 1, 2026; not yet confirmed in a news report found (Iowa GOP release, Dec 1, says only that he 'cast his vote behind closed doors': https://iowagop.org/who-did-josh-turek-support-for-senate-majority-leader-iowans-deserve-answers/). Result: Yahoo News citing MS NOW, Dec 1, 2026, https://www.yahoo.com/news/us/article/schumer-elected-by-democrats-to-become-next-senate-majority-leader-155257585.html"
+ },
+ {
+  "who": "Scott Colom",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Backed Schumer in the Dec 1 leader vote: 'I decided Senator Schumer is best positioned to help me get results for Mississippi' (campaign statement, Dec 1, 2026). Earlier 'in listening mode' (Nov 2026).",
+  "url": "https://magnoliatribune.com/2026/12/01/schumer-will-be-senate-majority-leader-in-next-congress/",
+  "why": "Wyatt request, Dec 1 2026 (leader-vote scan 1 of 5): Unclear → Support. Post-vote statement after Schumer's Capitol news conference; Wyatt also saw Colom say he voted for Schumer.",
+  "note": "Source: Magnolia Tribune, Dec 1, 2026 (updated with the campaign statement), https://magnoliatribune.com/2026/12/01/schumer-will-be-senate-majority-leader-in-next-congress/ . The statement says he decided Schumer is best positioned; the ballot itself was secret."
+ },
+ {
+  "who": "Peter Welch",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Voted for Van Hollen: 'I believe Chris Van Hollen has a clear vision for the change we need, which is why I voted for him for Senate Leader' (X post, Dec 1, 2026).",
+  "url": "https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/",
+  "why": "Leader-vote scan 1 of 5, Dec 1 2026: stance unchanged (Oppose); source upgraded from the Andreone screenshot to Welch's own X post as quoted by the Boston Globe.",
+  "note": "Source: Boston Globe, Dec 1, 2026, quoting Welch's X post, https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/ ; also The New Republic, Dec 1 (https://newrepublic.com/post/218460/chuck-schumer-wins-senate-leader-chris-van-hollen); earlier: Julian Andreone X post (screenshot supplied by Wyatt)."
+ },
+ {
+  "who": "Elizabeth Warren",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Declined to say how she voted: no comment to reporters leaving the Dec 1 caucus meeting; had repeatedly declined to say beforehand. Schumer won 38–12.",
+  "url": "https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/",
+  "why": "Leader-vote scan 1 of 5, Dec 1 2026: stays Unclear; evidence refreshed (Boston Globe, Dec 1 2026).",
+  "note": "Source: Boston Globe, Dec 1, 2026, https://www.bostonglobe.com/2026/12/01/nation/chris-van-hollen-chuck-schumer-markey-warren/ ; AP via WGBH, Dec 1: she 'didn't immediately respond to a request for comment' on how she voted."
  }
 ]
