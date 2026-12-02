@@ -3435,5 +3435,55 @@
   "url": "https://focalnews.org/chicago-il/politics/stratton-votes-against-schumer-for-senate-leader-duckworth-silent-on-secret-ballot",
   "why": "Leader-vote scan 4 of 5, Dec 1 2026: stays Oppose (not Schumer); not counted toward the tie-out until she says Van Hollen or neither.",
   "note": "Sources: Focal News, Dec 1, 2026, https://focalnews.org/chicago-il/politics/stratton-votes-against-schumer-for-senate-leader-duckworth-silent-on-secret-ballot ; TIME via Yahoo, Dec 1 ('did not support Senator Schumer'), https://www.yahoo.com/news/politics/articles/senators-voted-van-hollen-over-174718662.html ; Chicago Sun-Times, Dec 1."
+ },
+ {
+  "who": "Andy Kim",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Voted for Schumer: 'I supported Senator Schumer for Leader and Senator Schatz for Whip' (statement, Dec 1, 2026).",
+  "url": "https://newjerseyglobe.com/congress/kim-backed-schumer-for-senate-majority-leader/",
+  "why": "Leader-vote scan 5 of 5, Dec 1 2026: Unclear → Support (his own post-vote statement).",
+  "note": "Source: New Jersey Globe (David Wildstein), Dec 1, 2026, 7:08 p.m. ET, https://newjerseyglobe.com/congress/kim-backed-schumer-for-senate-majority-leader/ . Earlier: stayed neutral, wanted the caucus to follow its rules on timing (Nov 2026).",
+  "voted": "schumer"
+ },
+ {
+  "who": "Cory Booker",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Hasn't said himself; 'sources close to' him told the New Jersey Globe he voted for Schumer (Dec 1, 2026). Earlier: 'This is a time for new leadership' (MS NOW, late Nov).",
+  "url": "https://newjerseyglobe.com/congress/kim-backed-schumer-for-senate-majority-leader/",
+  "why": "Leader-vote scan 5 of 5, Dec 1 2026: stays Unclear; an anonymous-source report isn't his own word, so it doesn't count toward the tie-out.",
+  "note": "Source: New Jersey Globe, Dec 1, 2026, https://newjerseyglobe.com/congress/kim-backed-schumer-for-senate-majority-leader/",
+  "hedge": "Told a New Jersey audience in Aug 2026 'it's time for new leadership' in the Senate; since Van Hollen's challenge stays neutral, calling it a 'family conversation' (Aug 26 and Nov 2026).",
+  "hedge_url": "https://newjerseyglobe.com/congress/booker-calls-for-generational-change-in-senate-democratic-leadership/amp/"
+ },
+ {
+  "who": "Alex Padilla",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Wouldn't say how he voted; his office said only 'The Senate Democratic caucus has chosen Senator Schumer to serve as leader' (Dec 1, 2026).",
+  "url": "https://www.yahoo.com/news/politics/articles/californias-senators-wont-voted-lead-225953209.html",
+  "why": "Leader-vote scan 5 of 5, Dec 1 2026: stays Unclear; office declined to say.",
+  "note": "Source: San Francisco Chronicle (Hannah Wiley) via Yahoo, Dec 1, 2026 ('did not respond directly to questions' about their votes), https://www.yahoo.com/news/politics/articles/californias-senators-wont-voted-lead-225953209.html"
+ },
+ {
+  "who": "Adam Schiff",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Wouldn't say how he voted; his office said the majority is 'unified around the same core principles, priorities and gameplan' (Dec 1, 2026).",
+  "url": "https://www.yahoo.com/news/politics/articles/californias-senators-wont-voted-lead-225953209.html",
+  "why": "Leader-vote scan 5 of 5, Dec 1 2026: stays Unclear; office declined to say.",
+  "note": "Source: San Francisco Chronicle via Yahoo, Dec 1, 2026, https://www.yahoo.com/news/politics/articles/californias-senators-wont-voted-lead-225953209.html"
+ },
+ {
+  "who": "James Talarico",
+  "key": "sch",
+  "new_stance": "Unclear",
+  "evidence": "Didn't disclose his vote in the Dec 1 secret ballot (NBC, MLive, Dec 1, 2026). Earlier: called for 'new blood,' then wanted to hear Schumer's vision (Nov 2026).",
+  "url": "https://www.yahoo.com/news/politics/articles/democrats-promise-change-collides-washington-221537997.html",
+  "why": "Leader-vote scan 5 of 5, Dec 1 2026: stays Unclear; NBC: he 'did not disclose his vote.'",
+  "note": "Sources: NBC News 'From the Politics Desk' via Yahoo, Dec 1, 2026, https://www.yahoo.com/news/politics/articles/democrats-promise-change-collides-washington-221537997.html ; MLive via Yahoo, Dec 1.",
+  "hedge": "Called for 'new blood' on the campaign trail; since winning says he'll meet both candidates and wants to hear Schumer's vision before committing (Nov 2026).",
+  "hedge_url": "https://www.pbs.org/newshour/politics/senate-leadership-vote-tests-newly-elected-democrats-promise-of-change"
  }
 ]

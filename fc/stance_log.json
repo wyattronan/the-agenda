@@ -2234,7 +2234,7 @@
  "sen:Kim|road": ["Support", null],
  "sen:Kim|roe": ["Support", null],
  "sen:Kim|rural": ["Lean support", null],
- "sen:Kim|sch": ["Unclear", null],
+ "sen:Kim|sch": ["Support", "2026-12-01"],
  "sen:Kim|snap": ["Support", null],
  "sen:Kim|ssm": ["Unclear", null],
  "sen:Kim|stock": ["Support", null],
