@@ -65,7 +65,7 @@
    "posture": "Distancer",
    "issues": {
     "midterm_loss": "Nov 4 X post: \"The reason we lost is the war.\" Said 2024 Trump/Vance voters switched to Democrats; not a turnout problem. Nov 16 (Fox): \"We got shellacked,\" and \"Voters want gas prices low. That's a lot of why we lost\"; blamed \"neoconservatives\" who want to stay in Iran \"forever\" (Newsweek, Nov 17). Dec 1 (Samford University speech, self-started): Republicans must \"stop licking our wounds\"; voters \"saw too many of my fellow Republicans as indifferent to their struggles\" and \"want real change, and they want it fast\" (AP, Dec 1).",
-    "trump": "No direct criticism of Trump, but blamed the signature policy of his second term.",
+    "trump": "No direct criticism of Trump, but blamed the signature policy of his second term. Nov 20 (White House press conference, asked to square backing the war with his Nov 4 post blaming it for the loss): \"My job is to support the president of the United States.\" Framed as a duty rather than agreement, and he didn't retract that the war cost the party (Arutz Sheva, Nov 20). USA TODAY (Dec 1) quotes the same framing to a reporter (\"my goal is and my job is to support the president\"); it's unclear whether that's a new remark.",
     "tariffs": "Listed cost of living as one of four reasons voters defected. Nov 25 (asked by reporters in Ohio when prices will come down): \"American families have every right to be impatient... They want to see costs come down,\" but gave no timeline (Washington Post, Nov 25). Dec 1 (Samford speech): defended the tariffs, saying \"economic growth takes time to be felt\" (AP, Dec 1).",
     "healthcare": "Dec 1 (Samford speech, self-started): \"We should get there first and fight for American health care for all of our citizens\"; \"Workers, health care, families – those have to be Republican issues\"; faulted the party for implying \"only a socialist will address health care costs.\" No plan named (USA TODAY; Politico, Dec 1).",
     "immigration": "Listed \"America First\" drift as a defection reason.",
@@ -76,7 +76,7 @@
     "israel": "Listed \"change our relationship to Israel\" as one of four reasons Trump voters defected. Drew fire from CUFI, Rep. Randy Fine and others; his spokesperson said he did not blame Jews."
    },
    "other_themes": "Don Jr. endorsed the post; Axios read it as a 2028 pitch to MAGA's anti-interventionist wing.",
-   "sources": "Vance X post, Nov 4; JNS; Axios, Nov 5; JTA, Nov 6; Newsweek, Nov 17 (https://newsweek.com/jd-vance-slams-neoconservatives-over-iran-forever-war-12724399); Washington Post via Spokesman-Review, Nov 25 (https://www.spokesman.com/stories/2026/nov/25/jd-vance-goes-home-to-ohio-to-ponder-political-fut/); AP via News4Jax, Dec 1 (https://www.news4jax.com/news/politics/2026/12/01/vance-tells-republicans-to-stop-licking-our-wounds-after-losses-and-to-address-economic-insecurity/); USA TODAY via Yahoo, Dec 1 (https://www.yahoo.com/news/politics/articles/vance-tells-gop-stop-licking-232901630.html); Politico via Yahoo, Dec 1 (https://www.yahoo.com/news/politics/articles/vance-pitches-populist-conservatism-midterms-225110225.html)",
+   "sources": "Vance X post, Nov 4; JNS; Axios, Nov 5; JTA, Nov 6; Newsweek, Nov 17 (https://newsweek.com/jd-vance-slams-neoconservatives-over-iran-forever-war-12724399); Washington Post via Spokesman-Review, Nov 25 (https://www.spokesman.com/stories/2026/nov/25/jd-vance-goes-home-to-ohio-to-ponder-political-fut/); AP via News4Jax, Dec 1 (https://www.news4jax.com/news/politics/2026/12/01/vance-tells-republicans-to-stop-licking-our-wounds-after-losses-and-to-address-economic-insecurity/); USA TODAY via Yahoo, Dec 1 (https://www.yahoo.com/news/politics/articles/vance-tells-gop-stop-licking-232901630.html); Politico via Yahoo, Dec 1 (https://www.yahoo.com/news/politics/articles/vance-pitches-populist-conservatism-midterms-225110225.html); Arutz Sheva, Nov 20 (https://www.israelnationalnews.com/news/436732)",
    "map": {
     "trump_alignment": {
      "pre": 2,
@@ -111,19 +111,6 @@
      "said": "In his first TV interview since the midterms (Fox News, Laura Ingraham) said 'There's no daylight' between him and Trump on the Iran war. Didn't retract that the war cost Republicans; said it carried 'a political cost' and Trump won't let it become a 'forever war.'",
      "source": "NBC News, Nov 17",
      "url": "https://www.nbcnews.com/politics/jd-vance/vance-says-no-daylight-trump-iran-war-rcna609681"
-    },
-    {
-     "date": "2026-11-20",
-     "issue": "iran_war",
-     "axes": [
-      "trump_alignment"
-     ],
-     "initiative": "prompted",
-     "specificity": "generic",
-     "audience": "pleasing",
-     "said": "Asked at a White House press conference to square backing the war with his Nov 4 post blaming it for the loss, said \"My job is to support the president of the United States\"; didn't retract that the war cost the party.",
-     "source": "Arutz Sheva (Israel National News), Nov 20",
-     "url": "https://www.israelnationalnews.com/news/436732"
     }
    ]
   },
