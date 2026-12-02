@@ -360,5 +360,25 @@
    "opp": 28
   },
   "note": "U.S. adult citizens, Nov 20-23, 2026 (released Nov 24). sup = Schumer; opp = Van Hollen; 59% not sure. Democrats 40% Van Hollen, 19% Schumer."
+ },
+ {
+  "keys": [
+   "sen:stock"
+  ],
+  "match": "concept",
+  "pollster": "YouGov",
+  "sponsor": "The Economist",
+  "tier": 1,
+  "type": "national",
+  "fielded": "2026-11",
+  "n": 1633,
+  "question": "Should members of Congress be allowed to buy and sell individual stocks while in office",
+  "url": "https://yougov.com/en-us/articles/56103-democrats-in-congress-become-less-unpopular-nvidia-reinstatement-is-panned-and-more-november-27-30-2026-economist-yougov-poll",
+  "states": {},
+  "national": {
+   "sup": 75,
+   "opp": 6
+  },
+  "note": "U.S. adult citizens, Nov 27-30, 2026. Asked the reverse way: sup = % saying members should not be allowed to trade; opp = % saying they should; the rest not sure. Same poll: 77% say the president and Cabinet shouldn't be allowed to trade stocks, 7% say they should."
  }
 ]

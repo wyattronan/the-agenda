@@ -74,6 +74,7 @@ HOPE = [
    "fil": ["Support", "Reaffirmed she wants the filibuster gone, answering Kyrsten Sinema (Mar 2025).", "https://www.washingtonexaminer.com/?p=3349349", ""],
    "iran": ["Support", "Urged a yes vote on the Iran War Powers Resolution on the House floor (Apr 2026).", "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-denounces-trumps-unconstitutional-war-iran-house-floor", ""],
    "ice": ["Support", "Platform calls for abolishing ICE, going beyond these limits.", AOC_POS, ""],
+   "imm": ["Lean support", "Called the DREAM Act 'the floor... the sub-basement' and said Democrats 'can't stop there' on immigration (interview with Pablo Manriquez, Nov 30, 2026); narrower than comprehensive reform.", "https://www.breitbart.com/politics/2026/12/01/alexandria-ocasio-cortez-democrats-cant-stop-amnesty-illegals-must-go-further/", ""],
    "toptax": ["Lean support", "Backs a 70% top rate on income over $10 million; no position on the specific OBBBA repeal.", AOC_POS, ""],
    "tariff": ["Lean support", "Called Trump's tariff policy disastrous (2025).", AOC_POS, ""],
    "datactr": ["Lean support", "Opposed new AI data centers over their environmental harm and backed an inquiry (2026); related policy.", AOC_POS, ""],
