@@ -83,7 +83,7 @@ A walkback is a later statement that pulls back from a post-election shift in `g
  "said": "One-sentence summary with a short quote.", "source": "Outlet, date", "url": "https://..."}
 ```
 
-`initiative`: self | prompted. `specificity`: specific | generic. `audience`: against | mixed | pleasing. The site computes the weight (product of the factors above) and takes back 50% × weight of whatever shift is left, per walkback: three full-weight walkbacks take back 50%, 75%, 87.5%. Add `"retract": true` only for an explicit retraction ("I was wrong") or an action that reverses the shift; that resets it fully. A walkback that restates the original claim isn't one: note it in `issues` instead. Topline numbers about scores use `{d:Name}` tokens, which the site fills in, so they stay current.
+`initiative`: self | prompted. `specificity`: specific | generic. `audience`: against | mixed | pleasing. The site computes the weight (product of the factors above) and takes back 50% × weight of whatever shift is left, per walkback: three full-weight walkbacks take back 50%, 75%, 87.5%. Add `"retract": true` only for an explicit retraction ("I was wrong") or an action that reverses the shift; that resets it fully. A walkback that restates the original claim isn't one: note it in `issues` instead. Nor is duty framing ("my job is to support the president", "I serve the president"): backing Trump as an obligation rather than agreement is distancing, not a pull-back. Note it in `issues` (usually `trump`) as duty framing, and don't count it as a walkback (Wyatt, Dec 1, 2026). Topline numbers about scores use `{d:Name}` tokens, which the site fills in, so they stay current.
 
 ## Weekly thorough scrape (needs approval)
 
