@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-01",
- "window": "2026-11-03/2026-12-01",
+ "as_of": "2026-12-02",
+ "window": "2026-11-03/2026-12-02",
  "scales": {
   "trump_alignment": "-2 open critic … +2 loyal",
   "economic": "-2 free-market/technocratic … +2 state-directed/populist",
@@ -67,7 +67,7 @@
     "midterm_loss": "Nov 4 X post: \"The reason we lost is the war.\" Said 2024 Trump/Vance voters switched to Democrats; not a turnout problem. Nov 16 (Fox): \"We got shellacked,\" and \"Voters want gas prices low. That's a lot of why we lost\"; blamed \"neoconservatives\" who want to stay in Iran \"forever\" (Newsweek, Nov 17). Dec 1 (Samford University speech, self-started): Republicans must \"stop licking our wounds\"; voters \"saw too many of my fellow Republicans as indifferent to their struggles\" and \"want real change, and they want it fast\" (AP, Dec 1).",
     "trump": "No direct criticism of Trump, but blamed the signature policy of his second term. Nov 20 (White House press conference, asked to square backing the war with his Nov 4 post blaming it for the loss): \"My job is to support the president of the United States.\" Framed as a duty rather than agreement, and he didn't retract that the war cost the party (Arutz Sheva, Nov 20). USA TODAY (Dec 1) quotes the same framing to a reporter (\"my goal is and my job is to support the president\"); it's unclear whether that's a new remark.",
     "tariffs": "Listed cost of living as one of four reasons voters defected. Nov 25 (asked by reporters in Ohio when prices will come down): \"American families have every right to be impatient... They want to see costs come down,\" but gave no timeline (Washington Post, Nov 25). Dec 1 (Samford speech): defended the tariffs, saying \"economic growth takes time to be felt\" (AP, Dec 1).",
-    "healthcare": "Dec 1 (Samford speech, self-started): \"We should get there first and fight for American health care for all of our citizens\"; \"Workers, health care, families – those have to be Republican issues\"; faulted the party for implying \"only a socialist will address health care costs.\" No plan named (USA TODAY; Politico, Dec 1). Nov 30: met Sen.-elect El-Sayed (Medicare for All) at the Capitol; his office called it a \"productive introductory conversation.\" No health care commitment reported (Jerusalem Post, Dec 1).",
+    "healthcare": "Dec 1 (Samford speech, self-started): \"We should get there first and fight for American health care for all of our citizens\"; \"Workers, health care, families – those have to be Republican issues\"; faulted the party for implying \"only a socialist will address health care costs.\" No plan named (USA TODAY; Politico, Dec 1). Nov 30: met Sen.-elect El-Sayed (Medicare for All) at the Capitol; his office called it a \"productive introductory conversation.\" No health care commitment reported (Jerusalem Post, Dec 1). Same Dec 1 speech, recalling that Trump told GOP congressmen in the Oval Office that health care had to be fixed while they called it a \"Democrat issue\": \"We got killed anyways, so maybe we should have just listened to the president\" (Newsweek via Yahoo, Dec 1).",
     "immigration": "Listed \"America First\" drift as a defection reason.",
     "iran_war": "Named the war as the main cause; wants it ended.",
     "stock_trading": null,
@@ -76,7 +76,7 @@
     "israel": "Listed \"change our relationship to Israel\" as one of four reasons Trump voters defected. Drew fire from CUFI, Rep. Randy Fine and others; his spokesperson said he did not blame Jews."
    },
    "other_themes": "Don Jr. endorsed the post; Axios read it as a 2028 pitch to MAGA's anti-interventionist wing.",
-   "sources": "Vance X post, Nov 4; JNS; Axios, Nov 5; JTA, Nov 6; Newsweek, Nov 17 (https://newsweek.com/jd-vance-slams-neoconservatives-over-iran-forever-war-12724399); Washington Post via Spokesman-Review, Nov 25 (https://www.spokesman.com/stories/2026/nov/25/jd-vance-goes-home-to-ohio-to-ponder-political-fut/); AP via News4Jax, Dec 1 (https://www.news4jax.com/news/politics/2026/12/01/vance-tells-republicans-to-stop-licking-our-wounds-after-losses-and-to-address-economic-insecurity/); USA TODAY via Yahoo, Dec 1 (https://www.yahoo.com/news/politics/articles/vance-tells-gop-stop-licking-232901630.html); Politico via Yahoo, Dec 1 (https://www.yahoo.com/news/politics/articles/vance-pitches-populist-conservatism-midterms-225110225.html); Arutz Sheva, Nov 20 (https://www.israelnationalnews.com/news/436732); Jerusalem Post, Dec 1 (https://www.jpost.com/american-politics/article-916678)",
+   "sources": "Vance X post, Nov 4; JNS; Axios, Nov 5; JTA, Nov 6; Newsweek, Nov 17 (https://newsweek.com/jd-vance-slams-neoconservatives-over-iran-forever-war-12724399); Washington Post via Spokesman-Review, Nov 25 (https://www.spokesman.com/stories/2026/nov/25/jd-vance-goes-home-to-ohio-to-ponder-political-fut/); AP via News4Jax, Dec 1 (https://www.news4jax.com/news/politics/2026/12/01/vance-tells-republicans-to-stop-licking-our-wounds-after-losses-and-to-address-economic-insecurity/); USA TODAY via Yahoo, Dec 1 (https://www.yahoo.com/news/politics/articles/vance-tells-gop-stop-licking-232901630.html); Politico via Yahoo, Dec 1 (https://www.yahoo.com/news/politics/articles/vance-pitches-populist-conservatism-midterms-225110225.html); Arutz Sheva, Nov 20 (https://www.israelnationalnews.com/news/436732); Jerusalem Post, Dec 1 (https://www.jpost.com/american-politics/article-916678); Newsweek via Yahoo, Dec 1 (https://www.yahoo.com/news/politics/articles/jd-vance-challenges-gop-healthcare-221742803.html)",
    "map": {
     "trump_alignment": {
      "pre": 2,
@@ -130,12 +130,12 @@
     "immigration": null,
     "iran_war": "Nov 5 (NYT): said Trump deserves a tremendous amount of credit for the war despite its cost at the polls. Defended the war at the CPAC gala at Mar-a-Lago (Nov 6): Trump wasn't elected to let threats linger. Nov 8: said talks with Iran are not near a breakthrough and called Iran's demands unacceptable. Reportedly favors tighter sanctions over Vance-style diplomacy. Nov 10 (G7, Paris): \"really no need for major combat operations any longer\" because the blockade and sanctions are working (Jewish Insider, Nov 10).",
     "stock_trading": null,
-    "ai": null,
+    "ai": "Nvidia/Huang affair: declined to comment when pressed by CNN (Nov 30); Dec 1 said he had \"nothing to do\" with the decision to reinstate Nvidia CEO Jensen Huang; Dec 2 stressed getting to the bottom of how restricted chips reached the wrong hands. Hasn't publicly vouched for the reinstatement, nor criticized Trump (CNN analysis via Yahoo, Dec 2).",
     "corruption": null,
     "israel": "Pre-election: the administration's leading Iran hawk; pro-Israel donors see him as the alternative to Vance."
    },
    "other_themes": "Some pro-Israel donors and Rep. Randy Fine prefer him to Vance for 2028. Nov 5: said he will no longer talk about 2028 at all.",
-   "sources": "JFeed/CPAC remarks, Nov 6; Daily Wire; The Independent; Bloomberg; theweek.in, Nov 10; townhall.com, Nov 6; Jewish Insider, Nov 10 (https://jewishinsider.com/2026/11/marco-rubio-iran-military-operations-unnecessary-negotiations/)",
+   "sources": "JFeed/CPAC remarks, Nov 6; Daily Wire; The Independent; Bloomberg; theweek.in, Nov 10; townhall.com, Nov 6; Jewish Insider, Nov 10 (https://jewishinsider.com/2026/11/marco-rubio-iran-military-operations-unnecessary-negotiations/); CNN (Aaron Blake) via Yahoo, Dec 2 (https://www.yahoo.com/news/politics/articles/republicans-owning-rare-break-trump-171514562.html)",
    "map": {
     "trump_alignment": {
      "pre": 2,
@@ -1224,14 +1224,14 @@
     "tariffs": null,
     "healthcare": null,
     "immigration": "Nov 30 (Senate floor, self-started): accused Democrats of shutting down the Department of Homeland Security and trying to \"defund Border Patrol and immigration enforcement.\"",
-    "iran_war": "Nov 18 (Fox): exit polls show \"it was about the war, it was about the economy... none of which any of our candidates had much control over\"; Nov 19: voted no on H.Con.Res. 93. Dec 1 (asked about Democrats' amendment barring stopgap funds for offensive operations in Iran): Republicans are \"looking at it\"; he'd \"like to think\" the parties can reach a \"landing spot\" (Breaking Defense, Dec 1). Dec 1 (after the Democratic caucus lunch, prompted): Republicans are reviewing the Duckworth amendment to \"decide what the traffic will bear\"; thinks a compromise is possible (Jewish Insider, Dec 2).",
+    "iran_war": "Nov 18 (Fox): exit polls show \"it was about the war, it was about the economy... none of which any of our candidates had much control over\"; Nov 19: voted no on H.Con.Res. 93. Dec 1 (asked about Democrats' amendment barring stopgap funds for offensive operations in Iran): Republicans are \"looking at it\"; he'd \"like to think\" the parties can reach a \"landing spot\" (Breaking Defense, Dec 1). Dec 1 (after the Democratic caucus lunch, prompted): Republicans are reviewing the Duckworth amendment to \"decide what the traffic will bear\"; thinks a compromise is possible (Jewish Insider, Dec 2). Dec 2: against a shutdown over the Iran funding fight, calling one \"a real injustice\" to troops and federal workers; sees room for a bipartisan deal that keeps agencies open and refills munitions stockpiles (Newsmax via Yahoo, Dec 2).",
     "stock_trading": null,
     "ai": "Nov 30 (to reporters, prompted, ahead of Huang's testimony): voiced concern about a \"national security vulnerability\" from advanced chips sold to China and said \"we need answers\" (CBS News live updates, Dec 1).",
     "corruption": null,
     "israel": null
    },
    "other_themes": "Vowed not to stand idly by against Democratic extremism.",
-   "sources": "Thune X post, Nov 4; AP, Nov 10; CBS News and AP, Nov 10; WJLA/Sinclair, Nov 19 (https://wjla.com/news/nation-world/gop-republican-reset-appears-unlikely-as-senate-house-congress-party-leaders-john-thune-mike-johnson-president-trump-dodge-blame-for-midterm-election-losses-rrt); U.S. Senate roll call 269, Nov 19 (https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00269.htm); Thune floor remarks, Nov 30 (https://www.republicanleader.senate.gov/newsroom/remarks/thune-will-democrats-embrace-bipartisanship-in-the-next-congress/); Breaking Defense, Dec 1 (https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/); CBS News live updates, Dec 1 (https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/); Jewish Insider, Dec 2 (https://jewishinsider.com/2026/12/senate-democrats-supplemental-defense-funds-iran-war/)",
+   "sources": "Thune X post, Nov 4; AP, Nov 10; CBS News and AP, Nov 10; WJLA/Sinclair, Nov 19 (https://wjla.com/news/nation-world/gop-republican-reset-appears-unlikely-as-senate-house-congress-party-leaders-john-thune-mike-johnson-president-trump-dodge-blame-for-midterm-election-losses-rrt); U.S. Senate roll call 269, Nov 19 (https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00269.htm); Thune floor remarks, Nov 30 (https://www.republicanleader.senate.gov/newsroom/remarks/thune-will-democrats-embrace-bipartisanship-in-the-next-congress/); Breaking Defense, Dec 1 (https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/); CBS News live updates, Dec 1 (https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/); Jewish Insider, Dec 2 (https://jewishinsider.com/2026/12/senate-democrats-supplemental-defense-funds-iran-war/); Newsmax via Yahoo, Dec 2 (https://www.yahoo.com/news/politics/articles/more-dems-balking-pushing-shutdown-225916503.html)",
    "map": {
     "trump_alignment": {
      "pre": 1,
@@ -1436,12 +1436,12 @@
     "immigration": null,
     "iran_war": "Nov 19: voted no on H.Con.Res. 93, the Iran war powers resolution (Senate roll call 269, rejected 48-51).",
     "stock_trading": null,
-    "ai": null,
+    "ai": "Dec 1 (social media post as Banking chair, self-started): called Commerce Secretary Lutnick's withdrawal from Nvidia testimony \"troubling and potentially telling\"; \"The American people deserve answers\"; said he's prepared to compel him. Criticized Lutnick, not Trump; the White House then said Lutnick will testify (KTBS/AP, Dec 1; CNN via Yahoo, Dec 2).",
     "corruption": null,
     "israel": null
    },
    "other_themes": "An NRSC fundraising email Nov 4 didn't acknowledge the losses",
-   "sources": "NBC Meet the Press, Nov 1; Washington Sun, Nov 4; People For (NRSC email), Nov 4; U.S. Senate roll call 269, Nov 19 (https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00269.htm); Roll Call, Nov 10 (https://www.rollcall.com/2026/11/10/bernie-moreno-brian-jack-republicans-2028)",
+   "sources": "NBC Meet the Press, Nov 1; Washington Sun, Nov 4; People For (NRSC email), Nov 4; U.S. Senate roll call 269, Nov 19 (https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00269.htm); Roll Call, Nov 10 (https://www.rollcall.com/2026/11/10/bernie-moreno-brian-jack-republicans-2028); KTBS/AP, Dec 1 (https://www.ktbs.com/news/business/white-house-says-lutnick-will-testify-before-congress-on-nvidia-after-gop-chair-threatens-subpoena/article_886ae55a-4f13-5674-90c8-722b30a6adb3.html); CNN via Yahoo, Dec 2 (https://www.yahoo.com/news/politics/articles/republicans-owning-rare-break-trump-171514562.html)",
    "map": {
     "trump_alignment": {
      "pre": 2,
