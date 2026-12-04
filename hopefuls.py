@@ -78,7 +78,7 @@ HOPE = [
    "toptax": ["Lean support", "Backs a 70% top rate on income over $10 million; no position on the specific OBBBA repeal.", AOC_POS, ""],
    "tariff": ["Lean support", "Called Trump's tariff policy disastrous (2025).", AOC_POS, ""],
    "datactr": ["Lean support", "Opposed new AI data centers over their environmental harm and backed an inquiry (2026); related policy.", AOC_POS, ""],
-   "medicaid": ["Lean support", "Fought the OBBBA Medicaid cuts on the House floor (Jul 2025).", "https://ocasio-cortez.house.gov/taxonomy/term/137?page=5", ""],
+   "medicaid": ["Lean support", "Co-led 100+ House Democrats demanding full repeal of the OBBBA Medicaid work requirements in the December stopgap (Dec 2, 2026); work rules only, so a Lean. Earlier fought the OBBBA Medicaid cuts on the House floor (Jul 2025).", "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-and-sewell-lead-over-100-democrats-demand-repeal-republicans", ""],
  }},
 ]
 
