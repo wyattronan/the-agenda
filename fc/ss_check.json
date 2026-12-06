@@ -12139,5 +12139,25 @@
   "evidence": "2026 campaign site (via BallotReady): backs 'Livable Wages, Affordable Childcare, and Reasonable Healthcare Access'. No specific plan.",
   "url": "https://www.ballotready.org/people/anthony-scott-tippetts",
   "date": "2026"
+ },
+ {
+  "st": "GA",
+  "district": 22,
+  "name": "Harold Jones II",
+  "key": "roe",
+  "new": "Lean support",
+  "evidence": "At the Senate Democratic Caucus post-election news conference, named protecting abortion rights as a priority (Nov 4 2026); no codification bill or pledge, so Lean.",
+  "url": "https://www.fox5atlanta.com/news/georgia-democrats-outline-priorities-after-historic-election-wins",
+  "date": "2026-11-04"
+ },
+ {
+  "st": "TX",
+  "district": 19,
+  "name": "Roland Gutierrez",
+  "key": "mctax",
+  "new": "Lean support",
+  "evidence": "Prefiled SB 297, a $17B bill sending a one-time $1,500 relief check to each Texas household from the rainy day fund (Nov 10 2026); a rebate rather than a tax cut, so Lean.",
+  "url": "https://www.fox4news.com/news/texas-1500-relief-checks-lawmaker-files-bill-send-one-time-payments-every-household.amp",
+  "date": "2026-11-10"
  }
 ]
