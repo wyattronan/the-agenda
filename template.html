@@ -2944,7 +2944,7 @@ function ttkHtml(items, foot){
 function ttkAnim(box){ const t=box&&box.querySelector('.ttk'); if(!t || matchMedia('(prefers-reduced-motion: reduce)').matches) return; t.classList.remove('anim'); void t.offsetWidth; t.classList.add('anim'); }
 function ttkFirst(box){ if(!box.dataset.ttkp){ box.dataset.ttkp='1'; ttkAnim(box); } }
 // Senate measures that are already law. They drop out of the "likely to pass" counts and Top 10 rankings and carry a "Law" tag.
-const ENACTED = {};   // e.g. {k:{d:'Jul 11, 2026', how:'Became law on ...'}}
+const ENACTED = {datactr:{d:'Dec 3, 2026', how:'Became law on Dec 3, 2026, when Trump signed H.R. 2347, the Bipartisan American Affordability and Jobs Act: FERC must set rules making large data centers pay the grid costs their power use requires. It sets no cap on utility rate hikes.'}};   // e.g. {k:{d:'Jul 11, 2026', how:'Became law on ...'}}
 // Senate votes that are over and final (not laws), e.g. the leader election. The result replaces the live verdict and the measure carries a "Final" tag.
 // y/n are the reported tally; other = votes cast for neither candidate. Cells keep each senator's public record (the ballot was secret).
 // Finished votes and the elimination list come from issue_meta.DECIDED via export.py.
