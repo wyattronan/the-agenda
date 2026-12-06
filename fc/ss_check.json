@@ -12159,5 +12159,65 @@
   "evidence": "Prefiled SB 297, a $17B bill sending a one-time $1,500 relief check to each Texas household from the rainy day fund (Nov 10 2026); a rebate rather than a tax cut, so Lean.",
   "url": "https://www.fox4news.com/news/texas-1500-relief-checks-lawmaker-files-bill-send-one-time-payments-every-household.amp",
   "date": "2026-11-10"
+ },
+ {
+  "st": "NC",
+  "district": 16,
+  "name": "Gale Adcock",
+  "key": "priorauth",
+  "new": "Lean support",
+  "evidence": "Named prior authorization that 'delays and denies care', and high drug costs, as bipartisan targets for the new Senate (NC Health News, Dec 3 2026); no bill named.",
+  "url": "https://northcarolinahealthnews.org/2026/12/03/nc-lawmakers-face-familiar-healthcare-challenges-new-leadership",
+  "date": "2026-12-03"
+ },
+ {
+  "st": "NC",
+  "district": 26,
+  "name": "Sam Page",
+  "key": "ice",
+  "new": "Oppose",
+  "evidence": "As sheriff, said he spent about five years on HB 10 (2024), which makes sheriffs cooperate with ICE, and called it among the best laws in a long time (Feb 2025).",
+  "url": "https://www.theassemblync.com/politics/phil-berger-sam-page-election-immigration/",
+  "date": "2025-02-24"
+ },
+ {
+  "st": "NC",
+  "district": 26,
+  "name": "Sam Page",
+  "key": "safety",
+  "new": "Lean support",
+  "evidence": "N&O primary questionnaire (early 2026): wants 'safe communities for our citizens' and backs properly funding public safety; no specific figure.",
+  "url": "https://www.aol.com/articles/sheriff-sam-page-gop-challenger-221023397.html",
+  "date": "2026-02"
+ },
+ {
+  "st": "GA",
+  "district": 4,
+  "name": "Billy Hickman",
+  "key": "medicaid",
+  "new": "Support",
+  "evidence": "One of four south Georgia Republicans who co-sponsored the bipartisan Senate bill (SB 50, PeachCare Plus Act) to fully expand Medicaid (filed Jan 28 2025).",
+  "url": "https://georgiarecorder.com/2025/01/29/handful-of-rural-georgia-republicans-join-with-dems-to-give-full-medicaid-expansion-another-go/",
+  "date": "2025-01-29"
+ },
+ {
+  "st": "GA",
+  "district": 9,
+  "name": "Nikki Merritt",
+  "key": "house",
+  "new": "Lean support",
+  "evidence": "Black Caucus chair's statement on 2027 priorities says it is 'past time we expand access to affordable housing' (Nov 23 2026); no bill named.",
+  "url": "https://senatepress.net/sen-nikki-merritt-emphasizes-collaboration-with-incoming-gov-keisha-lance-bottoms-reaffirms-commitment-to-georgia-families.html",
+  "date": "2026-11-23"
+ },
+ {
+  "st": "GA",
+  "district": 50,
+  "name": "Bo Hatchett",
+  "key": "workforce",
+  "new": "Lean support",
+  "evidence": "Guest editorial on the 2027 session: 'keep investing in technical education' so young people can learn a trade (Nov 23 2026); no specific program.",
+  "url": "https://senatepress.net/guest-editorial-hatchett-looking-ahead-to-a-new-year-under-the-gold-dome.html",
+  "date": "2026-11-23"
  }
 ]
