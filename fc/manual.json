@@ -3494,5 +3494,23 @@
   "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china",
   "why": "Daily run, Dec 7 2026: Lean support → Support (own, specific federal AI-safety agenda; same basis as Kelly's Nov 2026 framework).",
   "note": "Source: TIME, Dec 7, 2026 (interview Sunday, Dec 6), https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china . Self-started (her agenda, given to TIME), specific, national audience: 'Republicans had their shot and they did absolutely nothing.' Also wants a temporary pause on frontier-model development and on new data centers until states set safeguards, a joint congressional AI committee, and an AI revenue tax of up to 10% for a workforce fund. A plan, not a filed bill; silent on state preemption, which rests on her July 2025 vote (99-1)."
+ },
+ {
+  "who": "Chuck Schumer",
+  "key": "wage",
+  "new_stance": "Support",
+  "evidence": "Told AP the new majority's first bills will include raising the minimum wage, alongside a stock trading ban, ACA credits and tariff repeal (Dec 7, 2026); voted for Sanders' $15 amendment (Mar 2021).",
+  "url": "https://spectrumlocalnews.com/tx/austin/politics/2026/12/07/schumer-democratic-majority-launch-bills-on-stock-trading--healthcare--tariffs",
+  "why": "Daily run, Dec 8 2026: Lean support → Support (as incoming majority leader, committed to bring a minimum-wage bill among the first; same basis as Buttigieg's Nov 2026 cell).",
+  "note": "Source: AP interview via Spectrum News, Dec 7, 2026, https://spectrumlocalnews.com/tx/austin/politics/2026/12/07/schumer-democratic-majority-launch-bills-on-stock-trading--healthcare--tariffs . Prompted (AP interview), specific (a named first-tier bill he controls the floor for), national audience. He named no wage figure; the $15 floor rests on his Mar 5, 2021 vote. Called the first group 'simple things that you can draft, things that we can get done.'"
+ },
+ {
+  "who": "Chuck Schumer",
+  "key": "ssm",
+  "new_stance": "Lean support",
+  "evidence": "Told AP that expanding Medicare for the elderly is a 'medium-term' goal of the new majority (Dec 7, 2026); said nothing on Social Security or the payroll-tax cap.",
+  "url": "https://spectrumlocalnews.com/tx/austin/politics/2026/12/07/schumer-democratic-majority-launch-bills-on-stock-trading--healthcare--tariffs",
+  "why": "Daily run, Dec 8 2026: Unclear → Lean support (favorable, partial: Medicare expansion only, no bill named).",
+  "note": "Source: AP interview via Spectrum News, Dec 7, 2026, https://spectrumlocalnews.com/tx/austin/politics/2026/12/07/schumer-democratic-majority-launch-bills-on-stock-trading--healthcare--tariffs . AP's paraphrase of the medium-term list: stricter AI guardrails, Medicaid for children, Medicare expansion for the elderly, breaking up food monopolies. Prompted, partly specific, national audience. Covers only part of the measure (expand Medicare), so a Lean."
  }
 ]
