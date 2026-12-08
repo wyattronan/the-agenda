@@ -3084,6 +3084,75 @@
   "note": "Source: X post by Nathan Bernard (@nathanTbernard), Nov 28, 2026, with photos of King at the protest; screenshot supplied by Wyatt. The words in quotes are Bernard's account of what King told organizers, not a recording. X blocks automated reading, so the post wasn't opened directly, and no news report of the Brunswick protest was found yet. Earlier record: statement endorsing Schumer (Nov 12, 2026); held firm under protest pressure (Portland Press Herald, Nov 23, https://www.pressherald.com/2026/11/23/maine-activists-want-angus-kings-to-oppose-schumer-it-dont-seem-to-be-working/). Weight: self-started (he showed up uninvited), specific (names the vote and the day), and said to a hostile audience, so full weight."
  },
  {
+  "who": "Kathy Hochul",
+  "key": "ai",
+  "new_stance": "Lean support",
+  "evidence": "Signed the AI chatbot-toy ban S9408A (Ch. 416, Nov 24, 2026) and chatbot safety rules for minors S9051B (Oct 28, 2026), but vetoed an AI accuracy-warning bill on Nov 20, 2026.",
+  "url": "https://www.nysenate.gov/legislation/bills/2025/S9408",
+  "hedge": "Vetoed S934A/A3411B, which would have required generative-AI systems to warn users that outputs may be inaccurate, on Nov 20, 2026, four days before signing the chatbot-toy ban.",
+  "hedge_url": "https://www.nysenate.gov/legislation/bills/2025/S934/amendment/A",
+  "why": "Weekly review, Nov 29 2026 (NY Senate bill records, Nov 20 and Nov 24 2026); Support → Lean support: most recent action sets the stance, softened to a Lean because an earlier action points the other way",
+  "note": "Veto: S934A (same as A3411B), delivered Nov 13, vetoed Nov 20, 2026 (veto memo 10); her stated reason not verified (WAMC page couldn't be opened). Oct 28 signing: https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby"
+ },
+ {
+  "who": "JB Pritzker",
+  "key": "vouchers",
+  "new_stance": "Support",
+  "evidence": "Declined to opt Illinois into Trump's federal tax-credit scholarship (voucher) program: 'we should not siphon money from public schools for private education' (Nov 24, 2026).",
+  "url": "https://www.chalkbeat.org/chicago/2026/11/24/illinois-governor-pritzker-says-no-to-trump-administration-federal-tax-credit-scholarship-program/",
+  "hedge": "Said in Oct 2023 he'd sign an extension of Illinois's Invest in Kids tax-credit scholarship 'in whatever form' lawmakers sent, then opted out of the federal version after his Nov 2026 re-election.",
+  "hedge_url": "https://www.illinoispolicy.org/?p=70980",
+  "why": "Weekly review, Nov 29 2026; stance unchanged, hedge replaced with his Oct 2023 statement (Illinois Policy citing the Chicago Tribune, Oct 20 2023; also Washington Examiner/Center Square, https://www.washingtonexaminer.com/?p=2771178)"
+ },
+ {
+  "who": "Ruben Gallego",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Backed Schumer: when the manager takes you to the World Series, 'you give him another contract' (Nov 11, 2026). Secret-ballot vote set for Dec 1.",
+  "url": "https://www.kjzz.org/politics/2026-11-11/arizonas-sen-gallego-backs-chuck-schumer-for-democrats-senate-leader",
+  "why": "Weekly review, Nov 29 2026 (KJZZ, Nov 11 2026); stance unchanged; quote and date corrected ('him', not 'them'; 'it's time to unify' not in the source; Nov 11, not Nov 10)"
+ },
+ {
+  "who": "Catherine Cortez Masto",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Backed Schumer in a social post: he 'was instrumental in Democrats flipping 8 – soon to be 9' Senate seats (Nov 12, 2026). Secret-ballot vote set for Dec 1.",
+  "url": "https://tennesseelookout.com/2026/11/15/repub/battle-for-us-senate-majority-leader-sets-off-with-van-hollen-uphill-challenge-to-schumer/",
+  "why": "Weekly review, Nov 29 2026 (States Newsroom, Nov 15 2026); stance unchanged; the stored quote ('I will be supporting him as our Democratic leader') wasn't found and is replaced"
+ },
+ {
+  "who": "Jacky Rosen",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Backed Schumer in a social post: he 'did the work to deliver' what will soon be a 56-seat majority (Nov 12, 2026). Secret-ballot vote set for Dec 1.",
+  "url": "https://tennesseelookout.com/2026/11/15/repub/battle-for-us-senate-majority-leader-sets-off-with-van-hollen-uphill-challenge-to-schumer/",
+  "why": "Weekly review, Nov 29 2026 (States Newsroom, Nov 15 2026); stance unchanged; the stored quote ('the experience and the fight') wasn't found and is replaced"
+ },
+ {
+  "who": "Kirsten Gillibrand",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "As DSCC chair, answered Sanders's opposition: 'this caucus is grateful for the work of Senator Schumer' (Nov 10, 2026); credits him with winning the majority. Secret-ballot vote set for Dec 1.",
+  "url": "https://www.nbcboston.com/news/politics/bernie-sanders-wont-support-chuck-schumer-senate-majority-leader/4047576/",
+  "why": "Weekly review, Nov 29 2026 (AP via NBC Boston, Nov 11 2026); stance unchanged; 'defended him against Van Hollen's challenge' was inaccurate (she spoke before Van Hollen entered)"
+ },
+ {
+  "who": "Juliana Stratton",
+  "key": "sch",
+  "new_stance": "Oppose",
+  "evidence": "Said during her primary run she won't support Schumer to lead the caucus, and 'My position hasn't changed' (Mar 18, 2026, the day after her primary). Senator-elect, Illinois. Secret-ballot vote set for Dec 1.",
+  "url": "https://www.foxnews.com/politics/blue-state-democrat-fast-track-senate-defies-schumer",
+  "why": "Weekly review, Nov 29 2026 (Fox News); stance unchanged; date corrected from 'Jan 2026' to Mar 18 2026"
+ },
+ {
+  "who": "Sheldon Whitehouse",
+  "key": "sch",
+  "new_stance": "Support",
+  "evidence": "Delivering a Democratic Senate 'certainly justifies another term as leader' (Nov 3, 2026). Secret-ballot vote set for Dec 1.",
+  "url": "https://www.newsnationnow.com/politics/2026-midterm-elections/schumer-majority-leader-democrat/amp/",
+  "why": "Weekly review, Nov 29 2026 (NewsNation, Nov 4 2026); stance unchanged; date corrected from 'Nov 2026' to Nov 3"
+ },
+ {
   "who": "Bernie Moreno",
   "key": "stock",
   "new_stance": "Lean support",
@@ -3485,6 +3554,91 @@
   "note": "Sources: NBC News 'From the Politics Desk' via Yahoo, Dec 1, 2026, https://www.yahoo.com/news/politics/articles/democrats-promise-change-collides-washington-221537997.html ; MLive via Yahoo, Dec 1.",
   "hedge": "Called for 'new blood' on the campaign trail; since winning says he'll meet both candidates and wants to hear Schumer's vision before committing (Nov 2026).",
   "hedge_url": "https://www.pbs.org/newshour/politics/senate-leadership-vote-tests-newly-elected-democrats-promise-of-change"
+ },
+ {
+  "who": "Mike Lee",
+  "key": "datactr",
+  "new_stance": "Support",
+  "evidence": "Co-introduced the Bipartisan American Affordability and Jobs Act with Capito, Whitehouse and Heinrich, making data centers pay their transmission costs (Oct 1, 2026); voted for it on Nov 19, 2026.",
+  "url": "https://www.benton.org/headlines/sens-capito-lee-whitehouse-and-heinrich-introduce-bipartisan-american-affordability-and",
+  "why": "Weekly review, Dec 6 2026: Lean support → Support. The co-lead claim is now verified (Benton, Oct 1 2026), and he voted yea on final passage (roll call 270, Nov 19 2026). His co-leads all hold Support.",
+  "note": "Sources: Benton Institute, Oct 1, 2026, https://www.benton.org/headlines/sens-capito-lee-whitehouse-and-heinrich-introduce-bipartisan-american-affordability-and ; U.S. Senate roll call 270, Nov 19, 2026, https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00270.htm . Signed into law Dec 3, 2026."
+ },
+ {
+  "who": "Josh Turek",
+  "key": "fil",
+  "new_stance": "Lean support",
+  "evidence": "At the May 5, 2026 Iowa PBS primary debate, said he's 'fundamentally in favor of filibuster reform' and wants a talking filibuster; reform, not abolition, so Lean.",
+  "url": "https://www.iowapbs.org/shows/iowapress/special/14067/iowa-press-debates-us-senate-democratic-primary",
+  "hedge": "In the same May 5, 2026 debate he also called the filibuster 'an effective check and balance' on the majority, while his rival backed ending it.",
+  "hedge_url": "https://www.radioiowa.com/2026/05/05/democrats-running-for-iowas-us-senate-in-first-debate-of-primary-season/",
+  "why": "Weekly review, Dec 6 2026: Unclear → Lean support (talking-filibuster reform, same treatment as Merkley and Van Hollen). Flagged by the Dec 2 daily run from TIME, Dec 1 2026.",
+  "note": "Sources: Iowa PBS debate, May 5, 2026, https://www.iowapbs.org/shows/iowapress/special/14067/iowa-press-debates-us-senate-democratic-primary ; Radio Iowa, May 5, 2026."
+ },
+ {
+  "who": "Abdul El-Sayed",
+  "key": "iran",
+  "new_stance": "Support",
+  "evidence": "As senator-elect named passing a war powers resolution to end the Iran war one of three day-one demands, to 'take back Congress's right to end war' (X post, Dec 2, 2026).",
+  "url": "https://www.ibtimes.co.uk/abdul-el-sayed-senate-priorities-medicaid-iran-tariffs-1836495",
+  "why": "Weekly review, Dec 6 2026: Lean support → Support. The cell said he had no explicit war powers resolution stance; his Dec 2 post calls for one (self-started, specific).",
+  "note": "Source: IBTimes UK, Dec 3, 2026, quoting his Dec 2 X post, https://www.ibtimes.co.uk/abdul-el-sayed-senate-priorities-medicaid-iran-tariffs-1836495 (the X post itself wasn't opened). Earlier: Apr 2026 rally calling the war illegal."
+ },
+ {
+  "who": "Josh Stein",
+  "key": "avr",
+  "new_stance": "Lean support",
+  "evidence": "Vetoed HB 958, which cut primary early voting from 17 to 10 days and widened ballot challenges, saying it makes voting harder (Aug 17, 2026); blocks a rollback, no AVR push, so Lean.",
+  "url": "https://www.wunc.org/politics/2026-08-17/nc-gov-stein-vetoes-elections-judicial-discipline-bills",
+  "why": "Weekly review, Dec 6 2026: Unclear → Lean support (his own veto). The House hasn't voted to override HB 958; the override session runs to Dec 18, 2026.",
+  "note": "Source: WUNC, Aug 17, 2026, https://www.wunc.org/politics/2026-08-17/nc-gov-stein-vetoes-elections-judicial-discipline-bills"
+ },
+ {
+  "who": "Spencer Cox",
+  "key": "workforce",
+  "new_stance": "Support",
+  "evidence": "FY28 budget proposes $12M for workforce programs, including more apprenticeships and Talent Ready Utah, plus $8M+ for technical college capacity (Dec 2, 2026).",
+  "url": "https://governor.utah.gov/uncategorized/news-release-gov-cox-unveils-fy28-budget-focused-on-affordability-strong-communities-and-opportunity-for-the-next-generation/",
+  "why": "Weekly review, Dec 6 2026: Unclear → Support (his own FY28 budget recommendation, Dec 2 2026).",
+  "note": "Sources: Utah governor's office release, Dec 2, 2026, https://governor.utah.gov/uncategorized/news-release-gov-cox-unveils-fy28-budget-focused-on-affordability-strong-communities-and-opportunity-for-the-next-generation/ ; Utah News Dispatch, Dec 2, 2026, https://utahnewsdispatch.com/2026/12/02/utah-gov-cox-unveils-33-3-billion-budget-recommendation/"
+ },
+ {
+  "who": "Spencer Cox",
+  "key": "schools",
+  "new_stance": "Lean support",
+  "evidence": "FY28 budget adds $182M for public schools, including a 3.9% rise in per-pupil funding and literacy aid (Dec 2, 2026); a routine increase, no formula overhaul, so Lean.",
+  "url": "https://governor.utah.gov/uncategorized/news-release-gov-cox-unveils-fy28-budget-focused-on-affordability-strong-communities-and-opportunity-for-the-next-generation/",
+  "why": "Weekly review, Dec 6 2026: Unclear → Lean support (his own FY28 budget recommendation, Dec 2 2026).",
+  "note": "Sources: Utah governor's office release, Dec 2, 2026, https://governor.utah.gov/uncategorized/news-release-gov-cox-unveils-fy28-budget-focused-on-affordability-strong-communities-and-opportunity-for-the-next-generation/ ; Utah News Dispatch, Dec 2, 2026, https://utahnewsdispatch.com/2026/12/02/utah-gov-cox-unveils-33-3-billion-budget-recommendation/"
+ },
+ {
+  "who": "Spencer Cox",
+  "key": "mctax",
+  "new_stance": "Lean support",
+  "evidence": "FY28 budget sets aside $150M for family tax relief and floats a refundable child tax credit, leaving the mechanism to lawmakers (Dec 2, 2026); no plan fixed, so Lean.",
+  "url": "https://utahnewsdispatch.com/2026/12/02/utah-gov-cox-unveils-33-3-billion-budget-recommendation/",
+  "why": "Weekly review, Dec 6 2026: Unclear → Lean support (his own FY28 budget recommendation, Dec 2 2026).",
+  "note": "Sources: Utah governor's office release, Dec 2, 2026, https://governor.utah.gov/uncategorized/news-release-gov-cox-unveils-fy28-budget-focused-on-affordability-strong-communities-and-opportunity-for-the-next-generation/ ; Utah News Dispatch, Dec 2, 2026, https://utahnewsdispatch.com/2026/12/02/utah-gov-cox-unveils-33-3-billion-budget-recommendation/"
+ },
+ {
+  "who": "Spencer Cox",
+  "key": "safety",
+  "new_stance": "Lean support",
+  "evidence": "FY28 budget seeks $35.6M to staff the prison expansion, $15.6M for courts and $5M for campus security (Dec 2, 2026); no police or violence-prevention money, so Lean.",
+  "url": "https://governor.utah.gov/uncategorized/news-release-gov-cox-unveils-fy28-budget-focused-on-affordability-strong-communities-and-opportunity-for-the-next-generation/",
+  "why": "Weekly review, Dec 6 2026: Unclear → Lean support (his own FY28 budget recommendation, Dec 2 2026).",
+  "note": "Sources: Utah governor's office release, Dec 2, 2026, https://governor.utah.gov/uncategorized/news-release-gov-cox-unveils-fy28-budget-focused-on-affordability-strong-communities-and-opportunity-for-the-next-generation/ ; Utah News Dispatch, Dec 2, 2026, https://utahnewsdispatch.com/2026/12/02/utah-gov-cox-unveils-33-3-billion-budget-recommendation/"
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "ai",
+  "new_stance": "Lean support",
+  "evidence": "Signed the AI chatbot-toy ban S9408A (Nov 24, 2026) and minors' chatbot rules S9051B (Oct 28, 2026), but vetoed a general AI accuracy-warning bill as 'one-size-fits-all' (Nov 20, 2026).",
+  "url": "https://www.nysenate.gov/legislation/bills/2025/S9408",
+  "hedge": "Vetoed S934A/A3411B, which would have required generative-AI systems to warn users that outputs may be inaccurate, on Nov 20, 2026, four days before signing the chatbot-toy ban.",
+  "hedge_url": "https://www.nysenate.gov/legislation/bills/2025/S934/amendment/A",
+  "why": "Weekly review, Dec 6 2026: stays Lean support; veto reason verified. S934A covered all generative-AI systems (not a kids' bill); her veto memo 10 called it an 'inflexible one-size-fits-all approach' with 'constitutional and pragmatic challenges' while backing 'thoughtful, smart guardrails on AI'.",
+  "note": "Veto: S934A/A3411B, vetoed Nov 20, 2026 (veto memo 10), per WAMC, Nov 23, 2026, https://www.wamc.org/2026-11-23/ny-gov-hochul-vetoes-bill-that-would-have-required-ai-accuracy-warnings ; bill record https://www.nysenate.gov/legislation/bills/2025/S934/amendment/A . Oct 28 signing: https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-protect-kids-ai-chatbots-and-ensure-baby"
  },
  {
   "who": "Elissa Slotkin",
