@@ -3666,5 +3666,45 @@
   "url": "https://spectrumlocalnews.com/tx/austin/politics/2026/12/07/schumer-democratic-majority-launch-bills-on-stock-trading--healthcare--tariffs",
   "why": "Daily run, Dec 8 2026: Unclear → Lean support (favorable, partial: Medicare expansion only, no bill named).",
   "note": "Source: AP interview via Spectrum News, Dec 7, 2026, https://spectrumlocalnews.com/tx/austin/politics/2026/12/07/schumer-democratic-majority-launch-bills-on-stock-trading--healthcare--tariffs . AP's paraphrase of the medium-term list: stricter AI guardrails, Medicaid for children, Medicare expansion for the elderly, breaking up food monopolies. Prompted, partly specific, national audience. Covers only part of the measure (expand Medicare), so a Lean."
+ },
+ {
+  "who": "Chuck Schumer",
+  "key": "ai",
+  "new_stance": "Support",
+  "evidence": "In a Dec 7, 2026 floor speech said 'Congress needs to put serious, commonsense guardrails on AI' (catastrophic risks, critical infrastructure, data centers, workers) as a first-six-months committee bill; voted to strip the state AI-law moratorium (Jul 2025).",
+  "url": "https://www.forth.news/lists/ussen-schumer/ChoATL7Cy4vbRPSc72PjQ",
+  "why": "Daily run, Dec 9 2026: Lean support → Support (self-started floor speech as incoming majority leader, naming the areas the bill would cover; same basis as Slotkin's Dec 2026 cell).",
+  "note": "Source: Leader Schumer floor remarks laying out Senate Democrats' vision for the 120th Congress, Dec 7, 2026, reposted by Forth, https://www.forth.news/lists/ussen-schumer/ChoATL7Cy4vbRPSc72PjQ ; also The Blaze, Dec 8, https://www.theblaze.com/news/schumer-democrat-2027-agenda-trump . Self-started (floor speech), specific (named risk areas), national audience. Bucket two: committee legislation in the first six months that 'will work best with bipartisan support.' No bill text yet; state preemption rests on his Jul 1, 2025 vote (99-1). Dec 7 AP interview had called stricter AI guardrails a medium-term goal."
+ },
+ {
+  "who": "Chuck Schumer",
+  "key": "imm",
+  "new_stance": "Support",
+  "evidence": "In a Dec 7, 2026 floor speech pledged to 'finish the job on comprehensive immigration reform, including for Dreamers,' starting with ICE reforms; voted for S.744 (Jun 2013).",
+  "url": "https://www.forth.news/lists/ussen-schumer/ChoATL7Cy4vbRPSc72PjQ",
+  "hedge": "Put this in the long-term 'vision' bucket, saying Trump won't go along and the goal is bills ready 'so a Democratic president can move quickly on them in 2029' (Dec 7, 2026): a commitment moved past the 2028 election.",
+  "hedge_url": "https://www.theblaze.com/news/schumer-democrat-2027-agenda-trump",
+  "why": "Daily run, Dec 9 2026: Lean support → Support (explicit, self-started commitment to the measure itself), with a hedge note for the 2029 timing.",
+  "note": "Source: Schumer floor remarks, Dec 7, 2026, https://www.forth.news/lists/ussen-schumer/ChoATL7Cy4vbRPSc72PjQ ; 2029 quote from The Blaze, Dec 8, https://www.theblaze.com/news/schumer-democrat-2027-agenda-trump . Self-started, specific, national audience. In the Dec 7 AP interview he had said Dreamers 'maybe' and immigration long-term."
+ },
+ {
+  "who": "Chuck Schumer",
+  "key": "gerry",
+  "new_stance": "Support",
+  "evidence": "In a Dec 7, 2026 floor speech called for legislation to 'stop the arms race of partisan gerrymandering'; voted to advance the Freedom to Vote Act, which bans it (Jan 2022).",
+  "url": "https://www.forth.news/lists/ussen-schumer/ChoATL7Cy4vbRPSc72PjQ",
+  "hedge": "Put this in the long-term 'vision' bucket, saying Trump won't go along and the goal is bills ready 'so a Democratic president can move quickly on them in 2029' (Dec 7, 2026): a commitment moved past the 2028 election.",
+  "hedge_url": "https://www.theblaze.com/news/schumer-democrat-2027-agenda-trump",
+  "why": "Daily run, Dec 9 2026: Lean support → Support (explicit, self-started call to end partisan gerrymandering), with a hedge note for the 2029 timing.",
+  "note": "Source: Schumer floor remarks, Dec 7, 2026, https://www.forth.news/lists/ussen-schumer/ChoATL7Cy4vbRPSc72PjQ ; The Blaze, Dec 8, paraphrases it as 'ending partisan gerrymandering', https://www.theblaze.com/news/schumer-democrat-2027-agenda-trump . Self-started, specific, national audience. Listed with getting rid of Citizens United and restoring the VRA."
+ },
+ {
+  "who": "Ben Ray Luján",
+  "key": "imm",
+  "new_stance": "Lean support",
+  "evidence": "At a Dec 8, 2026 press conference called fixing immigration 'a top priority' and said reforms should protect Dreamers, TPS holders and essential workers 'and provide a pathway to citizenship'; named no border-security element.",
+  "url": "https://www.lujan.senate.gov/newsroom/press-releases/lujan-cortez-masto-padilla-gallego-and-business-leaders-chart-immigration-priorities-in-120th-congress/",
+  "why": "Daily run, Dec 9 2026: Unclear → Lean support (self-started and specific, but a path for named groups, narrower than comprehensive reform; same basis as Padilla's and Ocasio-Cortez's cells).",
+  "note": "Source: Luján press release, Dec 8, 2026, https://www.lujan.senate.gov/newsroom/press-releases/lujan-cortez-masto-padilla-gallego-and-business-leaders-chart-immigration-priorities-in-120th-congress/ ; same event in Padilla's and Cortez Masto's releases. Self-started (press conference he co-hosted on 120th Congress immigration priorities), specific, friendly audience (business-immigration coalition)."
  }
 ]

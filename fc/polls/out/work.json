@@ -638,5 +638,28 @@
   },
   "national": null,
   "note": "Likely voters. Prop 32 would have lifted CA's existing $16 minimum to $18; since CA is already above $15, this measures appetite for a further raise, not $15 itself. Measure failed in Nov 2024 (result not used)."
+ },
+ {
+  "keys": [
+   "sen:wage",
+   "gov:wage"
+  ],
+  "match": "concept",
+  "pollster": "Siena Research Institute",
+  "sponsor": "",
+  "tier": 1,
+  "type": "state",
+  "fielded": "2026-12",
+  "n": 877,
+  "question": "Raise New York's minimum wage to $20 an hour",
+  "url": "https://sri.siena.edu/wp-content/uploads/2026/12/Siena-New-York-Poll-December-2026-Press-Release.pdf",
+  "states": {
+   "NY": {
+    "sup": 66,
+    "opp": 29
+   }
+  },
+  "national": null,
+  "note": "Registered voters, Nov 30-Dec 4, 2026, MoE ±4.1. Released Dec 8, 2026. $20 goes beyond the gov:wage $15 target, so concept match."
  }
 ]

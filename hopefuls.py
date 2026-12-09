@@ -79,6 +79,7 @@ HOPE = [
    "tariff": ["Lean support", "Called Trump's tariff policy disastrous (2025).", AOC_POS, ""],
    "datactr": ["Lean support", "Opposed new AI data centers over their environmental harm and backed an inquiry (2026); related policy.", AOC_POS, ""],
    "medicaid": ["Lean support", "Co-led 100+ House Democrats demanding full repeal of the OBBBA Medicaid work requirements in the December stopgap (Dec 2, 2026); work rules only, so a Lean. Earlier fought the OBBBA Medicaid cuts on the House floor (Jul 2025).", "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-and-sewell-lead-over-100-democrats-demand-repeal-republicans", ""],
+   "pacs": ["Lean support", "Announcing her 2028 Senate run, named 'getting money out of politics' among the fights she'll keep up (video, Dec 8, 2026); a general pledge that names no specific remedy.", "https://www.yahoo.com/news/politics/article/rep-alexandria-ocasio-cortez-says-shes-running-for-senate-in-2028-131603473.html", ""],
  }},
 ]
 
