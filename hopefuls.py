@@ -13,7 +13,6 @@ HOPE = [
  {"n": "Raphael Warnock", "p": "D", "role": "U.S. Senator, Georgia", "kind": "sen", "ref": "Warnock"},
  {"n": "JB Pritzker", "p": "D", "role": "Governor of Illinois", "kind": "gov", "ref": "IL"},
  {"n": "Jon Ossoff", "p": "D", "role": "U.S. Senator, Georgia", "kind": "sen", "ref": "Ossoff"},
- {"n": "Gretchen Whitmer", "p": "D", "role": "Governor of Michigan, term ends Jan 2027", "kind": "gov", "ref": "MI", "statescore": True},
  {"n": "Pete Buttigieg", "p": "D", "role": "Former Transportation Secretary and South Bend mayor", "kind": "selfgov", "st": "MI",
   "office": "mayor or Secretary", "cells": {
    "pubopt": ["Support", "Ran on a 'Medicare for All Who Want It' public option (2019).", PB, ""],
