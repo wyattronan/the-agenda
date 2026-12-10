@@ -42,7 +42,7 @@ Search the last 48 hours for what each person in `gop/gop_tracker.json` said abo
 ### 2028 hopefuls, daily
 Search the last 48 hours for each person in `HOPE` in `hopefuls.py`.
 - Hopefuls who hold office (`kind` sen or gov) use their Senate or governor cells: write changes to `fc/manual.json` as usual.
-- Hopefuls without an office (`selfgov` / `selfsen`: Buttigieg, Harris, Emanuel, Ocasio-Cortez) keep their cells in `hopefuls.py`. Replace the cell's `[stance, evidence, url, flag]` in place (in the person's `cells`, or in the later `R3`-style block that holds that key), with the date in the evidence. Each changed cell counts toward the 15-change cap.
+- Hopefuls without an office (`selfgov`: Buttigieg, Harris, Emanuel; Ocasio-Cortez left the list on Dec 10, 2026 after announcing a Senate run) keep their cells in `hopefuls.py`. Replace the cell's `[stance, evidence, url, flag]` in place (in the person's `cells`, or in the later `R3`-style block that holds that key), with the date in the evidence. Each changed cell counts toward the 15-change cap.
 
 ### Office labels, daily
 When a race is called, someone resigns, is appointed or sworn in, update the status label in `senate_data.py` (Senate roster rows) or `gov_data.py` (governor rows), e.g. "Presumed winner (uncalled)" → "Senator-elect (... AP call Nov 17, 2026)". An appointee replaces the "TBD" row with the person's name and party; their cells start Unclear. Labels aren't positions and don't count toward the cap. List them under "Office change" in the commit message.
