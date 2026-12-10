@@ -61,26 +61,6 @@ HOPE = [
    "roe": ["Lean support", "Had a 100% pro-choice voting record in Congress; no state-law action.", W + "Rahm_Emanuel", ""],
    "millionaire": ["Lean support", "Backed raising corporate and capital gains taxes on a South Carolina trip (Post and Courier paraphrase, Nov 18, 2026); federal, not a state millionaire's tax.", "https://www.yahoo.com/news/politics/articles/rahm-emanuel-says-sc-dems-100000485.html", ""],
  }},
- {"n": "Alexandria Ocasio-Cortez", "p": "D", "role": "U.S. Representative, New York", "kind": "selfsen", "st": "NY", "cells": {
-   "m4a": ["Support", "Cosponsor, Medicare for All Act H.R.3069 (Apr 2025).", CG.format(3069), "spons"],
-   "roe": ["Support", "Cosponsor, Women's Health Protection Act H.R.12 (Jun 2025).", CG.format(12), "spons"],
-   "pro": ["Support", "Cosponsor, PRO Act H.R.20 (Mar 2025).", CG.format(20), "spons"],
-   "wage": ["Support", "Cosponsor, Raise the Wage Act H.R.2743 (Apr 2025).", CG.format(2743), "spons"],
-   "dcpr": ["Support", "Cosponsor, Washington, D.C. Admission Act H.R.51 (Jan 2025).", CG.format(51), "spons"],
-   "ctc": ["Support", "Cosponsor, American Family Act H.R.2763 (Apr 2025).", CG.format(2763), "spons"],
-   "pfl": ["Support", "Cosponsor, FAMILY Act H.R.5390 (Sep 2025).", CG.format(5390), "spons"],
-   "isr": ["Support", "Cosponsored the Block the Bombs Act to halt offensive weapons to Israel (2025).", AOC_POS, "spons"],
-   "stock": ["Lean support", "Original cosponsor of the Restore Trust in Congress Act (2025); covers members, not the President or VP.", AOC_POS, "spons"],
-   "fil": ["Support", "Reaffirmed she wants the filibuster gone, answering Kyrsten Sinema (Mar 2025).", "https://www.washingtonexaminer.com/?p=3349349", ""],
-   "iran": ["Support", "Urged a yes vote on the Iran War Powers Resolution on the House floor (Apr 2026).", "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-denounces-trumps-unconstitutional-war-iran-house-floor", ""],
-   "ice": ["Support", "Platform calls for abolishing ICE, going beyond these limits.", AOC_POS, ""],
-   "imm": ["Lean support", "Called the DREAM Act 'the floor... the sub-basement' and said Democrats 'can't stop there' on immigration (interview with Pablo Manriquez, Nov 30, 2026); narrower than comprehensive reform.", "https://www.breitbart.com/politics/2026/12/01/alexandria-ocasio-cortez-democrats-cant-stop-amnesty-illegals-must-go-further/", ""],
-   "toptax": ["Lean support", "Backs a 70% top rate on income over $10 million; no position on the specific OBBBA repeal.", AOC_POS, ""],
-   "tariff": ["Lean support", "Called Trump's tariff policy disastrous (2025).", AOC_POS, ""],
-   "datactr": ["Lean support", "Opposed new AI data centers over their environmental harm and backed an inquiry (2026); related policy.", AOC_POS, ""],
-   "medicaid": ["Lean support", "Co-led 100+ House Democrats demanding full repeal of the OBBBA Medicaid work requirements in the December stopgap (Dec 2, 2026); work rules only, so a Lean. Earlier fought the OBBBA Medicaid cuts on the House floor (Jul 2025).", "https://ocasio-cortez.house.gov/media/press-releases/ocasio-cortez-and-sewell-lead-over-100-democrats-demand-repeal-republicans", ""],
-   "pacs": ["Lean support", "Announcing her 2028 Senate run, named 'getting money out of politics' among the fights she'll keep up (video, Dec 8, 2026); a general pledge that names no specific remedy.", "https://www.yahoo.com/news/politics/article/rep-alexandria-ocasio-cortez-says-shes-running-for-senate-in-2028-131603473.html", ""],
- }},
 ]
 
 # Nov 15 2026: positions on the measures added when the lists were re-based on the 2026 campaign census.
