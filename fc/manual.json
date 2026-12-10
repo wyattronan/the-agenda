@@ -3706,5 +3706,14 @@
   "url": "https://www.lujan.senate.gov/newsroom/press-releases/lujan-cortez-masto-padilla-gallego-and-business-leaders-chart-immigration-priorities-in-120th-congress/",
   "why": "Daily run, Dec 9 2026: Unclear → Lean support (self-started and specific, but a path for named groups, narrower than comprehensive reform; same basis as Padilla's and Ocasio-Cortez's cells).",
   "note": "Source: Luján press release, Dec 8, 2026, https://www.lujan.senate.gov/newsroom/press-releases/lujan-cortez-masto-padilla-gallego-and-business-leaders-chart-immigration-priorities-in-120th-congress/ ; same event in Padilla's and Cortez Masto's releases. Self-started (press conference he co-hosted on 120th Congress immigration priorities), specific, friendly audience (business-immigration coalition)."
+ },
+ {
+  "who": "Josh Hawley",
+  "key": "datactr",
+  "new_stance": "Support",
+  "evidence": "Introduced the Moratorium on AI Data Centers Act, a one-year pause lifted only for centers that cover their full utility costs (Dec 9, 2026); earlier sponsored the GRID Act with Blumenthal (Feb 2026).",
+  "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/",
+  "why": "Daily run, Dec 10 2026: stance unchanged, evidence refreshed with his Dec 9 bill (self-started; its ratepayer condition requires data centers to cover their own electricity, water and utility costs).",
+  "note": "Source: Hawley release, Dec 9, 2026, https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/"
  }
 ]

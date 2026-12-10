@@ -380,5 +380,25 @@
    "opp": 6
   },
   "note": "U.S. adult citizens, Nov 27-30, 2026. Asked the reverse way: sup = % saying members should not be allowed to trade; opp = % saying they should; the rest not sure. Same poll: 77% say the president and Cabinet shouldn't be allowed to trade stocks, 7% say they should."
+ },
+ {
+  "keys": [
+   "sen:sch"
+  ],
+  "match": "bill",
+  "pollster": "Emerson College Polling",
+  "sponsor": "",
+  "tier": 1,
+  "type": "national",
+  "fielded": "2026-12",
+  "n": 1000,
+  "question": "Support or oppose Chuck Schumer being Senate Majority Leader (all voters)",
+  "url": "https://emersoncollegepolling.com/december-2026-national-poll/",
+  "states": {},
+  "national": {
+   "sup": 19,
+   "opp": 45
+  },
+  "note": "U.S. voters, Dec 6-7, 2026, credibility interval ±3.1; released Dec 10, 2026. 36% unsure. Democrats oppose 41% to 27%."
  }
 ]
