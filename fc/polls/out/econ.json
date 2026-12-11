@@ -698,5 +698,47 @@
    "opp": 25
   },
   "note": "U.S. adult citizens, Nov 20-23, 2026 (released Nov 24). sup = wrong decision (the measure's direction); opp = right decision. 63% say the U.S. spends too much on the war."
+ },
+ {
+  "keys": [
+   "sen:ai",
+   "gov:ai"
+  ],
+  "match": "concept",
+  "pollster": "Pew Research Center",
+  "sponsor": "",
+  "tier": 1,
+  "type": "national",
+  "fielded": "2026-10",
+  "n": 5273,
+  "question": "More concerned the government will not go far enough regulating AI, vs. go too far",
+  "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+  "states": {},
+  "national": {
+   "sup": 62,
+   "opp": 19
+  },
+  "note": "U.S. adults, Oct 12-18, 2026 (released Dec 9). sup = not go far enough; opp = go too far; 19% not sure."
+ },
+ {
+  "keys": [
+   "sen:ai",
+   "gov:ai"
+  ],
+  "match": "concept",
+  "pollster": "YouGov",
+  "sponsor": "The Economist",
+  "tier": 1,
+  "type": "national",
+  "fielded": "2026-12",
+  "n": 1574,
+  "question": "Should government regulation of AI be increased, kept the same, or decreased",
+  "url": "https://yougov.com/en-us/articles/56140-support-for-an-assault-weapons-ban-ai-regulation-and-more-december-4-7-2026-economist-yougov-poll",
+  "states": {},
+  "national": {
+   "sup": 62,
+   "opp": 8
+  },
+  "note": "U.S. adult citizens, Dec 4-7, 2026 (released Dec 9). sup = increased; opp = decreased; 17% kept the same."
  }
 ]

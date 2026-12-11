@@ -3724,5 +3724,34 @@
   "url": "https://time.com/article/2026/12/01/democrats-senate-filibuster-reform/",
   "why": "Wyatt, Dec 10 2026: Unclear → Lean oppose. Own words against ending the 60-vote threshold, known only through TIME's paraphrase of the interview (Dec 1, 2026), so a Lean. A Washington Examiner tally (via Breitbart, Dec 9) also lists him as opposed.",
   "note": "Sources: TIME, Dec 1, 2026, https://time.com/article/2026/12/01/democrats-senate-filibuster-reform/ ; Breitbart citing a Washington Examiner review, Dec 9, 2026, https://www.breitbart.com/politics/2026/12/09/majority-of-democrat-senators-support-changing-or-eliminating-filibuster/"
+ },
+ {
+  "who": "Abigail Spanberger",
+  "key": "meddebt",
+  "new_stance": "Support",
+  "evidence": "Proposed a state program to buy Virginians' medical debt from hospitals and collectors at a discount and cancel it, paid from existing funds (Dec 9, 2026); Virginia already limits medical debt on credit reports.",
+  "url": "https://cardinalnews.org/2026/12/09/spanberger-proposes-medical-debt-relief-other-healthcare-affordability-measures/",
+  "why": "Daily run, Dec 11 2026: Lean support → Support. Self-started (her own press conference in Suffolk) and specific (named partner, Undue Medical Debt, and funding source); the state's existing credit-report limits cover the measure's other half. Bills not yet filed.",
+  "note": "Source: Cardinal News, Dec 9, 2026, https://cardinalnews.org/2026/12/09/spanberger-proposes-medical-debt-relief-other-healthcare-affordability-measures/ . Part of her 2027 'Moving Virginia Forward' health-cost package; no dollar amount given."
+ },
+ {
+  "who": "Abigail Spanberger",
+  "key": "medicaid",
+  "new_stance": "Lean support",
+  "evidence": "Wrote incoming congressional leaders urging them to 'rescind the harmful health provisions' of H.R. 1, including new Medicaid hurdles for 550,000+ Virginians (Dec 9, 2026); Virginia has already expanded; no rate pledge.",
+  "url": "https://www.wdbj7.com/2026/12/09/gov-spanberger-implores-incoming-congress-prevent-federal-snap-healthcare-cuts/",
+  "why": "Daily run, Dec 11 2026: Unclear → Lean support. Self-started letter, specific federal ask, but it's about reversing federal Medicaid cuts, not expansion or provider rates, so a Lean (same basis as Klobuchar's cell).",
+  "note": "Source: WDBJ7, Dec 9, 2026 (letter dated Dec 9), https://www.wdbj7.com/2026/12/09/gov-spanberger-implores-incoming-congress-prevent-federal-snap-healthcare-cuts/"
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "millionaire",
+  "new_stance": "Lean support",
+  "evidence": "Proposed 'targeted tax increases' on corporations and 'some of our wealthiest New Yorkers' to fund universal child care: trims a business tax credit for filers earning $2M+ (Dec 7, 2026; restated Dec 10).",
+  "url": "https://www.einpresswire.com/article/961709692/video-audio-photos-rush-transcript-governor-kathy-hochul-delivers-keynote-remarks-at-2026-abundance-conference",
+  "hedge": "Her Jan 2026 State of the State stressed new investments 'without raising taxes,' and she remains wary of a broad income-tax increase on high earners (AP, Dec 7, 2026).",
+  "hedge_url": "https://abcnews.com/Politics/wireStory/new-york-governor-raise-taxes-big-businesses-wealthy-138733472",
+  "why": "Daily run, Dec 11 2026: Lean oppose → Lean support. Latest statement (Dec 10 Abundance Conference keynote, self-started, to a business audience that dislikes it) proposes a tax increase on the wealthiest; a Lean because it trims a credit for $2M+ filers rather than adding a rate above $1M, and her Jan 2026 'without raising taxes' line points the other way.",
+  "note": "Sources: keynote transcript, Dec 10, 2026, https://www.einpresswire.com/article/961709692/video-audio-photos-rush-transcript-governor-kathy-hochul-delivers-keynote-remarks-at-2026-abundance-conference ; plan details, AP via ABC News, Dec 7, 2026, https://abcnews.com/Politics/wireStory/new-york-governor-raise-taxes-big-businesses-wealthy-138733472 (+1 point corporate rate above $10M taxable income; over $3B a year for child care; needs legislative approval)."
  }
 ]
