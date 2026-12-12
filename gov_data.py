@@ -61,7 +61,7 @@ def gp(**kw):
 # (state, governor, party, status, positions)
 GOVS = [
  ("AL","Tommy Tuberville","R","Governor-elect (new)", gp(roe="Opposes abortion rights (Senate record).")),
- ("AK","Jonathan Kreiss-Tomkins","D","Governor-elect (flip)", gp()),
+ ("AK","Jonathan Kreiss-Tomkins","D","Governor (flip; sworn in Dec 7, 2026)", gp()),
  ("AZ","Katie Hobbs","D","Re-elected", gp(roe="Signed repeal of 1864 abortion ban (2024); backed Prop 139.",
    house="Signed ADU & middle-housing bills (2024).")),
  ("AR","Sarah Huckabee Sanders","R","Re-elected", gp(roe="Opposes abortion rights.")),

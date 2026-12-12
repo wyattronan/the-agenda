@@ -3753,5 +3753,14 @@
   "hedge_url": "https://abcnews.com/Politics/wireStory/new-york-governor-raise-taxes-big-businesses-wealthy-138733472",
   "why": "Daily run, Dec 11 2026: Lean oppose → Lean support. Latest statement (Dec 10 Abundance Conference keynote, self-started, to a business audience that dislikes it) proposes a tax increase on the wealthiest; a Lean because it trims a credit for $2M+ filers rather than adding a rate above $1M, and her Jan 2026 'without raising taxes' line points the other way.",
   "note": "Sources: keynote transcript, Dec 10, 2026, https://www.einpresswire.com/article/961709692/video-audio-photos-rush-transcript-governor-kathy-hochul-delivers-keynote-remarks-at-2026-abundance-conference ; plan details, AP via ABC News, Dec 7, 2026, https://abcnews.com/Politics/wireStory/new-york-governor-raise-taxes-big-businesses-wealthy-138733472 (+1 point corporate rate above $10M taxable income; over $3B a year for child care; needs legislative approval)."
+ },
+ {
+  "who": "Abigail Spanberger",
+  "key": "ai",
+  "new_stance": "Support",
+  "evidence": "Unveiled a 2027 AI package: safety, testing and incident-reporting rules for frontier models, emergency limits on dangerous models, and a ban on AI-made child sexual abuse images with platform liability (Dec 10, 2026).",
+  "url": "https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/",
+  "why": "Daily run, Dec 12 2026: Lean support → Support. Self-started (her own announcement at Virginia Tech's Institute for Advanced Computing in Alexandria) and specific: state AI safety rules plus a kids' protection (AI-generated CSAM, up to $1M per image in civil penalties). The earlier cell rested only on school phone limits. Bills are for the 2027 General Assembly session, not yet filed.",
+  "note": "Sources: Virginia Mercury, Dec 10, 2026, https://virginiamercury.com/2026/12/10/spanberger-seeks-power-to-restrict-dangerous-ai-models-in-emergencies/ ; ALXnow, Dec 10, 2026, https://www.alxnow.com/2026/12/10/in-alexandria-gov-spanberger-proposes-bills-targeting-ai-generated-child-abuse-images-ai-wage-setting/ . Package also bars algorithmic pay-setting from applicants' financial data and personal-data price discrimination."
  }
 ]

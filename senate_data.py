@@ -189,7 +189,7 @@ ROSTER = [
  ("OH","Moreno","Bernie Moreno","R","Continuing"),
  ("OH","Brown","Sherrod Brown","D","Senator-elect (flip; won special vs. Husted)"),
  ("OK","Lankford","James Lankford","R","Continuing"),
- ("OK","Hern","Kevin Hern","R","Senator-elect (succeeds appointee Armstrong)"),
+ ("OK","Hern","Kevin Hern","R","Senator (sworn in Nov 30, 2026; succeeded appointee Armstrong)"),
  ("OR","Wyden","Ron Wyden","D","Continuing"),
  ("OR","Merkley","Jeff Merkley","D","Re-elected 2026"),
  ("PA","Fetterman","John Fetterman","D","Continuing"),
