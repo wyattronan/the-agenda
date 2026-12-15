@@ -760,5 +760,65 @@
    "opp": 31
   },
   "note": "YouGov Daily one-question survey of U.S. adults, Dec 11, 2026. sup = decrease (20%) + stop all aid (25%); opp = increase (9%) + maintain (22%); 23% not sure. Cutting or ending aid, a broader concept than conditioning it."
+ },
+ {
+  "pollster": "NBC News Decision Desk / SurveyMonkey",
+  "sponsor": "",
+  "tier": 1,
+  "type": "national",
+  "fielded": "2026-11",
+  "n": 20080,
+  "url": "https://www.inquisitr.com/nbc-poll-americans-split-congress-priorities/",
+  "states": {},
+  "keys": [
+   "sen:tariff"
+  ],
+  "match": "concept",
+  "question": "Congress should pass legislation to substantially reduce or eliminate some of Trump's tariffs on imports",
+  "national": {
+   "sup": 64,
+   "opp": 36
+  },
+  "note": "Nov 16-Dec 7, 2026, U.S. adults online, MoE ±1.1; released Dec 13. Figures from Inquisitr and ENM News write-ups (NBC's own page couldn't be opened): https://enmnews.com/2026/12/13/americans-push-congress-compromise-fight-over-what-comes-next"
+ },
+ {
+  "pollster": "NBC News Decision Desk / SurveyMonkey",
+  "sponsor": "",
+  "tier": 1,
+  "type": "national",
+  "fielded": "2026-11",
+  "n": 20080,
+  "url": "https://www.inquisitr.com/nbc-poll-americans-split-congress-priorities/",
+  "states": {},
+  "keys": [
+   "sen:iran"
+  ],
+  "match": "concept",
+  "question": "U.S. should try to end the Iran war as soon as possible, even if some goals aren't met (vs. continue until goals are met)",
+  "national": {
+   "sup": 74,
+   "opp": 26
+  },
+  "note": "Nov 16-Dec 7, 2026, U.S. adults online, MoE ±1.1; released Dec 13. Figures from Inquisitr and ENM News write-ups (NBC's own page couldn't be opened): https://enmnews.com/2026/12/13/americans-push-congress-compromise-fight-over-what-comes-next"
+ },
+ {
+  "pollster": "NBC News Decision Desk / SurveyMonkey",
+  "sponsor": "",
+  "tier": 1,
+  "type": "national",
+  "fielded": "2026-11",
+  "n": 20080,
+  "url": "https://www.inquisitr.com/nbc-poll-americans-split-congress-priorities/",
+  "states": {},
+  "keys": [
+   "sen:isr"
+  ],
+  "match": "concept",
+  "question": "U.S. military support for Israel should end (31%) or be reduced (22%) vs. stay the same (34%) or increase (13%)",
+  "national": {
+   "sup": 53,
+   "opp": 47
+  },
+  "note": "Ending or cutting aid is broader than conditioning it. Nov 16-Dec 7, 2026, U.S. adults online, MoE ±1.1; released Dec 13. Figures from Inquisitr and ENM News write-ups (NBC's own page couldn't be opened): https://enmnews.com/2026/12/13/americans-push-congress-compromise-fight-over-what-comes-next"
  }
 ]

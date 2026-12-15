@@ -256,5 +256,24 @@
   },
   "national": null,
   "note": "Memo dated May 3, 2021 (field month approximate); likely voters; Democratic-aligned firm; after opposition message 52/34. Older and partisan; CalCare/Binder 2026 poll is newer."
+ },
+ {
+  "pollster": "NBC News Decision Desk / SurveyMonkey",
+  "sponsor": "",
+  "tier": 1,
+  "type": "national",
+  "fielded": "2026-11",
+  "n": 20080,
+  "url": "https://www.inquisitr.com/nbc-poll-americans-split-congress-priorities/",
+  "states": {},
+  "keys": [
+   "sen:m4a"
+  ],
+  "match": "concept",
+  "question": "Support a national plan in which all Americans get insurance from a single government plan",
+  "national": {
+   "sup": 64
+  },
+  "note": "Opposition not reported; the question didn't say whether private plans would remain. Nov 16-Dec 7, 2026, U.S. adults online, MoE ±1.1; released Dec 13. Figures from Inquisitr and ENM News write-ups (NBC's own page couldn't be opened): https://enmnews.com/2026/12/13/americans-push-congress-compromise-fight-over-what-comes-next"
  }
 ]
