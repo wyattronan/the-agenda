@@ -187,7 +187,7 @@ ROSTER = [
  ("ND","Hoeven","John Hoeven","R","Continuing"),
  ("ND","Cramer","Kevin Cramer","R","Continuing"),
  ("OH","Moreno","Bernie Moreno","R","Continuing"),
- ("OH","Brown","Sherrod Brown","D","Senator-elect (flip; won special vs. Husted)"),
+ ("OH","Brown","Sherrod Brown","D","Senator (flip; won special vs. Husted; sworn in Dec 15, 2026)"),
  ("OK","Lankford","James Lankford","R","Continuing"),
  ("OK","Hern","Kevin Hern","R","Senator (sworn in Nov 30, 2026; succeeded appointee Armstrong)"),
  ("OR","Wyden","Ron Wyden","D","Continuing"),
