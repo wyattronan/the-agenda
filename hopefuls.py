@@ -42,7 +42,7 @@ HOPE = [
    "mctax": ["Support", "Proposed a tax cut for most working- and middle-class Americans (2018).", KH_POS, ""],
    "priorauth": ["Lean support", "2024 platform: extend the $35 insulin cap and $2,000 drug-cost cap; no prior-authorization position.", KH_CAMP, ""],
    "house": ["Lean support", "2024 platform: $40B in incentives for starter-home builders and YIMBY ideas; no zoning preemption plan.", KH_CAMP, ""],
-   "wage": ["Lean support", "Backs raising the federal minimum wage without naming a figure (2024).", KH_CAMP, ""],
+   "wage": ["Support", "Called $7.25 'poverty wages' and said Democrats 'should start by talking about $25 an hour' (Parnas Perspective podcast, Dec 16, 2026); her 2024 plan named no figure.", "https://www.yahoo.com/news/politics/articles/kamala-harris-says-she-actively-014240262.html", ""],
    "millionaire": ["Lean support", "Proposed a Billionaire Minimum Income Tax (2024), a federal rather than state tax.", KH_CAMP, ""],
    "guard": ["Lean support", "Signed a 2018 letter questioning Trump's 5,800-troop border deployment; related, not a consent law.", KH_POS, ""],
  }},

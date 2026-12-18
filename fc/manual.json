@@ -3773,5 +3773,41 @@
   "hedge_url": "https://chalkbeat.org/philadelphia/2023/8/3/23819164/governor-shapiro-pennsylvania-signs-budget-vetoes-school-voucher-program-republicans-democrats",
   "why": "Daily run, Dec 16 2026: Mixed → Lean oppose. The latest action (opting in, Dec 15) points against the measure; the site maps the same program's opt-out as on-measure (Pritzker, Support). Softened to a Lean because his earlier action (the 2023 Lifeline veto) points the other way. He framed it as operating within a law he didn't write, said the money can also pay for tutoring, summer and trade programs for public school students, and wants tighter oversight of PA's existing tax-credit scholarships.",
   "note": "Sources: JTA, Dec 15, 2026, https://jta.org/2026/12/15/united-states/pennsylvania-opts-into-federal-school-choice-tax-credit-that-could-benefit-jewish-schools ; GV Wire (AP), Dec 15, 2026, https://gvwire.com/2026/12/15/shapiro-opts-pennsylvania-into-voucher-program-dividing-democrats/ . Up to $1,700 dollar-for-dollar federal credit for donations to scholarship-granting organizations, starting 2027. NEA and AFT had urged Democratic governors to opt out."
+ },
+ {
+  "who": "Ned Lamont",
+  "key": "vouchers",
+  "new_stance": "Lean oppose",
+  "evidence": "Opted Connecticut into Trump's federal tax-credit scholarship program, which can fund private school tuition: 'I cannot justify turning down money' (Dec 17, 2026).",
+  "url": "https://bristoledition.org/2026/12/18/lamont-opts-ct-into-federal-scholarship-tax-credit/",
+  "why": "Daily run, Dec 18 2026: Unclear → Lean oppose. Opting in is an action against the measure (the site maps the same program's opt-in/opt-out as on-measure: Shapiro, Pritzker); a Lean because it's the federal tax-credit program, not a state voucher law (Spanberger precedent), and he framed it as money for public school students (tutoring, after-school).",
+  "note": "Sources: CT Mirror via Bristol Edition, Dec 17, 2026 (republished Dec 18), https://bristoledition.org/2026/12/18/lamont-opts-ct-into-federal-scholarship-tax-credit/ ; JNS, Dec 17, 2026, https://www.jns.org/news/u-s-news/dem-governor-of-connecticut-opts-state-into-federal-education-tax-credit-program . Announced in a statement late Thu Dec 17, before the Jan 1 deadline. Says Treasury confirmed CT can steer donations to tutoring and after-school programs for public school students; under the proposed rules opt-in states can't bar private-tuition scholarships. In Oct 2026 he said he wanted to be sure it 'does not discriminate in any way against public education' (CT Mirror, Oct 8, 2026)."
+ },
+ {
+  "who": "Mikie Sherrill",
+  "key": "workforce",
+  "new_stance": "Lean support",
+  "evidence": "Signed Executive Order 34 creating a Workforce Governance Council and statewide talent strategy to expand outcomes-based, in-demand job training (Dec 16, 2026); no new training funds.",
+  "url": "https://www.nj.gov/governor/news/2026/20261216a.shtml",
+  "why": "Daily run, Dec 18 2026: Unclear → Lean support. An action on job training, but it sets up a council, inventory and strategy (reports due in 100-280 days) rather than funding training or apprenticeships, so a Lean.",
+  "note": "Sources: governor's release, Dec 16, 2026, https://www.nj.gov/governor/news/2026/20261216a.shtml ; order text https://www.nj.gov/infobank/eo/057sherrill/pdf/EO-34.pdf . Signed at Mercer County Community College; restructures the State Employment and Training Commission as the lead workforce authority."
+ },
+ {
+  "who": "Mark Kelly",
+  "key": "stock",
+  "new_stance": "Support",
+  "evidence": "Introduced the Restore Trust in Government Act with Ossoff, barring members of Congress, the President, VP, justices and their families from owning or trading stocks (Dec 17, 2026).",
+  "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-ossoff-introduce-bill-to-ban-stock-trading-by-members-of-congress-president-vice-president-and-supreme-court-justices/",
+  "why": "Daily run, Dec 18 2026: stance unchanged (Support); evidence updated to his own new bill.",
+  "note": "Source: Kelly release, Dec 17, 2026 (link above); The Hill, Dec 17, 2026, https://thehill.com/homenews/senate/6289545-kelly-ossoff-stock-trading-ban/ . Also covers crypto; 180 days to divest. Mirrors a House bill by Reps. Magaziner and Jayapal."
+ },
+ {
+  "who": "Jon Ossoff",
+  "key": "stock",
+  "new_stance": "Support",
+  "evidence": "Introduced the Restore Trust in Government Act with Kelly, barring members of Congress, the President, VP, justices and their families from owning or trading stocks (Dec 17, 2026); cosponsor, HONEST Act S.1498.",
+  "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-ossoff-introduce-bill-to-ban-stock-trading-by-members-of-congress-president-vice-president-and-supreme-court-justices/",
+  "why": "Daily run, Dec 18 2026: stance unchanged (Support); evidence updated to his own new bill.",
+  "note": "Source: Kelly release, Dec 17, 2026 (link above); The Hill, Dec 17, 2026, https://thehill.com/homenews/senate/6289545-kelly-ossoff-stock-trading-ban/ . Ossoff: members, the President, VP and justices 'should not be playing the stock market.'"
  }
 ]
