@@ -3809,5 +3809,79 @@
   "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-ossoff-introduce-bill-to-ban-stock-trading-by-members-of-congress-president-vice-president-and-supreme-court-justices/",
   "why": "Daily run, Dec 18 2026: stance unchanged (Support); evidence updated to his own new bill.",
   "note": "Source: Kelly release, Dec 17, 2026 (link above); The Hill, Dec 17, 2026, https://thehill.com/homenews/senate/6289545-kelly-ossoff-stock-trading-ban/ . Ossoff: members, the President, VP and justices 'should not be playing the stock market.'"
+ },
+ {
+  "who": "Sherrod Brown",
+  "key": "snap",
+  "new_stance": "Lean support",
+  "evidence": "Voted for the farm bill H.R. 11270, which delays the OBBBA's shift of SNAP costs to states by two years, to fiscal 2030 (Dec 18, 2026, 88-9); broader bill.",
+  "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm",
+  "why": "Daily run, Dec 19 2026: Unclear → Lean support. Senate roll call 317 (passage). Capped at a Lean because it's a broad farm bill whose SNAP piece only delays the cost shift (H.R. 2347 / datactr precedent for broad bills). Only Unclear yes voters were moved; see the commit message.",
+  "note": "Source: senate.gov roll call 317, Dec 18, 2026 (link above). SNAP provision (Sec. 4102 moves the state cost share from FY2028 to FY2030): NACo, Dec 18, 2026, https://www.naco.org/news/congress-passes-bipartisan-farm-bill-key-county-wins-heads-presidents-desk ; Granite State Report, Dec 12, 2026, https://granitestatereport.com/2026/12/12/farm-bill-hr-11270-house-376-43-pappas-goodlander-snap-cost-share-fiscal-2030-section-4102/ . Brown was sworn in Dec 15, 2026; this is his first recorded action on SNAP."
+ },
+ {
+  "who": "Ashley Moody",
+  "key": "stock",
+  "new_stance": "Support",
+  "evidence": "Introduced the STOP Stock Trading Act with Gillibrand, barring members, the President, VP, justices and senior officials from holding or trading individual stocks (Dec 18, 2026).",
+  "url": "https://www.moody.senate.gov/press-releases/video-senator-moody-hammers-washington-for-failures-on-congressional-stock-trading-and-vows-to-restore-trust-in-government-with-strongest-most-comprehensive-ban-in-the-u-s-senate/",
+  "why": "Daily run, Dec 19 2026: Lean support → Support. Her own bill (self-started, specific), at least as broad as the measure's bill and covering the President and VP; her Lean rested only on a vote for the narrower H.R. 7008 (Kelly precedent). Pushing a ban that covers Trump costs her something with her party.",
+  "note": "Sources: Moody release, Dec 18, 2026 (link above); Gillibrand release, Dec 18, 2026, https://www.gillibrand.senate.gov/news/press/release/gillibrand-moody-introduce-comprehensive-bipartisan-bill-to-ban-stock-trading-by-members-of-congress-the-president-supreme-court-justices-and-other-senior-government-officials/ . Also covers spouses and dependents, futures, commodities and crypto; 90 days to divest; no blind-trust exception. Moody: 'I will not let this issue fade into the sunset.'"
+ },
+ {
+  "who": "Kirsten Gillibrand",
+  "key": "stock",
+  "new_stance": "Support",
+  "evidence": "Introduced the STOP Stock Trading Act with Moody, barring members, the President, VP, justices and senior officials from holding or trading individual stocks (Dec 18, 2026); cosponsor, S.1879.",
+  "url": "https://www.gillibrand.senate.gov/news/press/release/gillibrand-moody-introduce-comprehensive-bipartisan-bill-to-ban-stock-trading-by-members-of-congress-the-president-supreme-court-justices-and-other-senior-government-officials/",
+  "why": "Daily run, Dec 19 2026: Lean support → Support. Her Lean was only because S.1879 leaves out the President and VP; her own new bill covers both (Kelly precedent).",
+  "note": "Sources: Gillibrand release, Dec 18, 2026 (link above); Moody release, Dec 18, 2026, https://www.moody.senate.gov/press-releases/video-senator-moody-hammers-washington-for-failures-on-congressional-stock-trading-and-vows-to-restore-trust-in-government-with-strongest-most-comprehensive-ban-in-the-u-s-senate/ . Gillibrand: 'Government officials should serve the public interest, not their own financial interests.'"
+ },
+ {
+  "who": "Wes Moore",
+  "key": "vouchers",
+  "new_stance": "Lean support",
+  "evidence": "Declined to opt Maryland into Trump's federal tax-credit scholarship program for 2027, citing fraud risk and harm to high-poverty public schools (letter to Treasury, Dec 18, 2026).",
+  "url": "https://www.wmar2news.com/local/gov-moore-maryland-will-not-opt-into-federal-scholarship-tax-credit-program",
+  "hedge": "The same letter says he is 'open to Maryland opting in for future program years' (Dec 18, 2026).",
+  "hedge_url": "https://catholicreview.org/governor-moore-opts-maryland-out-of-federal-tax-credit-for-2027/",
+  "why": "Daily run, Dec 19 2026: Unclear → Lean support. Opting out is an action for the measure (the site maps this program's opt-in/opt-out as on-measure: Pritzker, Shapiro, Lamont); a Lean because it's the federal tax-credit program, not a state voucher law (Spanberger precedent), and he left the door open for later years (hedge).",
+  "note": "Sources: WMAR, Dec 18, 2026 (link above); Catholic Review, Dec 18, 2026, https://catholicreview.org/governor-moore-opts-maryland-out-of-federal-tax-credit-for-2027/ . Moore: the program 'will tend to build support systems where philanthropic networks and well-resourced nonprofits already exist.'"
+ },
+ {
+  "who": "Abigail Spanberger",
+  "key": "rural",
+  "new_stance": "Lean support",
+  "evidence": "Her first budget amendments put $32M toward federally qualified health centers and rural health clinics (Dec 17, 2026); clinics, not hospitals, and a proposal.",
+  "url": "https://virginiamercury.com/2026/12/17/spanberger-prioritizes-education-family-centric-spending-in-inaugural-budget-proposal/",
+  "why": "Daily run, Dec 19 2026: Unclear → Lean support. Self-started budget proposal, but it funds clinics rather than rural hospitals or Medicaid rates, so a Lean.",
+  "note": "Source: Virginia Mercury, Dec 17, 2026 (link above). Amendments to the 2026-28 biennial budget presented to the money committees Dec 17; the governor's remarks don't give the figure."
+ },
+ {
+  "who": "Abigail Spanberger",
+  "key": "college",
+  "new_stance": "Lean support",
+  "evidence": "Her first budget amendments add $19M for public colleges and universities to offset rising tuition (Dec 17, 2026); not free or tuition-free college.",
+  "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131310-en.html",
+  "why": "Daily run, Dec 19 2026: Unclear → Lean support. Self-started and specific, but a tuition offset rather than free community or tuition-free college, so a Lean.",
+  "note": "Sources: governor's remarks, Dec 17, 2026 (link above: 'we're increasing support for programs that make an undergraduate degree more affordable'); Virginia Mercury, Dec 17, 2026, https://virginiamercury.com/2026/12/17/spanberger-prioritizes-education-family-centric-spending-in-inaugural-budget-proposal/ ($19M figure)."
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "roe",
+  "new_stance": "Support",
+  "evidence": "Signed the Mifepristone Access Act (S.8544/A.9217), shielding prescribers and patients of medication abortion from criminal liability even if federal rules change (Dec 18, 2026).",
+  "url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-protecting-access-abortion-care",
+  "why": "Daily run, Dec 19 2026: stance unchanged (Support); evidence updated to her latest action, a signed abortion-access law.",
+  "note": "Source: governor's release, Dec 18, 2026 (link above). Hochul: 'doctors are not committing a crime by prescribing mifepristone.'"
+ },
+ {
+  "who": "Maura Healey",
+  "key": "ai",
+  "new_stance": "Support",
+  "evidence": "Signed a law barring under-14s from addictive social media accounts and requiring addictive feeds, autoplay and overnight notifications off for minors, effective Jan 2028 (Dec 17, 2026).",
+  "url": "https://www.nbcboston.com/news/local/healey-to-sign-social-media-cellphone-healthcare-worker-bills-today/4065410/",
+  "why": "Daily run, Dec 19 2026: stance unchanged (Support); evidence updated from a stated priority to a signed kids' online-protection law.",
+  "note": "Source: NBC Boston, Dec 17, 2026 (link above; the URL says 'to-sign' but the text confirms the State House signing). Part of the student learning and mental health bill, which also sets a bell-to-bell school cellphone ban; under-18 users get default safety settings."
  }
 ]
