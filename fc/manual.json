@@ -3883,5 +3883,25 @@
   "url": "https://www.nbcboston.com/news/local/healey-to-sign-social-media-cellphone-healthcare-worker-bills-today/4065410/",
   "why": "Daily run, Dec 19 2026: stance unchanged (Support); evidence updated from a stated priority to a signed kids' online-protection law.",
   "note": "Source: NBC Boston, Dec 17, 2026 (link above; the URL says 'to-sign' but the text confirms the State House signing). Part of the student learning and mental health bill, which also sets a bell-to-bell school cellphone ban; under-18 users get default safety settings."
+ },
+ {
+  "who": "Bob Ferguson",
+  "key": "datactr",
+  "new_stance": "Support",
+  "evidence": "His 2027-29 budget repeals all remaining data center sales and use tax exemptions and backs policies so data center growth doesn't raise power costs for existing customers (Dec 18, 2026).",
+  "url": "https://ofm.wa.gov/wp-content/uploads/2026/12/WA-Governors_2027-29_Proposed_Budget_Full.pdf",
+  "why": "Daily run, Dec 20 2026: Lean support → Support. Self-started, specific budget proposal that goes past his narrower SB 6231 (Apr 2026), paired with his Nov 30 commitment to 'require developers to pay for the power they use.' Flagged as a possible Support by the Dec 19 run.",
+  "note": "Sources: proposed budget, Dec 18, 2026 (link above; p. 18 'Repeal Remaining Data Center Tax Exemptions', about $50.2M per biennium; p. 41 'backing policies that ensure data center growth does not increase electricity costs for existing customers'); KUOW, Dec 18, 2026, https://www.kuow.org/governing/2026-12-18/no-new-taxes-lots-of-cuts-and-a-few-plums-in-wa-governors-budget-proposal ; governor's release, Nov 30, 2026, https://content.govdelivery.com/accounts/WAGOV/bulletins/4348f86 ('Data centers must not increase costs for existing ratepayers'). He has declined a moratorium, which the measure doesn't require."
+ },
+ {
+  "who": "Matt Meyer",
+  "key": "vouchers",
+  "new_stance": "Lean support",
+  "evidence": "Declined to opt Delaware into Trump's federal tax-credit scholarship program for 2027, saying he can't commit the state before the rules are known (Dec 18, 2026).",
+  "url": "https://news.delaware.gov/2026/12/18/governor-meyer-announces-delaware-will-not-opt-in-to-the-first-year-of-the-federal-scholarship-tax-credit/",
+  "hedge": "Opted out only for the program's first year and only because federal rules aren't final: 'I cannot responsibly commit our state to a program before we know the rules under which it will operate' (Dec 18, 2026).",
+  "hedge_url": "https://watdmedia.substack.com/p/governors-and-attorneys-general-bulletin-4db",
+  "why": "Daily run, Dec 20 2026: Unclear → Lean support. Opting out is an action for the measure (the site maps this program's opt-in/opt-out as on-measure: Pritzker, Moore, Shapiro, Lamont); a Lean because it's the federal tax-credit program, not a state voucher law (Spanberger precedent), and his stated reason is procedural, first year only (hedge).",
+  "note": "Sources: Delaware news release, Dec 18, 2026 (link above; the page itself didn't open this run); WATD governors bulletin, Dec 18, 2026 (hedge link), which links and quotes the release."
  }
 ]
