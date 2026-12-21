@@ -3903,5 +3903,34 @@
   "hedge_url": "https://watdmedia.substack.com/p/governors-and-attorneys-general-bulletin-4db",
   "why": "Daily run, Dec 20 2026: Unclear → Lean support. Opting out is an action for the measure (the site maps this program's opt-in/opt-out as on-measure: Pritzker, Moore, Shapiro, Lamont); a Lean because it's the federal tax-credit program, not a state voucher law (Spanberger precedent), and his stated reason is procedural, first year only (hedge).",
   "note": "Sources: Delaware news release, Dec 18, 2026 (link above; the page itself didn't open this run); WATD governors bulletin, Dec 18, 2026 (hedge link), which links and quotes the release."
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "ai",
+  "new_stance": "Lean support",
+  "evidence": "Signed laws requiring AI training-data summaries (A6578) and provenance tags on AI content (S6954), but vetoed AI bills on news disclosure and hiring reports the same day (Dec 19, 2026).",
+  "url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-19/",
+  "hedge": "Vetoed a general AI accuracy-warning bill (S934A) on Nov 20, 2026 as 'one-size-fits-all', then the FAIR News Act (S8451) and an AI hiring-report bill (A9581) on Dec 19, 2026, the day she signed two AI transparency laws.",
+  "hedge_url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-19/",
+  "why": "Daily run, Dec 21 2026: stance unchanged (Lean support); evidence updated to her latest action, which cut both ways.",
+  "note": "Sources: New York Focus veto tracker, Dec 19, 2026 (link above; A6578 is Chapter 507; S6954 is Chapter 573, signed with amendments agreed); AI Brief, Dec 20, 2026, https://dailyaibrief.com/news/new-york-hochul-signs-ai-training-data-transparency-deepfake-provenance-laws-0aJgj9xo . She earlier signed the AI chatbot-toy ban S9408A (Nov 24, 2026) and minors' chatbot rules S9051B (Oct 28, 2026)."
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "utility",
+  "new_stance": "Lean support",
+  "evidence": "Signed, with changes agreed, bills barring shutoffs in extreme temperatures (S120) and having regulators weigh rates' economic impact (A2400), but vetoed a utility-penalties bill (Dec 19, 2026).",
+  "url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-19/",
+  "why": "Daily run, Dec 21 2026: stance unchanged (Lean support); evidence updated from her Jan 2026 State of the State to signed laws. Shutoff and rate-review rules, not a cap or freeze, and she vetoed S8908 the same day.",
+  "note": "Source: New York Focus veto tracker, Dec 19, 2026 (link above). S120 is Chapter 552 and A2400 is Chapter 488, both signed with chapter amendments to come. Vetoed the same day: S8908 (PSC civil penalties; she said the PSC needs 'enforcement discretion') and S1327 (payment-plan standards; 'largely duplicative')."
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "renter",
+  "new_stance": "Lean support",
+  "evidence": "Signed, with changes agreed, bills giving tenants 90 days to answer improvement rent hikes (S1461) and vetting mobile-home rent hikes over 3% (S228), but vetoed a ban on online rent-payment fees (Dec 19, 2026).",
+  "url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-19/",
+  "why": "Daily run, Dec 21 2026: stance unchanged (Lean support); evidence updated from her Jan 2026 State of the State to signed laws. Narrow tenant protections, and she vetoed a junk-fee ban the same day.",
+  "note": "Source: New York Focus veto tracker, Dec 19, 2026 (link above). S1461 is Chapter 557 and S228 is Chapter 553, both signed with chapter amendments to come. S947 (no fees for paying rent online or by ACH) was Veto 124; she said it 'could eliminate tenant access to payment methods.'"
  }
 ]
