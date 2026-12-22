@@ -3932,5 +3932,25 @@
   "url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-19/",
   "why": "Daily run, Dec 21 2026: stance unchanged (Lean support); evidence updated from her Jan 2026 State of the State to signed laws. Narrow tenant protections, and she vetoed a junk-fee ban the same day.",
   "note": "Source: New York Focus veto tracker, Dec 19, 2026 (link above). S1461 is Chapter 557 and S228 is Chapter 553, both signed with chapter amendments to come. S947 (no fees for paying rent online or by ACH) was Veto 124; she said it 'could eliminate tenant access to payment methods.'"
+ },
+ {
+  "who": "Mikie Sherrill",
+  "key": "vouchers",
+  "new_stance": "Lean oppose",
+  "evidence": "Opted New Jersey into Trump's federal tax-credit scholarship program for 2027, which can fund private school tuition: 'we can keep more of our tax dollars here at home' (Dec 21, 2026).",
+  "url": "https://newjerseymonitor.com/2026/12/21/governor-sherrill-federal-scholarship-credits/",
+  "hedge": "Said on the 2025 campaign trail that vouchers 'all too often take funding dollars away from our public schools', then opted in for 2027 only, after saying since May she'd wait for the final rules (Dec 21, 2026).",
+  "hedge_url": "https://www.yahoo.com/news/politics/articles/sherrill-campaigned-against-vouchers-now-031430701.html",
+  "why": "Daily run, Dec 22 2026: Lean support → Lean oppose. Opting in is an action against the measure (Shapiro, Lamont precedent); a Lean because it's the federal tax-credit program, not a state voucher law (Spanberger precedent). The old Lean rested only on her K-12 funding budget, with no voucher statement. Self-started written statement; her base (teachers' unions, Education Law Center) objected.",
+  "note": "Sources: New Jersey Monitor, Dec 21, 2026 (link above); NJ.com via Yahoo, Dec 21, 2026 (hedge link; first year only, she 'would have to opt in again for 2028'). New Jersey Globe first reported it Dec 20."
+ },
+ {
+  "who": "Josh Green",
+  "key": "rural",
+  "new_stance": "Support",
+  "evidence": "His 2027-29 budget proposes nearly $100M to sustain public hospitals and rural health care access, incl. regional Hawaii Health Systems Corp. facilities, plus $15M a year for health-worker loan repayment (Dec 21, 2026).",
+  "url": "https://www.hawaiinewsnow.com/2026/12/22/green-proposes-hawaii-budget-focused-affordability-disaster-preparedness/",
+  "why": "Daily run, Dec 22 2026: Lean support → Support. Self-started, specific budget proposal of direct state money for public and rural hospitals (the measure itself), going past the old cell's federal Rural Health Transformation funds (Jan 2026). Ferguson datactr precedent for a budget proposal; unlike Spanberger's clinic-only money.",
+  "note": "Sources: Hawaii News Now, Dec 21, 2026 (link above; 'Nearly $100 million to sustain public hospitals and rural healthcare access statewide'; also ~$3M a year for ambulances and $12M a year for adult mental health); Honolulu Civil Beat/Yahoo, Dec 21, 2026, https://www.yahoo.com/news/politics/articles/gov-green-unveils-23-2b-032208224.html . A proposal; the Legislature acts from January."
  }
 ]
