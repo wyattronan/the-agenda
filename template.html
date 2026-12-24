@@ -422,6 +422,7 @@ footer{border-top:3px solid var(--ink);padding-top:12px}
 @media (prefers-reduced-motion:reduce){.vbar i{transition:none}}
 /* pass / win celebration */
 .detail,.pscore{position:relative;overflow:hidden}
+.j1list h3{margin:4px 0 8px}.j1list ol{margin:0;padding-left:22px;display:grid;gap:9px}.j1list li{line-height:1.35}.j1list li b{font-weight:800}.j1list .small{margin-top:2px}
 /* final-result scoreboard: pops up over a decided measure's vote panel; close it to inspect each vote */
 .fbo{position:absolute;inset:0;z-index:25;display:grid;place-items:center;padding:14px;background:color-mix(in srgb,var(--bg) 74%,transparent)}
 .fbo[hidden]{display:none}
@@ -2171,6 +2172,7 @@ h1 .hl{background-image:linear-gradient(transparent 36%,var(--hl) 36%,var(--hl) 
   <symbol id="i-rights" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 8h14M5 8l-2.5 6a2.5 2.5 0 0 0 5 0zM19 8l-2.5 6a2.5 2.5 0 0 0 5 0z"/></symbol>
   <symbol id="i-gov" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="9" rx="1.5"/><path d="M8.5 11V4h7v7M10.5 7.5h3"/></symbol>
   <symbol id="i-trump" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12.2 2.2 2.2 4.3-4.6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8.5 14.5h2M13.5 14.5h2"/></symbol>
   <symbol id="i-ctl" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.5A9 9 0 0 1 20.5 9H15z"/></symbol>
 </svg>
 <div class="wrap">
@@ -3895,7 +3897,15 @@ const EV = {AL:9,AK:3,AZ:11,AR:6,CA:54,CO:10,CT:7,DE:3,FL:30,GA:16,HI:4,ID:4,IL:
 const SSTATES = new Set(D.ss.map(S=>S.st));
 
 const gs = ST.g || {};
-let pol = (gs.pol==='ctl' || GI[gs.pol]) ? gs.pol : 'ctl';
+let pol = (gs.pol==='ctl' || gs.pol==='jan1' || GI[gs.pol]) ? gs.pol : 'ctl';
+// 'ctl' (Who Controls) and 'jan1' (Jan. 1 laws) are views, not policies.
+const NOPOL = p => p==='ctl' || p==='jan1';
+// Jan. 1 laws: the most important new state laws taking effect on the effective date (jan1/laws.json).
+const J1 = D.jan1 || {states:{}}, J1L = s => (J1.states||{})[s] || [];
+const J1D = new Date((J1.effective||'2027-01-01')+'T00:00:00'), J1PAST = Date.now() >= J1D.getTime();
+const J1DAY = J1D.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+const J1COL = ['#E4E0D4','#C5D8D4','#94B7B2','#5F8F8A','#41676E'], J1BIN = n => n===0?0 : n<=3?1 : n<=6?2 : n<=9?3 : 4;
+const J1LAB = ['None','1–3 laws','4–6 laws','7–9 laws','10 laws'];
 let asm = Object.assign({az:'D', tx:'S', ks:'D'}, gs.asm||{});
 let selSt = null;   // no state picked: the side card shows Three things to know
 
@@ -3944,10 +3954,10 @@ const G_FILTERS = [
    keys:()=>D.gi.map(x=>x[0]).filter(k=>((D.hot||{}).gov||[]).includes(k))},
 ];
 const gNav = areaNav({bar:$('gbar'), tray:$('gtray'), qbar:$('gqf'), filters:G_FILTERS, areas:GAREAS, itemsOf:gItems, current:()=>pol, renderItem:gItem,
-  lead:()=>`<button class="ab${pol==='ctl'?' cur':''}" data-ctl="1">${icon('ctl')}Who Controls</button>`,
+  lead:()=>`<button class="ab${pol==='ctl'?' cur':''}" data-ctl="1">${icon('ctl')}Who Controls</button><button class="ab${pol==='jan1'?' cur':''}" data-jan1="1">${icon('cal')}Jan. 1 Laws</button>`,
   onPick:k=>{ pol=k; renderGovernors(); }});
 gItem.empty = ()=>`<div class="trayhd">${icon('ctl')}Who Controls Each Statehouse<span class="small">· click an issue area above to pick a policy</span></div>`;
-$('gbar').addEventListener('click',e=>{ if(e.target.closest('[data-ctl]')){ pol='ctl'; gNav.close(); renderGovernors(); } });
+$('gbar').addEventListener('click',e=>{ if(e.target.closest('[data-ctl]')){ pol='ctl'; gNav.close(); renderGovernors(); } else if(e.target.closest('[data-jan1]')){ pol='jan1'; gNav.close(); renderGovernors(); } });
 
 
 /* ---------- real US map (Albers, pre-projected; us-atlas) ---------- */
@@ -3989,6 +3999,10 @@ function usMapSVG(cellFn, extraFn){
 function usKeys(id){ $(id).addEventListener('keydown',e=>{ if((e.key==='Enter'||e.key===' ') && e.target.classList && (e.target.classList.contains('usg')||e.target.classList.contains('tagov'))){ e.preventDefault(); e.target.dispatchEvent(new MouseEvent('click',{bubbles:true})); } }); }
 
 function renderMap(){
+  if(pol==='jan1'){ const tot=Object.values(J1.states).reduce((a,L)=>a+L.length,0), nst=Object.values(J1.states).filter(L=>L.length).length;
+    $('maphd').innerHTML = `<h2 class="dttl"><span class="dico" title="New laws">${icon('cal')}</span><span><span class="hlt">The most important new state laws ${J1PAST?'that took':'taking'} effect ${J1DAY}</span></span></h2>`
+      + `<p class="mdesc">States typically schedule new laws to take effect at the start of a new year. January 1 lines up with tax and benefit years and gives agencies, employers and courts time after the legislative session to get ready. Here are up to 10 per state, ranked by how many people they touch and how much: ${tot} laws in ${nst} states. Click a state for its list.</p>`;
+  } else
   $('maphd').innerHTML = pol==='ctl' ? `<h2 class="dttl"><span class="dico" title="Who controls">${icon('ctl')}</span><span><span class="hlt">Who controls each statehouse in 2027</span></span></h2>`
     : `<h2 class="dttl"><span class="dico" title="${esc(tc(GAREAS.find(x=>x[0]===GI[pol].a)[1]))}">${icon(GI[pol].a)}</span><span>${mtitle('gov',pol,GI[pol].f)}${topTag('gov',pol)}</span></h2>${descHtml('gov',pol)}${dBtns('gov',pol)}`;
   $('tmap').innerHTML = usMapSVG(s=>{
@@ -3996,8 +4010,9 @@ function renderMap(){
     const {leg,gov}=ctl(s);
     let bg, dark=false;
     if(pol==='ctl'){ bg=LEGCOL[leg]; dark = leg==='C'||leg==='S'; }
+    else if(pol==='jan1'){ const b=J1BIN(J1L(s).length); bg=J1COL[b]; dark = b<3; }
     else { const c=cat(pol,s); bg=CATS[c].col; dark = lightCats.has(c); }
-    const showIni = pol!=='ctl' && INIT.has(s) && !has(pol,s);
+    const showIni = !NOPOL(pol) && INIT.has(s) && !has(pol,s);
     return { fill:bg, dark, attr:`data-s="${s}"`, cls: s===selSt?'sel':'',
       ring: pol==='ctl' && FLIPL[s] ? 'var(--gold)' : '',
       badge: leg===gov ? '' : (gov==='D'?'var(--dem)':'var(--rep)'), btxt: gov, bring: leg===gov ? '' : pol==='ctl' && FLIPG[s] ? 'var(--gold)' : '',
@@ -4005,7 +4020,11 @@ function renderMap(){
       aria: `${s}${SSTATES.has(s)?', open the state senate whip':''}` };
   });
   let leg='';
-  if(pol==='ctl'){
+  if(pol==='jan1'){
+    const cnt=[0,0,0,0,0]; STS.forEach(s=>cnt[J1BIN(J1L(s).length)]++);
+    leg = [4,3,2,1,0].filter(b=>cnt[b]).map(b=>`<div class="lg"><span class="sw" style="background:${J1COL[b]}"></span>${J1LAB[b]} confirmed<span class="ct">${cnt[b]}</span></div>`).join('')
+      + `<div class="small">${esc(J1.rules||'')} Updated ${esc(new Date((J1.as_of||'')+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}))}.</div>`;
+  } else if(pol==='ctl'){
     const cnt={D:0,R:0,S:0,C:0}, gc={D:0,R:0}; STS.forEach(s=>{const c=ctl(s);cnt[c.leg]++;if(c.leg!==c.gov)gc[c.gov]++;});
     const tri=STS.filter(s=>{const c=ctl(s);return c.leg==='D'&&c.gov==='D';}).length, rtri=STS.filter(s=>{const c=ctl(s);return c.leg==='R'&&c.gov==='R';}).length;
     leg = ['D','R','S','C'].map(k=>`<div class="lg"><span class="sw" style="background:${LEGCOL[k]}"></span>${LEGLAB[k]} legislature<span class="ct">${cnt[k]}</span></div>`).join('')
@@ -4082,7 +4101,12 @@ function renderSide(){
   const govName = g.n;
   let body = `<button class="sidex" id="sidex" aria-label="Close state profile" title="Back to Three things to know">×</button><div><div class="small">Selected state</div><div class="gdrow"><h2>${s}&nbsp;·&nbsp;<span data-tiph="${esc(gsdTip('gov',s,govName))}" tabindex="0">${esc(govName)}</span></h2>${gsdBadge('gov',s,govName)}</div><div class="small">${esc(g.s)}${s==='AK'?' · Democratic trifecta assumed':''}</div></div>
    <dl class="kv"><dt>Governor</dt><dd>${gov==='D'?'<span class="pD">Democrat</span>':'<span class="pR">Republican</span>'}</dd><dt>Legislature</dt><dd>${legHtml(s)}${s==='AK'?' (assumed D)':''}</dd><dt>Ballot initiative</dt><dd>${INIT.has(s)?'Available':'Not available'}</dd>${pol==='npv'||pol==='ctl'?`<dt>Electoral votes</dt><dd>${EV[s]}</dd>`:''}</dl>`;
-  if(pol==='ctl'){
+  if(pol==='jan1'){
+    const L=J1L(s);
+    body += `<div class="j1list"><h3>${L.length?`${L.length===10?'Top 10':L.length} new law${L.length===1?'':'s'} ${J1PAST?'that took':'taking'} effect ${esc(J1DAY)}`:`No new laws confirmed for ${esc(J1DAY)}`}</h3>`
+      + (L.length ? `<ol>${L.map(x=>`<li><b>${esc(x.t)}</b>${x.bill?` <span class="small">${esc(x.bill)}</span>`:''}<div class="small">${esc(x.d)} <a class="srcln" href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.src||'Source')} ↗</a></div></li>`).join('')}</ol>` : `<p class="small">We found no state law dated ${esc(J1DAY)} for ${s}. Many states start new laws on July 1 instead.</p>`)
+      + `</div>`;
+  } else if(pol==='ctl'){
     body += govChampHtml(s);
     body += `<details class="gbooks"><summary>What's already on the books</summary><div class="kv" style="grid-template-columns:1fr">${D.gissues.map(([k,l])=>`<div><strong>${l}:</strong> <span class="small">${esc(g.status[k])}</span></div>`).join('')}</div></details>`;
   } else {
@@ -4099,6 +4123,7 @@ function renderSide(){
 function tipHtml(s){
   const g=GOV[s], {gov}=ctl(s);
   if(pol==='ctl') return `<b>${s} · ${esc(g.n)} (${gov})</b><div>${legLabel(s)} legislature</div>`;
+  if(pol==='jan1'){ const L=J1L(s); return `<b>${s}</b><div>${L.length?`${L.length} new law${L.length===1?'':'s'} ${J1PAST?'took':'take'} effect Jan. 1`:'No Jan. 1 laws confirmed'}</div>${L.slice(0,3).map((x,i)=>`<div class="small">${i+1}. ${esc(x.t)}</div>`).join('')}${L.length>3?'<div class="small">Click for the full list</div>':''}`; }
   const c=cat(pol,s), [st,ev]=g.sp[pol]||['Unclear',''];
   return `<b>${s} · ${esc(g.n)} (${gov})</b><div class="tcat"><span class="sw" style="background:${CATS[c].col}"></span>${CATS[c].lab}</div><div><span class="k">On the books:</span> ${esc(g.status[pol]||'')}</div><div><span class="k">Governor:</span> ${st!=='Noted'?`<span class="tag ${tagCls(st)}">${esc(st)}</span>`:''}${esc(ev)}</div>`;
 }
@@ -4550,7 +4575,7 @@ function renderSS(){
   const box=$('ssw');
   if(!SSTATES.has(selSt) || !ssOpen){ box.innerHTML=''; return; }
   const S=SS.find(x=>x.st===selSt);
-  if(pol==='ctl'){ box.innerHTML = `<div class="empty sspick"><b>Whip the ${esc(S.name)} Senate.</b> Pick one of the Top 10 governor priorities, or any issue from the bar above.<div class="sschips">${((D.top10||{}).gov||[]).filter(k=>GI[k]).map(k=>`<button type="button" class="btn" data-sspol="${k}">${esc(tc(GI[k].s))}</button>`).join('')}</div></div>`; return; }
+  if(NOPOL(pol)){ box.innerHTML = `<div class="empty sspick"><b>Whip the ${esc(S.name)} Senate.</b> Pick one of the Top 10 governor priorities, or any issue from the bar above.<div class="sschips">${((D.top10||{}).gov||[]).filter(k=>GI[k]).map(k=>`<button type="button" class="btn" data-sspol="${k}">${esc(tc(GI[k].s))}</button>`).join('')}</div></div>`; return; }
   const k=pol, v=sVerdict(S,k), c=v.c, R=v.R;
   const mk=(n,label,req)=>{ const pct=100*(n-0.5)/R.N; return `<span class="mark${req?' req':''}${pct<6?' l':pct>94?' r':''}" style="left:${pct.toFixed(2)}%">${label}</span>`; };
   const marks=[]; if(R.tie) marks.push(mk(R.N/2,`${R.N/2} + Lt. Gov.`,true)); else marks.push(mk(R.t,`${R.t} needed`,true));
@@ -4610,7 +4635,7 @@ function miniCtx(){
     return {top:$('detail'), area, title:tc(SHORT(k)), c, N, t:v.t, cls:v.cls, txt:v.final?'Final':v.cls==='pass'?'Passes':v.cls==='play'?'In play':'Fails', marks:[[v.t,`${v.t} to pass`]].concat(!['sch','fil','termlim','heg'].includes(k)&&N>=67?[[67,'67']]:[])};
   }
   if(on('governors')){
-    const box=$('ssw'), d=box&&box.querySelector('.detail'); if(!d||pol==='ctl') return null;
+    const box=$('ssw'), d=box&&box.querySelector('.detail'); if(!d||NOPOL(pol)) return null;
     const S=SS.find(x=>x.st===selSt); if(!S) return null;
     const v=sVerdict(S,pol), R=v.R;
     return {top:d, area:$('x-list'), title:`${S.name} Senate · ${tc(GI[pol].s)}`, c:v.c, N:R.N, t:R.tie?R.N/2:R.t, cls:v.cls, txt:v.txt.split(' · ')[0], marks:[[R.tie?R.N/2:R.t, R.tie?`${R.N/2} + Lt. Gov.`:`${R.t} needed`]]};

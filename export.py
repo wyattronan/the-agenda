@@ -51,6 +51,8 @@ _sid = {s["n"]: s["id"] for s in d["sen"]}; _gst = {g["n"]: g["st"] for g in d["
 # Finished votes: post-vote confirmed ballots ("voted": vh | other | schumer in fc/manual.json; the latest entry
 # carrying the field wins) and the "by elimination" fill-in once every non-Schumer ballot is named.
 d["decided"] = issue_meta.DECIDED
+# States tab "Jan. 1 laws" view: top new state laws taking effect Jan 1 (jan1/laws.json; the daily run keeps it current until that date).
+d["jan1"] = json.load(open("jan1/laws.json"))
 d["voted"], d["elim"] = {}, {}
 for _m in json.load(open("fc/manual.json")):
     if "voted" in _m and _m["who"] in _sid:

@@ -20,12 +20,13 @@ Scope:
 - The 2028 hopefuls, including those who hold no office (see "2028 hopefuls, daily").
 - U.S. Senate roll-call votes and cosponsor changes on tracked bills (see "Senate votes and cosponsors, daily").
 - Federal bills becoming law (see "Bills becoming law, daily").
+- New state laws taking effect Jan 1, until that date (see "Jan. 1 laws, daily").
 
 Steps:
 
 1. Run `git pull`.
 2. Search the news from the last 48 hours for each tracked issue and person, including the GOP postmortem people.
-3. Write only sourced changes, with the date and URL, into these files: `fc/manual.json`, `fc/polls`, `gop/gop_tracker.json`, the `cells` of non-office hopefuls in `hopefuls.py`, the status labels in `senate_data.py` and `gov_data.py`, and the `ENACTED` lists in `template.html` and `camp.py`.
+3. Write only sourced changes, with the date and URL, into these files: `fc/manual.json`, `fc/polls`, `gop/gop_tracker.json`, the `cells` of non-office hopefuls in `hopefuls.py`, the status labels in `senate_data.py` and `gov_data.py`, the `ENACTED` lists in `template.html` and `camp.py`, and `jan1/laws.json`.
 4. Run `./build.sh`. If `checks.py` fails, stop and change nothing.
 5. Safety cap: if a run would change more than 15 positions, don't push to `main`. Open a pull request instead, as in the weekly flow.
 6. Commit as "Daily update YYYY-MM-DD: N changes", with one line per change. Push to `main`, and Netlify deploys.
@@ -53,6 +54,9 @@ When a race is called, someone resigns, is appointed or sworn in, update the sta
 
 ### Bills becoming law, daily
 When a tracked federal measure is signed into law (or a veto is overridden), add it to `ENACTED` in `template.html` (`{k:{d:'Mon D, YYYY', how:'Became law on ...'}}`) and to `ENACTED["sen"]` in `camp.py`, so it leaves the "likely to pass" lists and Top 10 rankings. Cite the signing in the commit message. This isn't a position change.
+
+### Jan. 1 laws, daily
+The States tab's "Jan. 1 Laws" view reads `jan1/laws.json`: up to 10 state laws per state that take effect on `effective` (Jan 1, 2027), ranked by how many people they affect and how much. Until that date, search the last 48 hours for new roundups of laws taking effect Jan 1 (local news, legislatures, governors, state agencies). Add a law only when a source you read confirms the Jan 1 date; keep each state at 10 or fewer, re-ranking when a bigger law turns up; correct entries a newer source contradicts (a court block, a later date) and say so in the commit. Each entry is `{t, d, bill, u, src}`; set `as_of` to today. Never pad a state, and leave out federal rules (such as the Medicaid work requirements) unless a state law of its own carries them out. These edits aren't positions and don't count toward the cap; list them under "Jan. 1 laws" in the commit message. After Jan 1, leave the file as it is (the view switches to "took effect").
 
 ## Weighing statements (all scrapes)
 

@@ -1,0 +1,2542 @@
+{
+ "as_of": "2026-12-24",
+ "effective": "2027-01-01",
+ "rules": "Top 10 per state by how many people a law affects and how much. Only state laws (or scheduled changes under existing state law) confirmed for Jan 1, 2027 by a source we read; federal rules that start the same day, like the Medicaid work requirements in the 2025 federal budget law, are left out unless a state law of its own carries them out. Lists are never padded: some states have fewer than 10.",
+ "states": {
+  "AK": [
+   {
+    "t": "Telehealth paid same as in-person care",
+    "d": "Health insurers must reimburse telehealth, including behavioral health, on the same basis and at least the same rate as comparable in-person care.",
+    "bill": "HB 14",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/alaska-new-laws/",
+    "src": "RecordingLaw (tracker; enactment confirmed by McDermott Will & Schulte)"
+   },
+   {
+    "t": "Pharmacists gain prescribing authority",
+    "d": "Lets pharmacists test, treat and prescribe for common ailments like strep and flu, and requires some opioid prescribers to offer an overdose-reversal drug.",
+    "bill": "HB 195",
+    "u": "https://alaskapublic.org/news/health/2026-07-14/new-alaska-law-will-allow-pharmacists-to-provide-more-healthcare",
+    "src": "Alaska Public Media"
+   },
+   {
+    "t": "Old marijuana possession convictions can be kept private",
+    "d": "Adults convicted only of possessing under an ounce of marijuana at 21 or older can ask the state to keep the record off background checks.",
+    "bill": "HB 239",
+    "u": "https://alaskabeacon.com/2026/07/07/alaskans-with-certain-low-level-marijuana-convictions-can-keep-record-private-under-new-law/",
+    "src": "Alaska Beacon"
+   },
+   {
+    "t": "Travel insurance refunds; conditional jobless benefit raise",
+    "d": "Sets refund and disclosure rules for travel insurance policies issued from Jan. 1, and raises unemployment benefits for new claims if federal labor officials approve.",
+    "bill": "HB 302",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/alaska-new-laws/",
+    "src": "RecordingLaw (tracker)"
+   },
+   {
+    "t": "Respiratory therapists licensed; social work compact",
+    "d": "Requires a state license to practice respiratory care and enters Alaska into the interstate Social Work Licensure Compact.",
+    "bill": "HB 110",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/alaska-new-laws/",
+    "src": "RecordingLaw (tracker)"
+   }
+  ],
+  "AL": [
+   {
+    "t": "App stores must verify age, get parental consent",
+    "d": "App store providers must sort users by age and link minors' accounts to a parent, whose consent is needed before downloads and purchases; enforcement awaits attorney general rules.",
+    "bill": "HB 161 (Act 2026-59)",
+    "u": "https://www.fox10tv.com/2026/11/19/alabama-ag-asks-input-app-store-age-verification-rules-amid-lawsuit/",
+    "src": "FOX10 News"
+   },
+   {
+    "t": "No cost-sharing for diagnostic breast exams",
+    "d": "Health plans that cover supplemental or diagnostic breast exams can no longer charge deductibles, copays or coinsurance for them.",
+    "bill": "HB 300 (Act 2026-190)",
+    "u": "https://abc3340.com/news/nation-world/new-laws-take-effect-jan-1-across-tennessee-georgia-and-alabama",
+    "src": "ABC 33/40"
+   },
+   {
+    "t": "Guardianship and conservatorship overhaul",
+    "d": "Rewrites guardianship and conservatorship cases with more court oversight, new notice rules, independent court evaluations and training for guardians ad litem.",
+    "bill": "HB 249 (Act 2026-488)",
+    "u": "https://abc3340.com/news/nation-world/new-laws-take-effect-jan-1-across-tennessee-georgia-and-alabama",
+    "src": "ABC 33/40"
+   },
+   {
+    "t": "Military spouse and veteran hiring preferences",
+    "d": "Adds exam points for military spouses in state hiring, lets local governments favor veterans and spouses, and lets private employers adopt voluntary veterans' preference policies.",
+    "bill": "HB 307 (Act 2026-574)",
+    "u": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB307-enr.pdf",
+    "src": "Alabama Legislature (enrolled bill)"
+   },
+   {
+    "t": "Overnight youth camp safety licensing",
+    "d": "Overnight youth camps must get an emergency-preparedness license and meet staff training, weather monitoring and evacuation requirements.",
+    "bill": "HB 381 (Sarah Marsh Heaven's 27 Camp Safety Act)",
+    "u": "https://abc3340.com/news/nation-world/new-laws-take-effect-jan-1-across-tennessee-georgia-and-alabama",
+    "src": "ABC 33/40"
+   },
+   {
+    "t": "Invisible-disability vehicle decals, specialty plates",
+    "d": "Adds identification decals for drivers with qualifying invisible disabilities and expands eligibility for certain specialty license plates.",
+    "bill": "",
+    "u": "https://abc3340.com/news/nation-world/new-laws-take-effect-jan-1-across-tennessee-georgia-and-alabama",
+    "src": "ABC 33/40"
+   }
+  ],
+  "AR": [
+   {
+    "t": "Top corporate income tax rate cut to 4.1%",
+    "d": "The top corporate income tax rate falls from 4.3% to 4.1%, under the 2026 special-session tax cut.",
+    "bill": "SB 1 (2026 1st Extraordinary Session)",
+    "u": "https://tax.thomsonreuters.com/news/arkansas-cuts-individual-and-corporate-income-tax-rates/",
+    "src": "Thomson Reuters Tax"
+   }
+  ],
+  "AZ": [
+   {
+    "t": "Minimum wage rises to $15.65",
+    "d": "The statewide minimum wage rises 50 cents to $15.65 an hour under the voter-approved inflation adjustment; tipped workers can be paid $12.65.",
+    "bill": "Prop 206 (2016) inflation adjustment",
+    "u": "https://ktar.com/arizona-politics-news/new-arizona-laws-2027",
+    "src": "KTAR News"
+   },
+   {
+    "t": "Prop 318: sports, restrooms by birth sex",
+    "d": "Voter-approved measure bars transgender students from school sports teams, restrooms, locker rooms and showers matching their gender identity, using the original birth certificate.",
+    "bill": "Proposition 318",
+    "u": "https://ktar.com/arizona-politics-news/new-arizona-laws-2027",
+    "src": "KTAR News"
+   },
+   {
+    "t": "No out-of-pocket costs for breast cancer screening",
+    "d": "State-regulated health plans issued or renewed from Jan. 1 can't charge patients for mammograms or follow-up ultrasounds and MRIs.",
+    "bill": "SB 1165",
+    "u": "https://ktar.com/arizona-politics-news/new-arizona-laws-2027",
+    "src": "KTAR News"
+   },
+   {
+    "t": "Prop 319: new speed, red-light cameras banned",
+    "d": "Voter-approved measure bans new speed and red-light cameras; existing camera contracts need voter approval at the next general election and every 10 years.",
+    "bill": "Proposition 319",
+    "u": "https://ktar.com/arizona-politics-news/new-arizona-laws-2027",
+    "src": "KTAR News"
+   },
+   {
+    "t": "Child abuse hotline reviews full family history",
+    "d": "Hotline workers will see a child's full history, including past calls and sibling investigations, and must review every call about the child from the past 90 days.",
+    "bill": "Laws 2026, ch. 153",
+    "u": "https://ktar.com/arizona-politics-news/new-arizona-laws-2027",
+    "src": "KTAR News"
+   },
+   {
+    "t": "No early probation end for child-crime convictions",
+    "d": "People convicted of dangerous crimes against children on or after Jan. 1 can't have probation ended early or earn time credits.",
+    "bill": "SB 1092 (Laws 2026, ch. 27)",
+    "u": "https://www.azleg.gov/legtext/57Leg/2R/laws/0027.pdf",
+    "src": "Arizona Legislature"
+   },
+   {
+    "t": "Motorcycle registration requires motorcycle license",
+    "d": "Owners can't renew a motorcycle registration unless at least one registered owner holds a motorcycle license or endorsement; business and off-road bikes exempt.",
+    "bill": "",
+    "u": "https://ktar.com/arizona-politics-news/new-arizona-laws-2027",
+    "src": "KTAR News"
+   },
+   {
+    "t": "Advance directive marker on driver's licenses",
+    "d": "Lets people mark their driver's license or state ID to show they have an advance health care directive.",
+    "bill": "HB 2772",
+    "u": "https://ktar.com/arizona-politics-news/new-arizona-laws-2027",
+    "src": "KTAR News"
+   }
+  ],
+  "CA": [
+   {
+    "t": "Minimum wage rises to $17.40",
+    "d": "The statewide minimum wage rises to $17.40 an hour and the minimum salary for exempt employees to $72,384 a year.",
+    "bill": "",
+    "u": "https://foxla.com/news/new-california-laws-january-1-2027",
+    "src": "FOX 11 Los Angeles"
+   },
+   {
+    "t": "Addictive social media features banned under 16",
+    "d": "Bans addictive design features like autoplay and infinite scroll for users under 16; tech companies are challenging it in court.",
+    "bill": "AB 1709",
+    "u": "https://foxla.com/news/new-california-laws-january-1-2027",
+    "src": "FOX 11 Los Angeles"
+   },
+   {
+    "t": "Cheaper GLP-1 weight-loss drugs",
+    "d": "Lets the state partner with a GLP-1 drug maker to lower prices and sets requirements for large employers on discounted GLP-1 medications.",
+    "bill": "SB 1089",
+    "u": "https://foxla.com/news/new-california-laws-january-1-2027",
+    "src": "FOX 11 Los Angeles"
+   },
+   {
+    "t": "Families can sue platforms for harming kids",
+    "d": "Platforms over $100 million in revenue found negligent in harming a child owe at least $5,000 per violation, up to $1 million per child, or triple damages.",
+    "bill": "AB 2",
+    "u": "https://abc7news.com/post/ai-customer-service-private-data-social-media-harm-kids-here-are-new-ca-consumer-laws-going-effect-jan-1/20169089/",
+    "src": "ABC7 News"
+   },
+   {
+    "t": "Right to a human, not an AI chatbot",
+    "d": "Large companies must disclose AI customer-service bots and connect customers to a human, with fines up to $10,000 for repeat violations.",
+    "bill": "AB 1609",
+    "u": "https://abc7news.com/post/ai-customer-service-private-data-social-media-harm-kids-here-are-new-ca-consumer-laws-going-effect-jan-1/20169089/",
+    "src": "ABC7 News"
+   },
+   {
+    "t": "Stay-or-pay worker contracts banned",
+    "d": "Employment contracts signed from Jan. 1 generally can't make workers repay training or other costs when they quit, with exceptions for retention bonuses.",
+    "bill": "AB 1697",
+    "u": "https://www.alaskasnewssource.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
+    "src": "Alaska's News Source (Gray national report)"
+   },
+   {
+    "t": "Rent-gouging cap after disasters widened",
+    "d": "After declared disasters, landlords can't raise rents more than 10%, now including leases longer than one year.",
+    "bill": "SB 1365",
+    "u": "https://abc7news.com/post/ai-customer-service-private-data-social-media-harm-kids-here-are-new-ca-consumer-laws-going-effect-jan-1/20169089/",
+    "src": "ABC7 News"
+   },
+   {
+    "t": "No civil arrests near courthouses without warrant",
+    "d": "Bars civil arrests, including immigration arrests, within 1,000 feet of a California courthouse unless officers have a judicial warrant.",
+    "bill": "SB 873",
+    "u": "https://foxla.com/news/new-california-laws-january-1-2027",
+    "src": "FOX 11 Los Angeles"
+   },
+   {
+    "t": "Layoff notices must disclose AI role",
+    "d": "Mass-layoff WARN notices must say when layoffs are caused in substantial part by AI or automation.",
+    "bill": "SB 951",
+    "u": "https://foxla.com/news/new-california-laws-january-1-2027",
+    "src": "FOX 11 Los Angeles"
+   },
+   {
+    "t": "Minimum marriage age set at 18",
+    "d": "Ends the parental-consent exception, so no one under 18 can marry in California.",
+    "bill": "AB 1267",
+    "u": "https://foxla.com/news/new-california-laws-january-1-2027",
+    "src": "FOX 11 Los Angeles"
+   }
+  ],
+  "CO": [
+   {
+    "t": "Graduated state income tax begins",
+    "d": "Voter-approved Amendment 87 replaces Colorado's flat income tax with graduated rates starting with the 2027 tax year, cutting rates for most earners and raising them on the wealthiest.",
+    "bill": "Amendment 87",
+    "u": "https://kdvr.com/news/local/when-will-colorado-voter-approved-statewide-ballot-measures-take-effect/amp/",
+    "src": "FOX31 Denver"
+   },
+   {
+    "t": "Minimum wage rises to $15.71",
+    "d": "The inflation-indexed state minimum wage rises from $15.16 to $15.71 an hour ($12.69 for tipped workers); Denver's local minimum rises to $19.84.",
+    "bill": "",
+    "u": "https://www.wfsb.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
+    "src": "WFSB"
+   },
+   {
+    "t": "Pharmacy benefit manager profit limits",
+    "d": "Pharmacy benefit managers are limited to fixed service fees, barred from profiting on drug prices or rigging preferred-drug lists, and must disclose drug costs to insurers.",
+    "bill": "HB 25-1094",
+    "u": "https://insurancenewsnet.com/oarticle/new-colorado-laws-going-into-effect-at-the-start-of-2027",
+    "src": "Colorado Politics (via InsuranceNewsNet)"
+   },
+   {
+    "t": "Obesity and GLP-1 coverage required",
+    "d": "Large-group insurers must cover obesity and pre-diabetes treatment, including nutrition and behavioral therapy and bariatric surgery, and offer optional coverage for anti-obesity drugs such as a GLP-1.",
+    "bill": "SB 25-048",
+    "u": "https://insurancenewsnet.com/oarticle/new-colorado-laws-going-into-effect-at-the-start-of-2027",
+    "src": "Colorado Politics (via InsuranceNewsNet)"
+   },
+   {
+    "t": "Tougher fentanyl penalties",
+    "d": "Voter-approved Proposition 132 increases criminal penalties for possessing, using and distributing fentanyl and similar synthetic opioids.",
+    "bill": "Proposition 132",
+    "u": "https://kdvr.com/news/local/when-will-colorado-voter-approved-statewide-ballot-measures-take-effect/amp/",
+    "src": "FOX31 Denver"
+   },
+   {
+    "t": "Rules for AI in major decisions",
+    "d": "Companies using automated decision-making in hiring, pay and similar decisions must give notice and explain adverse outcomes; consumers can correct data and request human review.",
+    "bill": "SB 26-189",
+    "u": "https://insurancenewsnet.com/oarticle/new-colorado-laws-going-into-effect-at-the-start-of-2027",
+    "src": "Colorado Politics (via InsuranceNewsNet)"
+   },
+   {
+    "t": "School sports teams set by sex",
+    "d": "Voter-approved Proposition 134 requires schools to designate teams as male, female or coed and assign athletes by biological sex; a lawsuit could delay enforcement.",
+    "bill": "Proposition 134",
+    "u": "https://kdvr.com/news/local/when-will-colorado-voter-approved-statewide-ballot-measures-take-effect/amp/",
+    "src": "FOX31 Denver"
+   },
+   {
+    "t": "Ban on gender surgeries for minors",
+    "d": "Voter-approved Proposition 135 bars surgeries on people under 18 that alter sex characteristics to treat gender identity, and bars public funding or insurance coverage for them.",
+    "bill": "Proposition 135",
+    "u": "https://www.denver7.com/news/politics/new-laws-coming-to-colorado-in-2027",
+    "src": "Denver7"
+   },
+   {
+    "t": "Free prenatal visits",
+    "d": "Health plans that cover maternity care must cover up to three prenatal visits with no copays or other cost sharing.",
+    "bill": "SB 25-118",
+    "u": "https://insurancenewsnet.com/oarticle/new-colorado-laws-going-into-effect-at-the-start-of-2027",
+    "src": "Colorado Politics (via InsuranceNewsNet)"
+   }
+  ],
+  "CT": [
+   {
+    "t": "Minimum wage rises to $17.48",
+    "d": "Connecticut's inflation-indexed minimum wage rises 54 cents to $17.48 an hour under a 2019 law requiring annual adjustments.",
+    "bill": "2019 PA 19-4",
+    "u": "https://portal.ct.gov/governor/news/press-releases/2026/08-2026/governor-lamont-announces-minimum-wage-will-increase",
+    "src": "Office of Gov. Ned Lamont"
+   },
+   {
+    "t": "Paid sick leave covers all employers",
+    "d": "The final phase of the 2024 paid sick leave expansion takes effect, requiring employers with even one employee to provide paid sick time.",
+    "bill": "",
+    "u": "https://www.shrm.org/topics-tools/employment-law-compliance/connecticut-to-make-all-private-employers-provide-paid-sick-leav",
+    "src": "SHRM"
+   },
+   {
+    "t": "Regulator can trim health rate hikes",
+    "d": "The insurance commissioner can cut individual and small-group rate requests by up to 2% if a carrier's recent increases outpaced the state's health cost growth target.",
+    "bill": "",
+    "u": "https://www.nbcconnecticut.com/news/local/draft-connecticut-new-laws-jan-1/3805698/",
+    "src": "NBC Connecticut"
+   },
+   {
+    "t": "New insurance coverage mandates",
+    "d": "Insurers must cover PANDAS/PANS treatment, scalp cooling during chemotherapy, infertility diagnosis and treatment, and athletic prosthetic devices.",
+    "bill": "",
+    "u": "https://www.nbcconnecticut.com/news/local/draft-connecticut-new-laws-jan-1/3805698/",
+    "src": "NBC Connecticut"
+   },
+   {
+    "t": "Autism therapy coverage to age 26",
+    "d": "Private insurers must cover autism behavioral therapy for people under 26, up from under 21.",
+    "bill": "HB 8004",
+    "u": "https://www.nbcconnecticut.com/news/local/draft-connecticut-new-laws-jan-1/3805698/",
+    "src": "NBC Connecticut"
+   },
+   {
+    "t": "AI companion safeguards for minors",
+    "d": "AI companion operators must detect self-harm talk, disclose that users are talking to AI, and may not offer certain companions to minors; the attorney general enforces it.",
+    "bill": "SB 5",
+    "u": "https://www.nbcconnecticut.com/news/local/draft-connecticut-new-laws-jan-1/3805698/",
+    "src": "NBC Connecticut"
+   },
+   {
+    "t": "Vaccine coverage guaranteed",
+    "d": "Health plans that cover prescription drugs must also cover immunizations for children, adolescents and adults.",
+    "bill": "",
+    "u": "https://www.nbcconnecticut.com/news/local/draft-connecticut-new-laws-jan-1/3805698/",
+    "src": "NBC Connecticut"
+   },
+   {
+    "t": "General contractors liable for unpaid wages",
+    "d": "For contracts signed on or after Jan. 1, general contractors share liability for wages owed to their subcontractors' workers.",
+    "bill": "PA 26-12",
+    "u": "https://www.littler.com/news-analysis/asap/public-act-no-26-12-gamechanger-connecticut-workplace-compliance-here-are",
+    "src": "Littler"
+   },
+   {
+    "t": "Ticket resale protections",
+    "d": "Ticket resellers must actually hold a ticket or have a venue contract before selling it, and must refund canceled events; violations count as unfair trade practices.",
+    "bill": "",
+    "u": "https://www.nbcconnecticut.com/news/local/draft-connecticut-new-laws-jan-1/3805698/",
+    "src": "NBC Connecticut"
+   },
+   {
+    "t": "Election administration changes",
+    "d": "Lets towns with charter authority hold elections every four years, lets assistant town clerks work polls while on the ballot, and lets the secretary of the state relieve deputy registrars.",
+    "bill": "HB 5001",
+    "u": "https://www.nbcconnecticut.com/news/local/draft-connecticut-new-laws-jan-1/3805698/",
+    "src": "NBC Connecticut"
+   }
+  ],
+  "DE": [
+   {
+    "t": "Stronger consumer data privacy law",
+    "d": "Expands the privacy act to businesses handling data on 10,000+ residents, tightens sensitive-data rules, adds vendor duties and lets consumers opt out of automated decisions on loans, housing or jobs.",
+    "bill": "HB 380",
+    "u": "https://natlawreview.com/article/delaware-consumer-privacy-and-data-breach-law-updates",
+    "src": "National Law Review"
+   },
+   {
+    "t": "Fireworks permits and higher fines",
+    "d": "Raises fines for fireworks violations, creates a permit system for retailers, requires consumer safety information, and funds State Fire Marshal enforcement and education.",
+    "bill": "HB 63",
+    "u": "https://legis.delaware.gov/BillDetail/141899",
+    "src": "Delaware General Assembly"
+   }
+  ],
+  "FL": [
+   {
+    "t": "Bigger homestead property tax exemption",
+    "d": "Voter-approved Amendment 3 raises the homestead exemption from non-school property taxes to $150,000 in 2027 and $250,000 in 2028, then adjusts it for inflation.",
+    "bill": "Amendment 3",
+    "u": "https://www.nbcmiami.com/news/local/new-florida-laws-go-into-effect-on-jan-1-2027-here-are-6-you-should-know/3903441/",
+    "src": "NBC 6 South Florida"
+   },
+   {
+    "t": "Proof of citizenship to register",
+    "d": "Requires U.S. citizenship verification for new or updated voter registrations, drops student and retirement-community IDs at the polls, and makes false registration info a felony.",
+    "bill": "HB 991",
+    "u": "https://www.wptv.com/news/state/new-florida-laws-taking-effect-jan-1-2027-amendment-3-voting-cryptocurrency-and-more",
+    "src": "WPTV"
+   },
+   {
+    "t": "Local government DEI ban",
+    "d": "Bars counties and cities from funding or promoting diversity, equity and inclusion offices and programs, and requires grant and contract recipients to certify compliance.",
+    "bill": "SB 1134",
+    "u": "https://www.wptv.com/news/state/new-florida-laws-taking-effect-jan-1-2027-amendment-3-voting-cryptocurrency-and-more",
+    "src": "WPTV"
+   },
+   {
+    "t": "Crypto ATM limits and refunds",
+    "d": "Caps crypto kiosk transactions at $2,000 a day for new customers and $10,000 for existing ones, and requires fraud warnings, receipts, operator registration and refunds in some cases.",
+    "bill": "HB 505",
+    "u": "https://www.nbcmiami.com/news/local/new-florida-laws-go-into-effect-on-jan-1-2027-here-are-6-you-should-know/3903441/",
+    "src": "NBC 6 South Florida"
+   },
+   {
+    "t": "Local budget and pay transparency",
+    "d": "Requires cities and counties to post budgets online, report employee compensation quarterly, hold annual budget-cutting workshops, and limits certain impact fee increases.",
+    "bill": "HB 1329",
+    "u": "https://www.wptv.com/news/state/new-florida-laws-taking-effect-jan-1-2027-amendment-3-voting-cryptocurrency-and-more",
+    "src": "WPTV"
+   },
+   {
+    "t": "Development fee and zoning changes",
+    "d": "Bans permit application fees based on a percentage of project value and requires local zoning to better accommodate mobile and modular homes.",
+    "bill": "HB 399",
+    "u": "https://newsweek.com/list-of-new-florida-laws-taking-effect-in-2027-12847002",
+    "src": "Newsweek"
+   },
+   {
+    "t": "Expanded newborn screening",
+    "d": "Newborns will be screened for Duchenne muscular dystrophy, infantile Krabbe disease and metachromatic leukodystrophy unless a parent objects.",
+    "bill": "",
+    "u": "https://newsweek.com/list-of-new-florida-laws-taking-effect-in-2027-12847002",
+    "src": "Newsweek"
+   },
+   {
+    "t": "Pay local governments by card",
+    "d": "Local governments must accept credit, debit and electronic payments and offer an online payment option unless another method is required by law.",
+    "bill": "HB 967",
+    "u": "https://www.wptv.com/news/state/new-florida-laws-taking-effect-jan-1-2027-amendment-3-voting-cryptocurrency-and-more",
+    "src": "WPTV"
+   }
+  ],
+  "GA": [
+   {
+    "t": "Ambulance surprise bills limited",
+    "d": "Health plans must cover emergency ground ambulance rides requested by first responders, with out-of-network cost-sharing capped at in-network levels and clean claims paid within 30 days.",
+    "bill": "HB 506",
+    "u": "https://www.fox5atlanta.com/news/new-georgia-laws-2027-what-residents-need-know",
+    "src": "FOX 5 Atlanta"
+   },
+   {
+    "t": "State oversight of HOAs",
+    "d": "Homeowners associations must register with the secretary of state to fine, file liens or foreclose, and homeowners gain a complaint and hearing process.",
+    "bill": "SB 406",
+    "u": "https://atlantanewsfirst.com/2026/12/02/new-georgia-laws-taking-effect-jan-1-2027-hoas-ambulance-bills-more/",
+    "src": "Atlanta News First"
+   },
+   {
+    "t": "Property insurance claims overhaul",
+    "d": "The Insurance Affordability and Claims Integrity Act changes property claim handling after catastrophes and storm mitigation rules for policies issued or renewed from Jan. 1.",
+    "bill": "HB 1344",
+    "u": "https://atlantanewsfirst.com/2026/12/02/new-georgia-laws-taking-effect-jan-1-2027-hoas-ambulance-bills-more/",
+    "src": "Atlanta News First"
+   },
+   {
+    "t": "Retirement income exclusion rises to $70,000",
+    "d": "Georgia's state income tax exclusion for retirement income rises to $70,000 starting in 2027 under the 2026 tax-cut law.",
+    "bill": "HB 463",
+    "u": "https://gov.georgia.gov/press-releases/2026-05-11/gov-kemp-signs-legislation-lowering-taxes-and-supporting-economic-growth",
+    "src": "Office of Gov. Brian Kemp"
+   },
+   {
+    "t": "Birth control from pharmacists",
+    "d": "Pharmacists may dispense certain self-administered contraceptives and give injectable ones under a state protocol, with minimum supply rules for insurance and Medicaid.",
+    "bill": "HB 1138",
+    "u": "https://atlantanewsfirst.com/2026/12/02/new-georgia-laws-taking-effect-jan-1-2027-hoas-ambulance-bills-more/",
+    "src": "Atlanta News First"
+   },
+   {
+    "t": "Military retirement tax break expands",
+    "d": "Eligible military retirees under 65 can exclude up to $65,000 of military retirement income from state income tax for tax years starting Jan. 1, 2027.",
+    "bill": "HB 266",
+    "u": "https://www.fox5atlanta.com/news/new-georgia-laws-2027-what-residents-need-know",
+    "src": "FOX 5 Atlanta"
+   },
+   {
+    "t": "Human review of AI insurance denials",
+    "d": "Insurers may use AI in health coverage reviews, but a clinical peer must review before any adverse decision and software cannot override that judgment.",
+    "bill": "SB 444",
+    "u": "https://www.fox5atlanta.com/news/new-georgia-laws-2027-what-residents-need-know",
+    "src": "FOX 5 Atlanta"
+   },
+   {
+    "t": "Small claims limit rises to $25,000",
+    "d": "Raises the maximum claim in magistrate court from $15,000 to $25,000 for cases filed on or after Jan. 1.",
+    "bill": "HB 999",
+    "u": "https://www.fox5atlanta.com/news/new-georgia-laws-2027-what-residents-need-know",
+    "src": "FOX 5 Atlanta"
+   },
+   {
+    "t": "New superior court judgeships",
+    "d": "Adds superior court judgeships in the Atlanta, Clayton, Middle, Northeastern and Gwinnett judicial circuits.",
+    "bill": "HB 1215",
+    "u": "https://atlantanewsfirst.com/2026/12/02/new-georgia-laws-taking-effect-jan-1-2027-hoas-ambulance-bills-more/",
+    "src": "Atlanta News First"
+   },
+   {
+    "t": "Vehicle permit and dealer plate changes",
+    "d": "Changes permits for limited operation of unregistered vehicles and requires dealer plates issued from Jan. 1 to be metal with raised, stamped lettering.",
+    "bill": "SB 293",
+    "u": "https://atlantanewsfirst.com/2026/12/02/new-georgia-laws-taking-effect-jan-1-2027-hoas-ambulance-bills-more/",
+    "src": "Atlanta News First"
+   }
+  ],
+  "HI": [
+   {
+    "t": "Income tax cuts for most households",
+    "d": "For the 2027 tax year, rates on several lower brackets drop (to 2.5% and 5% from 3.2% and 5.5%), continuing the 2024 tax cut for about 90% of households.",
+    "bill": "Act 24 (SB 3125), amending Act 46 (2024)",
+    "u": "https://www.hawaiitribune-herald.com/2026/07/13/hawaii-news/hawaiis-new-millionaire-tax-rivals-top-rate-among-other-states/",
+    "src": "Hawaii Tribune-Herald"
+   },
+   {
+    "t": "13% top income tax rate on high earners",
+    "d": "Starting with the 2027 tax year, the top rate rises from 11% to 13% for income over $500,000 (single) or $1 million (joint), affecting about 2,300 returns.",
+    "bill": "Act 24 (SB 3125)",
+    "u": "https://www.hawaiitribune-herald.com/2026/07/13/hawaii-news/hawaiis-new-millionaire-tax-rivals-top-rate-among-other-states/",
+    "src": "Hawaii Tribune-Herald"
+   },
+   {
+    "t": "Insurers must cover glucose monitors",
+    "d": "Health insurers must cover continuous glucose monitors and related supplies for people diagnosed with diabetes, including gestational diabetes.",
+    "bill": "SB 3045 (Act 197)",
+    "u": "https://alohastatedaily.com/2026/12/02/new-year-new-laws-whats-legal-in-2027/",
+    "src": "Aloha State Daily"
+   },
+   {
+    "t": "Automatic voter registration at DMV",
+    "d": "People applying for a state ID or driver's license are automatically registered to vote unless they decline.",
+    "bill": "SB 2239 (Act 67)",
+    "u": "https://alohastatedaily.com/2026/12/02/new-year-new-laws-whats-legal-in-2027/",
+    "src": "Aloha State Daily"
+   },
+   {
+    "t": "Limits on police vehicle pursuits",
+    "d": "Officers may pursue vehicles only for certain serious offenses when the need outweighs the risk, and may not fire at or from moving vehicles except to prevent death or serious injury.",
+    "bill": "HB 277 (Act 210, 2025)",
+    "u": "https://ag.hawaii.gov/wp-content/uploads/2025/12/SLH2025_Act210.pdf",
+    "src": "Hawaii Attorney General (session law)"
+   },
+   {
+    "t": "Insurers must explain rate hikes, cancellations",
+    "d": "Insurers must explain premium increases on request and give a reason when canceling or not renewing a policy; the insurance commissioner gains power to revoke or deny licenses.",
+    "bill": "HB 2282 (Act 40)",
+    "u": "https://alohastatedaily.com/2026/12/02/new-year-new-laws-whats-legal-in-2027/",
+    "src": "Aloha State Daily"
+   },
+   {
+    "t": "Disposable vape ban",
+    "d": "Selling non-refillable, non-rechargeable disposable e-cigarettes becomes illegal, with a $100 fine per violation per day.",
+    "bill": "SB 2175 (Act 189)",
+    "u": "https://alohastatedaily.com/2026/12/02/new-year-new-laws-whats-legal-in-2027/",
+    "src": "Aloha State Daily"
+   },
+   {
+    "t": "Only FDA-authorized vapes may be sold",
+    "d": "All vaping products sold in Hawaii must have FDA authorization, sharply narrowing the legal market.",
+    "bill": "HB 1573 (Act 190)",
+    "u": "https://alohastatedaily.com/2026/12/02/new-year-new-laws-whats-legal-in-2027/",
+    "src": "Aloha State Daily"
+   },
+   {
+    "t": "$1,000-a-day fine for license plate covers",
+    "d": "Cars with license plate covers fail safety inspection, and police can cite drivers with a flat $1,000-per-day fine.",
+    "bill": "HB 1510 (Act 12)",
+    "u": "https://alohastatedaily.com/2026/12/02/new-year-new-laws-whats-legal-in-2027/",
+    "src": "Aloha State Daily"
+   }
+  ],
+  "IA": [
+   {
+    "t": "Caps on city and county property tax levies",
+    "d": "City and county levies are limited by a 102% annual growth formula, starting with budgets for the fiscal year beginning July 1, 2027.",
+    "bill": "SF 2472",
+    "u": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF2472.html",
+    "src": "Iowa Legislature"
+   },
+   {
+    "t": "Property assessment changes and appeal rights",
+    "d": "For 2027 assessments, multiresidential property is reclassified, owners with 10%+ value jumps get explanations, and assessors bear the burden of proof in some appeals.",
+    "bill": "SF 2472",
+    "u": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF2472.html",
+    "src": "Iowa Legislature"
+   },
+   {
+    "t": "Limits on retroactive Medicaid coverage",
+    "d": "Retroactive Medicaid coverage is limited to two months before application and only for pregnant women, children and nursing home residents.",
+    "bill": "SF 2422",
+    "u": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF2422.html",
+    "src": "Iowa Legislature"
+   },
+   {
+    "t": "New tax on vapes and nicotine pouches",
+    "d": "Vapor products are taxed 5 cents per milliliter and alternative nicotine products 5 cents per container, with licensing rules for distributors.",
+    "bill": "SF 2480",
+    "u": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF2480.html",
+    "src": "Iowa Legislature"
+   },
+   {
+    "t": "Tax break for rural vet loan repayments",
+    "d": "Rural veterinarians can subtract loan repayment awards from Iowa taxable income, up to $15,000 a year and $60,000 total.",
+    "bill": "SF 2465",
+    "u": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF2465.html",
+    "src": "Iowa Legislature"
+   },
+   {
+    "t": "Faster salvage titles for insurers",
+    "d": "Insurers can apply for a salvage title on a totaled vehicle without surrendering the original title.",
+    "bill": "HF 777",
+    "u": "https://www.iowacounties.org/wp-content/uploads/2026/07/2026-ISAC-LEGISLATIVE-SESSION-REVIEW.pdf",
+    "src": "Iowa State Association of Counties"
+   }
+  ],
+  "ID": [
+   {
+    "t": "Medicaid expansion work requirements begin",
+    "d": "Expansion enrollees must document 80 hours a month of work, volunteering or training, with three months before enrolling and checks twice a year.",
+    "bill": "HB 913",
+    "u": "https://healthandwelfare.idaho.gov/news/idaho-department-health-and-welfare-announces-work-requirements-medicaid-expansion-recipients",
+    "src": "Idaho Department of Health and Welfare"
+   },
+   {
+    "t": "Cash health care payments count toward deductibles",
+    "d": "Insurers can't stop providers from offering patients discounted cash prices, and those cash payments count toward the patient's deductible and out-of-pocket maximum.",
+    "bill": "HB 929",
+    "u": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0929/",
+    "src": "Idaho Legislature"
+   },
+   {
+    "t": "60-day notice before property insurance cancellation",
+    "d": "Insurers must give property policyholders a uniform 60 days' notice before canceling or not renewing a policy, except for nonpayment.",
+    "bill": "HB 562",
+    "u": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0562/",
+    "src": "Idaho Legislature"
+   },
+   {
+    "t": "Guardianship and conservatorship overhaul",
+    "d": "Updates guardianship rules with clearer notice, written rights, a clear-and-convincing evidence standard, and alternatives such as supported decision-making.",
+    "bill": "SB 1240",
+    "u": "https://legislature.idaho.gov/sessioninfo/2026/law/",
+    "src": "Idaho Legislature"
+   },
+   {
+    "t": "Residency rule for legislative candidates",
+    "d": "Legislative candidates must have lived at their declared home in the district for at least 120 days in the year before filing.",
+    "bill": "HB 810",
+    "u": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0810/",
+    "src": "Idaho Legislature"
+   }
+  ],
+  "IL": [
+   {
+    "t": "Junk fee ban on advertised prices",
+    "d": "Businesses must include all mandatory fees and surcharges, except taxes, in advertised prices for tickets, hotels and other goods and services.",
+    "bill": "HB 228",
+    "u": "https://capitolnewsillinois.com/news/ai-regulations-consumer-measures-among-new-2027-laws/",
+    "src": "Capitol News Illinois"
+   },
+   {
+    "t": "Ban on many landlord fees",
+    "d": "Landlords can't charge fees for lease renewals, routine maintenance or pre-court eviction notices, and application fees are capped at $50.",
+    "bill": "HB 3564",
+    "u": "https://capitolnewsillinois.com/news/ai-regulations-consumer-measures-among-new-2027-laws/",
+    "src": "Capitol News Illinois"
+   },
+   {
+    "t": "No home liens over medical debt",
+    "d": "Health care providers can't place liens on patients' homes when collecting medical debt.",
+    "bill": "HB 4461",
+    "u": "https://www.nbcchicago.com/news/local/how-these-new-illinois-laws-could-impact-your-health-in-2027/4029367/",
+    "src": "NBC Chicago"
+   },
+   {
+    "t": "Insurance coverage for menopause care",
+    "d": "Private health plans must cover medically necessary evaluation and treatment of menopause and perimenopause.",
+    "bill": "HB 5284",
+    "u": "https://www.nbcchicago.com/news/local/how-these-new-illinois-laws-could-impact-your-health-in-2027/4029367/",
+    "src": "NBC Chicago"
+   },
+   {
+    "t": "Full pay during jury duty",
+    "d": "Employers with more than 25 workers must pay employees their regular wages while they serve on a jury.",
+    "bill": "HB 4844",
+    "u": "https://capitolnewsillinois.com/news/ai-regulations-consumer-measures-among-new-2027-laws/",
+    "src": "Capitol News Illinois"
+   },
+   {
+    "t": "Minors can consent to birth control",
+    "d": "Minors can get FDA-approved contraceptives and related services without a parent's or guardian's permission.",
+    "bill": "SB 3341",
+    "u": "https://capitolnewsillinois.com/news/ai-regulations-consumer-measures-among-new-2027-laws/",
+    "src": "Capitol News Illinois"
+   },
+   {
+    "t": "Safety rules for frontier AI developers",
+    "d": "The largest AI developers must publish safety reports, undergo third-party audits, report safety incidents within 72 hours and protect whistleblowers.",
+    "bill": "SB 315",
+    "u": "https://capitolnewsillinois.com/news/ai-regulations-consumer-measures-among-new-2027-laws/",
+    "src": "Capitol News Illinois"
+   },
+   {
+    "t": "Higher pay floor for noncompete agreements",
+    "d": "Noncompete agreements are void unless the worker earns over $80,000 a year (up from $75,000); the nonsolicitation threshold rises to $47,500.",
+    "bill": "Illinois Freedom to Work Act (scheduled increase)",
+    "u": "https://www.hawaiitribune-herald.com/syndicated/new-laws-for-employers-in-2027-what-changes-jan-1-in-your-state",
+    "src": "Hawaii Tribune-Herald (syndicated)"
+   },
+   {
+    "t": "New e-bike and e-moto rules",
+    "d": "Electric bikes and scooters capable of over 28 mph need a license, title, registration and insurance; slower e-bikes are capped at 28 mph with a minimum rider age.",
+    "bill": "SB 3484",
+    "u": "https://www.fox32chicago.com/news/new-illinois-laws-2027-breakdown",
+    "src": "FOX 32 Chicago"
+   },
+   {
+    "t": "Limits on driver's license job requirements",
+    "d": "Employers with 15 or more workers can't require a driver's license in job postings unless driving is essential to the job.",
+    "bill": "HB 4758 (Public Act 104-0776)",
+    "u": "https://www.fox32chicago.com/news/new-illinois-laws-2027-breakdown",
+    "src": "FOX 32 Chicago"
+   }
+  ],
+  "IN": [
+   {
+    "t": "State income tax drops to 2.9%",
+    "d": "Indiana's flat individual income tax and withholding rate falls from 2.95% to 2.9%, a cut scheduled under earlier tax law.",
+    "bill": "",
+    "u": "https://payroll.org/news-resources/news/news-detail/2026/12/18/four-indiana-counties-state-have-tax-rate-changes-effective-january-1",
+    "src": "American Payroll Association"
+   },
+   {
+    "t": "Straight-ticket votes extend to at-large races",
+    "d": "A straight-party vote now counts for each party candidate in at-large and multi-seat races, except school board, unless the voter marks that race individually.",
+    "bill": "HEA 1377",
+    "u": "https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf",
+    "src": "Indiana Secretary of State"
+   },
+   {
+    "t": "County income tax changes in four counties",
+    "d": "Local income tax rates rise in LaPorte, Monroe and Tippecanoe counties and fall in Miami County.",
+    "bill": "",
+    "u": "https://payroll.org/news-resources/news/news-detail/2026/12/18/four-indiana-counties-state-have-tax-rate-changes-effective-january-1",
+    "src": "American Payroll Association"
+   },
+   {
+    "t": "Cash tax payments rounded to nickel",
+    "d": "Cash payments of state and local taxes are rounded down to the nearest five cents as the penny is phased out.",
+    "bill": "SEA 243",
+    "u": "https://www.in.gov/dor/files/legislative-synopsis-2026.pdf",
+    "src": "Indiana Department of Revenue"
+   },
+   {
+    "t": "Property tax exemption for big hospital systems' land",
+    "d": "Land bought by large nonprofit hospital systems to build exempt facilities is tax-exempt if built within four years, with back taxes owed if sold.",
+    "bill": "HEA 1406",
+    "u": "https://www.in.gov/dlgf/files/2026-presentations/260617-Lucas-Presentation-2026-Legislative-Overview-2-pm-Final.pdf",
+    "src": "Indiana Department of Local Government Finance"
+   }
+  ],
+  "KS": [
+   {
+    "t": "Medicaid retroactive coverage cut to two months",
+    "d": "Limits retroactive eligibility in public assistance programs, including Medicaid, to two months before the application, and checks enrollees quarterly against a death master file.",
+    "bill": "Sub. for HB 2731",
+    "u": "https://klrd.gov/wp-content/uploads/2026/06/bill_summary_2026-z.pdf",
+    "src": "Kansas Legislative Research Department"
+   },
+   {
+    "t": "Kansas opts into federal scholarship tax credit",
+    "d": "Kansas elects to take part in the new federal tax credit for donations to scholarship granting organizations, for tax years beginning after Dec. 31, 2026.",
+    "bill": "SB 361",
+    "u": "https://klrd.gov/wp-content/uploads/2026/06/bill_summary_2026-z.pdf",
+    "src": "Kansas Legislative Research Department"
+   },
+   {
+    "t": "Tax break for health care sharing ministries",
+    "d": "Starting in tax year 2027, members of health care sharing ministries can subtract qualified share payments from state taxable income, up to $5,000 single or $10,000 joint.",
+    "bill": "SB 368",
+    "u": "https://klrd.gov/wp-content/uploads/2026/06/bill_summary_2026-z.pdf",
+    "src": "Kansas Legislative Research Department"
+   },
+   {
+    "t": "New physician assistant licensing rules",
+    "d": "Rewrites physician assistant licensure, including collaboration and practice agreements and criminal history checks, in effect on and after Jan. 1, 2027.",
+    "bill": "HB 2702",
+    "u": "https://klrd.gov/wp-content/uploads/2026/06/bill_summary_2026-z.pdf",
+    "src": "Kansas Legislative Research Department"
+   },
+   {
+    "t": "Counties may double vehicle registration fee",
+    "d": "From 2027 through 2029, county commissions may raise the vehicle registration transaction fee from $5 to as much as $10.",
+    "bill": "SB 325",
+    "u": "https://klrd.gov/wp-content/uploads/2026/06/bill_summary_2026-z.pdf",
+    "src": "Kansas Legislative Research Department"
+   },
+   {
+    "t": "Tax deduction for gig workers' portable benefits",
+    "d": "Beginning in tax year 2027, hiring parties and independent contractors can subtract contributions to a portable benefit plan account from state taxable income.",
+    "bill": "HB 2602",
+    "u": "https://klrd.gov/wp-content/uploads/2026/06/bill_summary_2026-z.pdf",
+    "src": "Kansas Legislative Research Department"
+   },
+   {
+    "t": "Warnings end for obscured license plates",
+    "d": "The warning-only period for plate frames or objects that block a license plate ends Jan. 1, 2027, so violations can draw citations.",
+    "bill": "SB 403",
+    "u": "https://klrd.gov/wp-content/uploads/2026/06/bill_summary_2026-z.pdf",
+    "src": "Kansas Legislative Research Department"
+   },
+   {
+    "t": "Nursing board investigations get 22-month limit",
+    "d": "Board of Nursing investigations of licensees or applicants are considered closed after 22 months unless discipline is filed or another listed exception applies.",
+    "bill": "HB 2528",
+    "u": "https://klrd.gov/wp-content/uploads/2026/06/bill_summary_2026-z.pdf",
+    "src": "Kansas Legislative Research Department"
+   },
+   {
+    "t": "Alternative-fuel tax credit discontinued",
+    "d": "Ends the alternative-fuel income tax credit beginning in tax year 2027, while letting existing unused credits carry forward.",
+    "bill": "SB 82",
+    "u": "https://klrd.gov/wp-content/uploads/2026/06/bill_summary_2026-z.pdf",
+    "src": "Kansas Legislative Research Department"
+   },
+   {
+    "t": "License required for speech-language pathology assistants",
+    "d": "Makes it unlawful to present yourself as a speech-language pathology assistant without a state license.",
+    "bill": "HB 2761",
+    "u": "https://klrd.gov/wp-content/uploads/2026/06/bill_summary_2026-z.pdf",
+    "src": "Kansas Legislative Research Department"
+   }
+  ],
+  "KY": [
+   {
+    "t": "Medicaid work requirements and six-month checks",
+    "d": "Requires Medicaid expansion adults to show community engagement, such as work, by Jan. 1, 2027, and starts eligibility redeterminations every six months that day.",
+    "bill": "HB 2 (Acts Ch. 179)",
+    "u": "https://apps.legislature.ky.gov/law/acts/26RS/documents/0179.pdf",
+    "src": "Kentucky General Assembly"
+   },
+   {
+    "t": "Insurers must cover eating disorder treatment",
+    "d": "Health plans, Medicaid and the state employee plan must cover feeding and eating disorder care and can't deny it based only on body mass index.",
+    "bill": "HB 169 (Acts Ch. 101)",
+    "u": "https://apps.legislature.ky.gov/record/26rs/HB169.html",
+    "src": "Kentucky General Assembly"
+   },
+   {
+    "t": "Hearing aid coverage rises to $2,500",
+    "d": "Raises required health plan coverage for hearing aids from $1,400 to $2,500 and adds network adequacy rules, for plans issued or renewed from Jan. 1, 2027.",
+    "bill": "HB 164 (Acts Ch. 26)",
+    "u": "https://apps.legislature.ky.gov/record/26rs/HB164.html",
+    "src": "Kentucky General Assembly"
+   },
+   {
+    "t": "Prosthetic and orthotic coverage required",
+    "d": "Health plans, including the state employee plan, must cover prostheses and orthoses at set minimums, with nondiscriminatory review and notice of denials.",
+    "bill": "SB 97 (Acts Ch. 51)",
+    "u": "https://apps.legislature.ky.gov/record/26rs/SB97.html",
+    "src": "Kentucky General Assembly"
+   },
+   {
+    "t": "Coverage for collaborative mental health care",
+    "d": "Health plans that cover mental health treatment must pay for psychiatric collaborative care, which builds behavioral health into primary care visits.",
+    "bill": "HB 178 (Acts Ch. 103)",
+    "u": "https://apps.legislature.ky.gov/record/26rs/HB178.html",
+    "src": "Kentucky General Assembly"
+   },
+   {
+    "t": "Freeze on school occupational license taxes",
+    "d": "School districts without an occupational license tax by Jan. 1, 2027 can't add one, and existing rates can't rise after that date.",
+    "bill": "HB 757 (Acts Ch. 161)",
+    "u": "https://apps.legislature.ky.gov/record/26rs/HB757.html",
+    "src": "Kentucky General Assembly"
+   },
+   {
+    "t": "Electronic vehicle titles system goes live",
+    "d": "Requires the state's electronic vehicle title, registration and lien system to be running by Jan. 1, 2027, replacing mailed paper titles.",
+    "bill": "SB 110 (Acts Ch. 135)",
+    "u": "https://apps.legislature.ky.gov/record/26rs/SB110.html",
+    "src": "Kentucky General Assembly"
+   },
+   {
+    "t": "Consumer rules for GAP waivers and add-ons",
+    "d": "Regulates vehicle financial protection products such as GAP waivers, bars tying them to a loan or sale, and lets the attorney general enforce.",
+    "bill": "SB 158 (Acts Ch. 16)",
+    "u": "https://apps.legislature.ky.gov/record/26rs/SB158.html",
+    "src": "Kentucky General Assembly"
+   },
+   {
+    "t": "License plate reader data disclosure",
+    "d": "Insurers and lenders must tell applicants that automated license plate reader data may be collected; the law also limits how long plate data is kept.",
+    "bill": "HB 58 (Acts Ch. 71)",
+    "u": "https://apps.legislature.ky.gov/record/26rs/HB58.html",
+    "src": "Kentucky General Assembly"
+   },
+   {
+    "t": "Safe at Home address program expanded",
+    "d": "Lets prosecutors, public defenders and certain federal attorneys use the Safe at Home confidential mailing address program.",
+    "bill": "SB 195 (Acts Ch. 97)",
+    "u": "https://apps.legislature.ky.gov/record/26rs/SB195.html",
+    "src": "Kentucky General Assembly"
+   }
+  ],
+  "LA": [
+   {
+    "t": "Louisiana's first consumer data privacy law",
+    "d": "Lets consumers see, correct, delete and copy their personal data and opt out of its sale and targeted ads at larger businesses.",
+    "bill": "Act 502",
+    "u": "https://www.wafb.com/2026/12/21/new-louisiana-laws-taking-effect-jan-1-could-impact-your-car-insurance-subscriptions/",
+    "src": "WAFB"
+   },
+   {
+    "t": "Prescription Drug Affordability Board created",
+    "d": "Creates a board in the Department of Insurance to track drug costs and flag price increases above 15% in a year or 40% over three years.",
+    "bill": "Act 915",
+    "u": "https://lailluminator.com/2026/12/22/new-louisiana-laws-2027/",
+    "src": "Louisiana Illuminator"
+   },
+   {
+    "t": "Bigger insurance discounts for FORTIFIED homes",
+    "d": "Insurers must offer minimum discounts, up to 49% of the hurricane portion of premiums, for homes built or upgraded to FORTIFIED standards.",
+    "bill": "",
+    "u": "https://www.wafb.com/2026/12/21/new-louisiana-laws-taking-effect-jan-1-could-impact-your-car-insurance-subscriptions/",
+    "src": "WAFB"
+   },
+   {
+    "t": "Click-to-Cancel for subscriptions",
+    "d": "Businesses must disclose auto-renewal terms, get consent before charging, offer simple cancellation and give notice before renewals or price hikes.",
+    "bill": "Act 830",
+    "u": "https://www.wafb.com/2026/12/21/new-louisiana-laws-taking-effect-jan-1-could-impact-your-car-insurance-subscriptions/",
+    "src": "WAFB"
+   },
+   {
+    "t": "Insurers must cover acquired brain injury treatment",
+    "d": "Health insurers must cover necessary treatment for acquired brain injuries in any care setting, including home- and community-based providers.",
+    "bill": "Act 750",
+    "u": "https://lailluminator.com/2026/12/22/new-louisiana-laws-2027/",
+    "src": "Louisiana Illuminator"
+   },
+   {
+    "t": "Home and auto premium breakdowns required",
+    "d": "Home and auto insurers must give customers a yearly report showing how claims, reinsurance, fees, profits and other factors set their premium.",
+    "bill": "Act 428",
+    "u": "https://www.wafb.com/2026/12/21/new-louisiana-laws-taking-effect-jan-1-could-impact-your-car-insurance-subscriptions/",
+    "src": "WAFB"
+   },
+   {
+    "t": "Kids' default safety settings on chat platforms",
+    "d": "Platforms with chat features must default minors to protective settings and give parents new controls, including a list of who their child messages.",
+    "bill": "Act 552",
+    "u": "https://lailluminator.com/2026/12/22/new-louisiana-laws-2027/",
+    "src": "Louisiana Illuminator"
+   },
+   {
+    "t": "No auto rate hikes from other-line disasters",
+    "d": "Auto insurers can't base rates solely on catastrophe losses that hit only other insurance lines, such as hurricane damage to homes.",
+    "bill": "Act 159",
+    "u": "https://www.wafb.com/2026/12/21/new-louisiana-laws-taking-effect-jan-1-could-impact-your-car-insurance-subscriptions/",
+    "src": "WAFB"
+   },
+   {
+    "t": "Platforms barred from showing minors harmful content",
+    "d": "Bars websites and apps from exposing minors to harmful content they create themselves, with attorney general fines up to $10,000 per violation.",
+    "bill": "Act 618",
+    "u": "https://lailluminator.com/2026/12/22/new-louisiana-laws-2027/",
+    "src": "Louisiana Illuminator"
+   },
+   {
+    "t": "License plate covers banned",
+    "d": "Bans frames, covers, films and sprays that make plates harder to read from any angle; fines run $75 first offense, up to $250 after.",
+    "bill": "Act 322",
+    "u": "https://www.wafb.com/2026/12/21/new-louisiana-laws-taking-effect-jan-1-could-impact-your-car-insurance-subscriptions/",
+    "src": "WAFB"
+   }
+  ],
+  "MA": [
+   {
+    "t": "Paid leave benefit rises, contributions restructured",
+    "d": "Maximum weekly paid family and medical leave benefit rises to $1,284.61; the 0.88% contribution stays, but the family/medical split flips so employers pay 60% of the family-leave share.",
+    "bill": "Ch. 101 of the Acts of 2026, ss. 25-26 (G.L. c. 175M)",
+    "u": "https://www.hklaw.com/en/insights/publications/2026/10/massachusetts-announces-paid-family-and-medical-leave-updates-for-2027",
+    "src": "Holland & Knight"
+   },
+   {
+    "t": "Public records law covers Legislature, governor",
+    "d": "Voter-approved Question 1 brings the Legislature and governor's office under the public records law, with exemptions for constituent casework and policy-development drafts.",
+    "bill": "Ch. 284 of the Acts of 2026 (Question 1)",
+    "u": "https://malegislature.gov/Laws/SessionLaws/Acts/2026/Chapter284",
+    "src": "Massachusetts Legislature"
+   },
+   {
+    "t": "Sales tax break for multifamily housing materials",
+    "d": "Building materials, tools and fuel used to build state-approved multifamily projects in lower-income tracts or with 15% affordable units become exempt from sales tax, capped at $35 million a year.",
+    "bill": "Ch. 101 of the Acts of 2026, s. 22 (G.L. c. 64H, s. 6(aaa))",
+    "u": "https://malegislature.gov/Laws/SessionLaws/Acts/2026/Chapter101",
+    "src": "Massachusetts Legislature"
+   },
+   {
+    "t": "Candidate home addresses removed from ballots",
+    "d": "Ballots and election lists show a candidate's city or town instead of a street address, and street addresses on nomination papers are no longer public records.",
+    "bill": "Ch. 137 of the Acts of 2026 (FY2027 budget), ss. 51-62",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/massachusetts-new-laws/",
+    "src": "RecordingLaw"
+   }
+  ],
+  "MD": [
+   {
+    "t": "Paid family leave payroll deductions begin",
+    "d": "Employers and workers start paying into the FAMLI paid family and medical leave fund; benefits begin Jan. 1, 2028.",
+    "bill": "FAMLI (Time to Care Act)",
+    "u": "https://paidleave.maryland.gov/about-the-program/",
+    "src": "Maryland Department of Labor"
+   },
+   {
+    "t": "Ban on machine gun convertible pistols",
+    "d": "Bans making, selling, buying or transferring pistols designed to be easily converted to automatic fire; current lawful owners are exempt.",
+    "bill": "SB 334 (Ch. 771)",
+    "u": "https://baltimorechronicle.com/politics/maryland-laws-taking-effect-january-1-2027/",
+    "src": "Baltimore Chronicle"
+   },
+   {
+    "t": "Free preventive care tied to state vaccine guidance",
+    "d": "Health plans issued or renewed from Jan. 1, 2027 must cover preventive services recommended by Maryland's health secretary at no cost.",
+    "bill": "Vax Act (HB 637 / SB 385)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/maryland-new-laws/",
+    "src": "RecordingLaw"
+   },
+   {
+    "t": "Insurers must cover menopause care",
+    "d": "State-regulated health plans must cover evaluation and management of menopause.",
+    "bill": "SB 892 / HB 1365",
+    "u": "https://baltimorechronicle.com/politics/maryland-laws-taking-effect-january-1-2027/",
+    "src": "Baltimore Chronicle"
+   },
+   {
+    "t": "Coverage for collaborative mental health care",
+    "d": "Insurers must cover the collaborative care model, which builds behavioral health care into primary care.",
+    "bill": "SB 428 / HB 746",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/maryland-new-laws/",
+    "src": "RecordingLaw"
+   },
+   {
+    "t": "Perinatal mental health screening covered",
+    "d": "Covers behavioral health screening during pregnancy and at well-child visits in a baby's first year, with standing referrals.",
+    "bill": "SB 891 / HB 1118",
+    "u": "https://baltimorechronicle.com/politics/maryland-laws-taking-effect-january-1-2027/",
+    "src": "Baltimore Chronicle"
+   },
+   {
+    "t": "Expanded orthotic and prosthetic coverage",
+    "d": "Medicaid must cover orthoses, and private plans must expand coverage for orthoses and prostheses.",
+    "bill": "SB 276 / HB 445",
+    "u": "https://baltimorechronicle.com/politics/maryland-laws-taking-effect-january-1-2027/",
+    "src": "Baltimore Chronicle"
+   },
+   {
+    "t": "Rideshare drivers get deactivation appeals",
+    "d": "Rideshare companies must keep written deactivation policies, give drivers written reasons and allow at least 30 days to appeal.",
+    "bill": "SB 740 / HB 480",
+    "u": "https://baltimorechronicle.com/politics/maryland-laws-taking-effect-january-1-2027/",
+    "src": "Baltimore Chronicle"
+   },
+   {
+    "t": "Kids can't be left in hospitals as placements",
+    "d": "A hospital unit or ER where a foster child stays over 48 hours after medical clearance counts as a banned unlicensed placement.",
+    "bill": "HB 1559",
+    "u": "https://baltimorechronicle.com/politics/maryland-laws-taking-effect-january-1-2027/",
+    "src": "Baltimore Chronicle"
+   },
+   {
+    "t": "$1,000 tax credit after a stillbirth",
+    "d": "Creates a refundable $1,000 state tax credit for parents of a stillborn child, starting with tax year 2027, reduced at higher incomes.",
+    "bill": "HB 547",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/maryland-new-laws/",
+    "src": "RecordingLaw"
+   }
+  ],
+  "ME": [
+   {
+    "t": "Minimum wage rises to $15.70",
+    "d": "The state minimum wage rises from $15.10 to $15.70 an hour under the annual inflation adjustment; the tipped base wage goes to $7.85.",
+    "bill": "26 M.R.S. §664 (annual COLA)",
+    "u": "https://gpa.net/blogs/americas/us-maine-s-hourly-minimum-wage-will-rise-in-2027",
+    "src": "GPA"
+   },
+   {
+    "t": "State standard deduction matches federal",
+    "d": "For tax years starting in 2027, Maine's standard deduction equals the larger federal amount, still phased out for higher incomes.",
+    "bill": "LD 2212 (P.L. 2025, c. 650)",
+    "u": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/legischange26.pdf",
+    "src": "Maine Revenue Services"
+   },
+   {
+    "t": "State review of private equity health deals",
+    "d": "Private equity, hedge fund or management company takeovers of Maine health care entities need state notice and approval; small practices and dentists are exempt.",
+    "bill": "LD 2201 (P.L. 2025, c. 690)",
+    "u": "https://lldc.mainelegislature.org/Open/Sums/132/sum132-LD-2201.pdf",
+    "src": "Maine Legislature"
+   },
+   {
+    "t": "Farmworker minimum wage gets yearly raises",
+    "d": "The agricultural minimum wage begins rising each Jan. 1 with the cost-of-living adjustment, starting in 2027.",
+    "bill": "LD 589 (P.L. 2025, c. 232)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/maine-new-laws/",
+    "src": "RecordingLaw"
+   },
+   {
+    "t": "PFAS testing for rental wells",
+    "d": "Landlords whose buildings use private drinking water wells must have the water tested for PFAS chemicals.",
+    "bill": "LD 493 (P.L. 2025, c. 746)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/maine-new-laws/",
+    "src": "RecordingLaw"
+   },
+   {
+    "t": "Insurance covers PFAS blood tests",
+    "d": "Health plans issued or renewed from Jan. 1, 2027 must cover PFAS blood testing when a provider recommends it.",
+    "bill": "LD 582 (P.L. 2025, c. 710)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/maine-new-laws/",
+    "src": "RecordingLaw"
+   },
+   {
+    "t": "New spousal support guidelines",
+    "d": "Revises alimony rules and adds a calculation presumption for divorce cases pending on or after Jan. 1, 2027.",
+    "bill": "LD 2142 (P.L. 2025, c. 571)",
+    "u": "https://lldc.mainelegislature.org/Open/Sums/132/sum132-LD-2142.pdf",
+    "src": "Maine Legislature"
+   },
+   {
+    "t": "Prostate cancer screening coverage changes",
+    "d": "Changes required coverage of prostate cancer screening, including PSA tests and exams, for plans issued or renewed from Jan. 1, 2027.",
+    "bill": "LD 1502 (P.L. 2025, c. 712)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/maine-new-laws/",
+    "src": "RecordingLaw"
+   },
+   {
+    "t": "Hospitals must adopt cybersecurity plans",
+    "d": "Every licensed hospital must have a cybersecurity plan, including a way for patients to raise complaints during computer outages.",
+    "bill": "LD 2103 (P.L. 2025, c. 668)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/maine-new-laws/",
+    "src": "RecordingLaw"
+   },
+   {
+    "t": "Independent Office of Tax Appeals opens",
+    "d": "A new Independent Office of Tax Appeals replaces the Maine Board of Tax Appeals for taxpayer disputes.",
+    "bill": "LD 2178 (P.L. 2025, c. 734)",
+    "u": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/legischange26.pdf",
+    "src": "Maine Revenue Services"
+   }
+  ],
+  "MI": [
+   {
+    "t": "Minimum wage rises to $15",
+    "d": "The state minimum wage rises from $13.73 to $15 an hour and the tipped wage from $5.49 to $6.30; yearly inflation increases start in 2028.",
+    "bill": "2025 PA 1",
+    "u": "https://www.axios.com/local/detroit/2026/12/21/michigan-new-laws-2027-minimum-wage",
+    "src": "Axios Detroit"
+   },
+   {
+    "t": "Higher unemployment benefits",
+    "d": "The maximum weekly jobless benefit rises from $530 to $614 and the dependent allowance from $19.33 to $26, for new claims filed on or after Jan. 1.",
+    "bill": "",
+    "u": "https://www.axios.com/local/detroit/2026/12/21/michigan-new-laws-2027-minimum-wage",
+    "src": "Axios Detroit"
+   },
+   {
+    "t": "Gas tax rises to 54.2 cents",
+    "d": "The motor fuel tax on gasoline and diesel rises from 52.4 to 54.2 cents a gallon under its annual inflation adjustment.",
+    "bill": "",
+    "u": "https://www.axios.com/local/detroit/2026/12/21/michigan-new-laws-2027-minimum-wage",
+    "src": "Axios Detroit"
+   },
+   {
+    "t": "Lawmakers barred from paid lobbying",
+    "d": "Sitting legislators are barred from paid lobbying, and legislators, governors and department heads face a two-year paid-lobbying ban after leaving office.",
+    "bill": "HB 4064 (PA 76 of 2026)",
+    "u": "https://legislature.mi.gov/documents/2025-2026/publicacttable/pdf/2026-PAT.pdf",
+    "src": "Michigan Legislature"
+   },
+   {
+    "t": "Untreated out-of-state firewood banned",
+    "d": "A quarantine bars bringing untreated firewood into Michigan; firewood must be kiln heat-treated to 140°F for 60 minutes, with fines for repeat violations from 2028.",
+    "bill": "",
+    "u": "https://www.fox2detroit.com/news/new-michigan-laws-2027-medicaid-minimum-wage-firewood",
+    "src": "FOX 2 Detroit"
+   }
+  ],
+  "MN": [
+   {
+    "t": "Medicaid work requirements and six-month renewals",
+    "d": "Medical Assistance adults covered by the federal rule must show work, community engagement or an exemption, with six-month renewals; no one loses coverage for this before July 1, 2027.",
+    "bill": "Laws 2026, ch. 127 (SF 4612); federal P.L. 119-21",
+    "u": "https://content.govdelivery.com/accounts/MNDHS/bulletins/434e66e",
+    "src": "Minnesota DHS"
+   },
+   {
+    "t": "Minimum wage rises to $11.87",
+    "d": "The statewide minimum wage rises to $11.87 an hour (training wage $9.68), and Minneapolis and large St. Paul employers rise to $17.02.",
+    "bill": "Inflation adjustment (Minn. Stat. 177.24)",
+    "u": "https://www.fox9.com/news/new-minnesota-laws-begin-jan-1-2027-hoa-restrictions-cannabis-products-minimum-wage-increases",
+    "src": "FOX 9"
+   },
+   {
+    "t": "Vehicle registration tax cut for 2027",
+    "d": "Registration tax on passenger cars drops from 1.54% to 1.25% of base value (1.575% to 1.285% for newer vehicles) for registration periods during 2027.",
+    "bill": "Laws 2026, ch. 130 (HF 719), art. 4",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/minnesota-new-laws/",
+    "src": "RecordingLaw"
+   },
+   {
+    "t": "Ban on automated-only insurance denials",
+    "d": "Health plans issued or renewed from Jan. 1 cannot deny care through automated processing alone; a health professional must review adverse determinations.",
+    "bill": "Laws 2026, ch. 124 (HF 4188)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/minnesota-new-laws/",
+    "src": "RecordingLaw"
+   },
+   {
+    "t": "HOA Bill of Rights",
+    "d": "Homeowner associations face fine caps of $100 per violation, late-fee and interest limits, competitive bids over $50,000, 21-day notice of rule changes and an anti-retaliation rule.",
+    "bill": "HF 1268/SF 1750 (Laws 2026, ch. 82)",
+    "u": "https://www.house.mn.gov/hinfo/leginfo/01012027NewLaws.pdf",
+    "src": "Minnesota House"
+   },
+   {
+    "t": "Adults can buy CBD-THC combination products",
+    "d": "Adults 21+ can buy cannabis products combining 10 mg THC with 100 mg of a non-intoxicating cannabinoid, previously limited to medical patients.",
+    "bill": "",
+    "u": "https://www.fox9.com/news/new-minnesota-laws-begin-jan-1-2027-hoa-restrictions-cannabis-products-minimum-wage-increases",
+    "src": "FOX 9"
+   },
+   {
+    "t": "New state Office of Inspector General",
+    "d": "Creates an independent office to investigate fraud and misuse in state programs, mostly effective Jan. 1, fully operating by Sept. 2027.",
+    "bill": "HF 1338/SF 856 (Laws 2026, ch. 92)",
+    "u": "https://www.house.mn.gov/hinfo/leginfo/01012027NewLaws.pdf",
+    "src": "Minnesota House"
+   },
+   {
+    "t": "Home insurance must cover police damage",
+    "d": "Homeowner policies cannot exclude damage to innocent third parties from police chemical irritants, smoke screens or flash-bang devices when a local government owes compensation.",
+    "bill": "HF 4133/SF 4406 (Laws 2026, ch. 68)",
+    "u": "https://www.house.mn.gov/hinfo/leginfo/01012027NewLaws.pdf",
+    "src": "Minnesota House"
+   },
+   {
+    "t": "Assisted living restraint limits",
+    "d": "Assisted living facilities may use restraints only in narrow cases, staff need four hours of training plus refreshers, and families must be told within 24 hours.",
+    "bill": "SF 476/HF 729 (Laws 2026, ch. 95)",
+    "u": "https://www.fox9.com/news/new-minnesota-laws-begin-jan-1-2027-hoa-restrictions-cannabis-products-minimum-wage-increases",
+    "src": "FOX 9"
+   },
+   {
+    "t": "Pay parity for mental health trainees",
+    "d": "Health plans must pay clinical trainees at least the rate paid to independently licensed mental health professionals for the same service, with two exceptions.",
+    "bill": "Laws 2026, ch. 124 (HF 4188)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/minnesota-new-laws/",
+    "src": "RecordingLaw"
+   }
+  ],
+  "MO": [
+   {
+    "t": "Automatic expungement of drug possession convictions",
+    "d": "Eligible drug possession and paraphernalia convictions are expunged automatically, without a petition, after one year (misdemeanor) or three years (felony) with no new conviction.",
+    "bill": "SB 1421 (2026)",
+    "u": "https://www.stlpr.org/government-politics-issues/2026-10-08/heres-what-to-know-about-missouris-drug-offense-expungement-which-begins-in-january",
+    "src": "St. Louis Public Radio"
+   },
+   {
+    "t": "Year-long birth control supply covered",
+    "d": "Health plans issued or renewed from Jan. 1 that cover self-administered hormonal contraceptives must cover up to a one-year supply at once.",
+    "bill": "HB 2596 (2026)",
+    "u": "https://www.ky3.com/2026/08/26/list-dozens-new-missouri-laws-take-effect-friday/",
+    "src": "KY3"
+   },
+   {
+    "t": "No opioid-first rule for pain drugs",
+    "d": "Health plans issued or renewed from Jan. 1 cannot require patients to try opioids first or charge more for non-opioid pain medication.",
+    "bill": "SB 878 (2026)",
+    "u": "https://www.senate.mo.gov/26info/TATFP2026Report.pdf",
+    "src": "Missouri Senate"
+   },
+   {
+    "t": "Larger debtor property exemptions",
+    "d": "People facing court judgments can shield more property, including $15,000 in household goods, a $5,000 vehicle and a $40,000 homestead.",
+    "bill": "HB 1870 / SB 835 (2026)",
+    "u": "https://www.senate.mo.gov/26info/TATFP2026Report.pdf",
+    "src": "Missouri Senate"
+   },
+   {
+    "t": "Home blood pressure monitors for pregnancy",
+    "d": "Nora's Law: plans with maternity benefits must cover a prescribed home blood pressure monitor during pregnancy and up to 12 months postpartum.",
+    "bill": "SB 878 (2026)",
+    "u": "https://www.senate.mo.gov/26info/TATFP2026Report.pdf",
+    "src": "Missouri Senate"
+   },
+   {
+    "t": "Insurers must publish prior-authorization data",
+    "d": "For plan years starting Jan. 1, insurers using prior authorization must post annual approval and denial statistics online; insurers also cannot cap paid anesthesia time.",
+    "bill": "HB 2372 (2026)",
+    "u": "https://www.senate.mo.gov/26info/TATFP2026Report.pdf",
+    "src": "Missouri Senate"
+   },
+   {
+    "t": "Senior and disability property tax credit indexed",
+    "d": "Caps and income limits for the property tax credit for lower-income seniors and people with disabilities begin adjusting yearly for inflation.",
+    "bill": "HB 594 (2025)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/missouri-new-laws/",
+    "src": "RecordingLaw"
+   },
+   {
+    "t": "New business and housing tax credits",
+    "d": "New credits for tax years from 2027 include 25-30% for office-to-residential conversions, 40-60% for angel investments and up to $5,000 per relocated employee.",
+    "bill": "HB 3231 (2026)",
+    "u": "https://www.senate.mo.gov/26info/TATFP2026Report.pdf",
+    "src": "Missouri Senate"
+   },
+   {
+    "t": "Mason's Law disability flag for police",
+    "d": "Residents with a health condition or disability that impairs communication can apply to have their license and plates flagged so police are alerted during stops.",
+    "bill": "SB 1421 / HB 1840 (2026)",
+    "u": "https://www.senate.mo.gov/26info/pdf-bill/tat/SB1421.pdf",
+    "src": "Missouri Senate"
+   },
+   {
+    "t": "Required trafficking training for officials",
+    "d": "Peace officers, prosecutors, juvenile officers and licensed social workers must take sex and human trafficking training, under a program running through 2031.",
+    "bill": "HB 2273 (2026)",
+    "u": "https://www.senate.mo.gov/26info/TATFP2026Report.pdf",
+    "src": "Missouri Senate"
+   }
+  ],
+  "MS": [
+   {
+    "t": "Income tax rate drops to 3.75%",
+    "d": "The flat individual income tax rate falls from 4% to 3.75% for tax year 2027, the next step in the phase-down toward eliminating the tax.",
+    "bill": "HB 1 (2025), Build Up Mississippi Act",
+    "u": "https://taxnews.ey.com/news/2025-0936-mississippi-lowers-personal-income-tax-rates-in-future-years-with-total-phase-out-possible-if-revenue-goals-are-met",
+    "src": "EY Tax News"
+   },
+   {
+    "t": "Grain producer indemnity assessment begins",
+    "d": "Corn, soybean and wheat producers pay a 0.2% assessment on grain sold to licensed buyers, funding a trust that repays farmers when a buyer fails to pay.",
+    "bill": "SB 2631 (2026), Mississippi Grain Indemnity Act",
+    "u": "https://billstatus.lbo.ms.gov/sessions/2026/measures/SB/2631",
+    "src": "Mississippi Legislature"
+   }
+  ],
+  "MT": [
+   {
+    "t": "Income tax cut fully phases in",
+    "d": "The 4.7% bracket widens to $65,000 for single filers and $130,000 for joint filers, and the top rate drops from 5.65% to 5.4%.",
+    "bill": "HB 337 (2025)",
+    "u": "https://revenue.mt.gov/news/recent-news/HB-337",
+    "src": "Montana Department of Revenue"
+   },
+   {
+    "t": "Minimum wage rises to $11.20",
+    "d": "The automatic cost-of-living adjustment under a 2006 voter-passed law lifts the minimum wage from $10.85 to $11.20 an hour, with no tip credit allowed.",
+    "bill": "MCA 39-3-409 (2006 initiative)",
+    "u": "https://dailymontanan.com/2026/12/16/montana-minimum-wage-will-increase-to-11-20-on-jan-1/",
+    "src": "Daily Montanan"
+   },
+   {
+    "t": "Malpractice damages cap rises to $400,000",
+    "d": "The cap on noneconomic damages in medical malpractice cases goes up from $350,000 to $400,000 for claims filed from this date.",
+    "bill": "HB 195 (2025)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/montana-new-laws/",
+    "src": "RecordingLaw (citing Laws of Montana 2025)"
+   },
+   {
+    "t": "Doulas must be state-licensed",
+    "d": "People practicing as doulas need a Department of Labor and Industry license, with exemptions for traditional healers and those helping friends or family.",
+    "bill": "SB 319 (2025)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/montana-new-laws/",
+    "src": "RecordingLaw (citing Laws of Montana 2025)"
+   }
+  ],
+  "NC": [
+   {
+    "t": "Income tax rate drops to 3.49%",
+    "d": "The flat personal income tax rate falls from 3.99% to 3.49% for 2027 through 2029, then to 3.24% and later 2.99%.",
+    "bill": "S.L. 2026-41 (S257), Sec. 44.1",
+    "u": "https://www.ncleg.gov/Files/LegislativeAnalysis/SummariesPublication/2026/Finance.pdf",
+    "src": "NC General Assembly"
+   },
+   {
+    "t": "State backs Medicaid work requirements",
+    "d": "Requires the state health department to keep Medicaid work requirements in place to the fullest extent federal regulators allow.",
+    "bill": "S.L. 2026-1 (H696), Part III",
+    "u": "https://www.ncleg.gov/Files/LegislativeAnalysis/SummariesPublication/2026/AllSummaries.pdf",
+    "src": "NC General Assembly"
+   },
+   {
+    "t": "3.5% income tax cap in constitution",
+    "d": "Voter-approved amendment caps the state personal and corporate income tax rate at 3.5% for tax years beginning on or after Jan. 1, 2027.",
+    "bill": "S.L. 2026-4 (S1080), constitutional amendment",
+    "u": "https://www.ncleg.gov/Files/LegislativeAnalysis/SummariesPublication/2026/Finance.pdf",
+    "src": "NC General Assembly"
+   },
+   {
+    "t": "Affidavit to drop off someone's absentee ballot",
+    "d": "A relative or legal guardian who hand-delivers another voter's completed mail-in absentee ballot must sign an affidavit on a state form.",
+    "bill": "S.L. 2026-60 (H834)",
+    "u": "https://www.ncleg.gov/Files/LegislativeAnalysis/SummariesPublication/2026/AllSummaries.pdf",
+    "src": "NC General Assembly"
+   },
+   {
+    "t": "Local parking minimums banned",
+    "d": "Cities and counties can no longer require minimum numbers of off-street parking spaces for development, with limited exceptions for some coastal historic properties.",
+    "bill": "S.L. 2026-39 (H162), Sec. 2",
+    "u": "https://www.ncleg.gov/Files/LegislativeAnalysis/SummariesPublication/2026/AllSummaries.pdf",
+    "src": "NC General Assembly"
+   },
+   {
+    "t": "Crypto ATM consumer protections",
+    "d": "The Virtual Currency Kiosk Consumer Protection Act's rules and penalties for cryptocurrency kiosks apply to offenses on or after Jan. 1, 2027, aimed at curbing scams.",
+    "bill": "S.L. 2026-45 (H920)",
+    "u": "https://www.ncleg.gov/Files/LegislativeAnalysis/SummariesPublication/2026/AllSummaries.pdf",
+    "src": "NC General Assembly"
+   },
+   {
+    "t": "Stricter childhood lead dust standards",
+    "d": "Lowers state lead dust levels that define a lead poisoning hazard and trigger remediation, matching tighter federal standards.",
+    "bill": "S.L. 2026-41 (S257), Sec. 9H.9",
+    "u": "https://www.ncleg.gov/Files/LegislativeAnalysis/SummariesPublication/2026/AllSummaries.pdf",
+    "src": "NC General Assembly"
+   },
+   {
+    "t": "State tax withheld from gambling winnings",
+    "d": "Sports betting and horse-race wagering operators must withhold state income tax on winnings whenever federal withholding is required.",
+    "bill": "S.L. 2026-31 (S595), Part XVI",
+    "u": "https://www.ncleg.gov/Files/LegislativeAnalysis/SummariesPublication/2026/Finance.pdf",
+    "src": "NC General Assembly"
+   },
+   {
+    "t": "6% tax on prediction markets",
+    "d": "Prediction market operators pay a 6% tax on net trading fee revenue from North Carolina, starting with revenue received Jan. 1, 2027.",
+    "bill": "S.L. 2026-41 (S257), Sec. 44.9",
+    "u": "https://www.ncleg.gov/Files/LegislativeAnalysis/SummariesPublication/2026/Finance.pdf",
+    "src": "NC General Assembly"
+   },
+   {
+    "t": "Tax break for gig workers' benefit accounts",
+    "d": "Independent contractors can deduct contributions to portable benefit accounts from state income tax, starting with tax years beginning Jan. 1, 2027.",
+    "bill": "S.L. 2026-59 (S445), Sec. 17.6",
+    "u": "https://www.ncleg.gov/Files/LegislativeAnalysis/SummariesPublication/2026/Finance.pdf",
+    "src": "NC General Assembly"
+   }
+  ],
+  "ND": [],
+  "NE": [
+   {
+    "t": "Minimum wage rises to $15.26",
+    "d": "The minimum wage begins rising 1.75% a year, to $15.26, under a law that replaced voter-approved inflation indexing; a $13.70 training wage applies to new teen hires.",
+    "bill": "LB 258",
+    "u": "https://dol.nebraska.gov/webdocs/getfile/18bc2309-85ed-4957-b072-e899caeaca99",
+    "src": "Nebraska Department of Labor"
+   },
+   {
+    "t": "Supermajority needed for property tax hikes",
+    "d": "Local governments must win a two-thirds vote of their board to raise their property tax request above the prior year's level.",
+    "bill": "LB 803",
+    "u": "https://revenue.nebraska.gov/node/1580",
+    "src": "Nebraska Department of Revenue"
+   },
+   {
+    "t": "No-contact period after domestic assault arrest",
+    "d": "People arrested for domestic assault or felony sexual assault may not contact the alleged victim until the third day after arrest unless the victim waives it in writing.",
+    "bill": "LB 935",
+    "u": "https://robinclaim.com/new-laws-2027",
+    "src": "RobinClaim (citing LB 935 slip law)"
+   },
+   {
+    "t": "Insurance must cover PANS/PANDAS treatment",
+    "d": "Health plans issued or renewed from this date must cover doctor-recommended treatment for the childhood neuropsychiatric conditions PANS and PANDAS.",
+    "bill": "LB 762",
+    "u": "https://update.legislature.ne.gov/wp-content/uploads/2026/06/YearEnd_Update2026.pdf",
+    "src": "Unicameral Update (Nebraska Legislature)"
+   },
+   {
+    "t": "First-time homebuyer savings accounts",
+    "d": "Residents can open tax-advantaged savings accounts for a first home, deducting up to $5,000 a year ($10,000 joint) from state taxable income.",
+    "bill": "LB 803",
+    "u": "https://revenue.nebraska.gov/node/1580",
+    "src": "Nebraska Department of Revenue"
+   },
+   {
+    "t": "Social media ad fraud duties",
+    "d": "Platforms that take ad payments and fail certain fraud-prevention duties commit a deceptive trade practice; the law also raises surviving-spouse probate allowances.",
+    "bill": "LB 838",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/nebraska-new-laws/",
+    "src": "RecordingLaw (citing LB 838 slip law)"
+   },
+   {
+    "t": "New 10% kratom excise tax",
+    "d": "Kratom products are taxed at 10% of the retail price, with sellers filing monthly reports with the Department of Revenue.",
+    "bill": "LB 901",
+    "u": "https://revenue.nebraska.gov/node/1580",
+    "src": "Nebraska Department of Revenue"
+   },
+   {
+    "t": "Farm data can't be sold without consent",
+    "d": "New contracts involving agricultural data must bar selling a producer's data without their express written consent.",
+    "bill": "LB 525",
+    "u": "https://update.legislature.ne.gov/wp-content/uploads/2026/06/YearEnd_Update2026.pdf",
+    "src": "Unicameral Update (Nebraska Legislature)"
+   },
+   {
+    "t": "National Guard pay fully tax-exempt",
+    "d": "Guard members can deduct all income from qualifying federal duty status from state income tax for tax years starting in 2027.",
+    "bill": "LB 998",
+    "u": "https://revenue.nebraska.gov/node/1580",
+    "src": "Nebraska Department of Revenue"
+   },
+   {
+    "t": "Licensing for out-of-state tobacco sellers",
+    "d": "Remote sellers shipping cigars, pipe tobacco and similar products to Nebraskans above a sales threshold must be licensed and pay the state tobacco tax.",
+    "bill": "LB 212",
+    "u": "https://revenue.nebraska.gov/node/1580",
+    "src": "Nebraska Department of Revenue"
+   }
+  ],
+  "NH": [
+   {
+    "t": "Higher tolls without funded NH E-ZPass",
+    "d": "Drivers paying cash, with unfunded E-ZPass accounts or with out-of-state transponders pay about twice the 2026 turnpike toll rates.",
+    "bill": "HB 2026 (Ch. 343)",
+    "u": "https://vnews.com/2026/12/21/newly-approved-nh-policy-changes/",
+    "src": "Valley News"
+   },
+   {
+    "t": "Hemp THC limits and 21+ sales age",
+    "d": "Hemp products above 0.3% total THC, including delta-8 and THCA, are banned, THC hemp products can't be sold to anyone under 21, and adulterating drugs becomes a felony.",
+    "bill": "SB 624 (Ch. 275)",
+    "u": "https://bills.nhliberty.org/bills/2026/SB624",
+    "src": "NH Liberty Alliance bill tracker (chaptered text)"
+   },
+   {
+    "t": "Short-term health plans up to 36 months",
+    "d": "Insurers may sell short-term plans lasting up to 36 months with renewals, which must carry a notice that they skip ACA protections such as pre-existing condition coverage.",
+    "bill": "SB 607 (Ch. 199)",
+    "u": "https://bills.nhliberty.org/bills/2026/SB607",
+    "src": "NH Liberty Alliance bill tracker (chaptered text)"
+   },
+   {
+    "t": "Tougher DWI test-refusal penalties",
+    "d": "Refusing an alcohol test brings a 9-month license suspension (3 years for repeat refusers), and aggravated DWI carries stiffer jail, interlock and revocation terms.",
+    "bill": "SB 620 (Ch. 26)",
+    "u": "https://bills.nhliberty.org/bills/2026/SB620",
+    "src": "NH Liberty Alliance bill tracker (chaptered text)"
+   },
+   {
+    "t": "Deadly force to defend others at home",
+    "d": "Expands when people may use deadly force in their home or yard to stop someone committing a felony against a third person, not just against themselves.",
+    "bill": "HB 1279 (Ch. 323)",
+    "u": "https://bills.nhliberty.org/bills/2026/HB1279",
+    "src": "NH Liberty Alliance bill tracker (chaptered text)"
+   },
+   {
+    "t": "Bigger fines for hand-held phone use",
+    "d": "Fines for driving with a hand-held phone rise to $250, $500 and $750, with license suspensions for third offenses and higher penalties after crashes.",
+    "bill": "SB 649 (Ch. 114)",
+    "u": "https://bills.nhliberty.org/bills/2026/SB649",
+    "src": "NH Liberty Alliance bill tracker (chaptered text)"
+   },
+   {
+    "t": "Pharmacies must disclose lowest drug price",
+    "d": "Pharmacies must tell customers they can ask for the lowest available price and explain insurance, cash and discount options on request.",
+    "bill": "HB 1584 (Ch. 328)",
+    "u": "https://bills.nhliberty.org/bills/2026/HB1584",
+    "src": "NH Liberty Alliance bill tracker (chaptered text)"
+   },
+   {
+    "t": "Protective orders for sexual assault survivors",
+    "d": "Sexual assault survivors can get civil protective orders whatever their relationship to the offender, and must be told the status and storage of their evidence kits.",
+    "bill": "HB 1651",
+    "u": "https://www.nhpr.org/politics/2026-07-15/nh-bills-strengthen-protections-against-domestic-sexual-violence",
+    "src": "New Hampshire Public Radio"
+   },
+   {
+    "t": "Ban on selling children's personal data",
+    "d": "Businesses covered by the state privacy law may not sell the personal data of children.",
+    "bill": "HB 1460 (Ch. 168)",
+    "u": "https://bills.nhliberty.org/bills/2026/HB1460",
+    "src": "NH Liberty Alliance bill tracker (chaptered text)"
+   },
+   {
+    "t": "Weight-based EV registration fees",
+    "d": "The flat $100 electric-vehicle surcharge is replaced by weight tiers from $0 to $150, while plug-in hybrids stay at $50.",
+    "bill": "HB 1594 (Ch. 235)",
+    "u": "https://bills.nhliberty.org/bills/2026/HB1594",
+    "src": "NH Liberty Alliance bill tracker (chaptered text)"
+   }
+  ],
+  "NJ": [
+   {
+    "t": "Minimum wage rises to $16.48",
+    "d": "The annual inflation adjustment raises the wage for most workers to $16.48, small and seasonal employers to $16.25, farmworkers to $15 and the tipped cash wage to $6.61.",
+    "bill": "NJ Const. art. I, para. 23; P.L. 2019, c. 32",
+    "u": "https://www.nj.gov/labor/lwdhome/press/2026/20260929_min_wage.shtml",
+    "src": "NJ Department of Labor and Workforce Development"
+   },
+   {
+    "t": "Higher jobless, disability and leave benefits",
+    "d": "Maximum weekly benefits rise to $937 for unemployment, $1,158 for disability and family leave and $1,241 for workers' comp, with higher taxable wage bases.",
+    "bill": "",
+    "u": "https://www.roi-nj.com/2026/12/21/politics/new-jersey-benefit-rates-2027/",
+    "src": "ROI-NJ"
+   },
+   {
+    "t": "Bigger paycheck deductions for leave insurance",
+    "d": "Worker contributions rise to 0.24% of wages for both temporary disability (from 0.19%) and family leave insurance (from 0.23%).",
+    "bill": "",
+    "u": "https://www.prudential.com/legislative-monitor-issue/NJ-TDB-FLI-2027",
+    "src": "Prudential Legislative Monitor"
+   },
+   {
+    "t": "Turnpike, Parkway and A.C. Expressway tolls up 3%",
+    "d": "Tolls on the state's three main toll roads rise 3%, the latest in a series of yearly increases.",
+    "bill": "",
+    "u": "https://www.fox29.com/news/new-laws-pennsylvania-new-jersey-delaware-2027-heres-what-changes",
+    "src": "FOX 29 Philadelphia"
+   },
+   {
+    "t": "Gas tax drops one cent",
+    "d": "The state gas tax falls a penny to 37.6 cents a gallon and the diesel tax to 41.6 cents.",
+    "bill": "",
+    "u": "https://www.fox29.com/news/new-laws-pennsylvania-new-jersey-delaware-2027-heres-what-changes",
+    "src": "FOX 29 Philadelphia"
+   },
+   {
+    "t": "Pet insurance consumer protections",
+    "d": "Pet insurers must clearly disclose coverage and exclusions, cap illness waiting periods at 30 days and give a 30-business-day refund window.",
+    "bill": "New Jersey Pet Insurance Act",
+    "u": "https://wpgtalkradio.com/ixp/385/p/new-jersey-pet-insurance-act/",
+    "src": "WPG Talk Radio"
+   },
+   {
+    "t": "Businesses can get state notices electronically",
+    "d": "Businesses can opt in to receive official notices from state agencies, including the tax division, electronically while keeping a mailing address on file.",
+    "bill": "A5422 (P.L. 2025, c. 264)",
+    "u": "https://www.nj.gov/treasury/taxation/newlegislation.shtml",
+    "src": "NJ Division of Taxation"
+   }
+  ],
+  "NM": [
+   {
+    "t": "Fewer prior authorizations for prescription drugs",
+    "d": "Insurers can't require prior authorization for drugs treating serious mental illness, and an approval for a chronic-condition drug lasts at least three years; applies to policies issued from Jan. 1, 2027.",
+    "bill": "SB 20 (Laws 2026, ch. 47)",
+    "u": "https://www.nmlegis.gov/Publications/Session/26/Highlights%2026.pdf",
+    "src": "New Mexico Legislative Council Service"
+   },
+   {
+    "t": "Hospital facility fee limits",
+    "d": "Bars hospital facility fees for preventive care, vaccinations and telehealth and requires clearer hospital billing; key sections of the law begin Jan. 1, 2027.",
+    "bill": "HB 306 (Laws 2026, ch. 43)",
+    "u": "https://www.nmlegis.gov/Publications/Session/26/Highlights%2026.pdf",
+    "src": "New Mexico Legislative Council Service"
+   },
+   {
+    "t": "Corporate tax decoupled from federal breaks",
+    "d": "Corporate income tax stops following certain 2025 federal bonus depreciation, expensing and interest rules and adds some foreign-controlled income, for tax years starting on or after Jan. 1, 2027.",
+    "bill": "SB 151 (Laws 2026, ch. 69)",
+    "u": "https://www.nmlegis.gov/Publications/Session/26/Highlights%2026.pdf",
+    "src": "New Mexico Legislative Council Service"
+   },
+   {
+    "t": "New fees on electric and hybrid vehicles",
+    "d": "Electric vehicles pay a new $70 yearly registration surcharge and plug-in hybrids $35, rising to $90 and $45 in 2029, to help fund road projects.",
+    "bill": "SB 2 (Laws 2026, ch. 4)",
+    "u": "https://www.riograndesun.com/?p=98751",
+    "src": "Rio Grande Sun"
+   },
+   {
+    "t": "Yearly Medigap open enrollment",
+    "d": "Insurers selling Medicare supplement plans must give policyholders over 65 an annual open enrollment window to switch to a plan of equal or lesser value.",
+    "bill": "SB 21 (Laws 2026, ch. 10)",
+    "u": "https://www.nmlegis.gov/Publications/Session/26/Highlights%2026.pdf",
+    "src": "New Mexico Legislative Council Service"
+   },
+   {
+    "t": "Coverage for custom wheelchairs",
+    "d": "Health plans issued or renewed from Jan. 1, 2027 must cover up to two complex rehabilitation devices, such as custom wheelchairs, including maintenance and replacement.",
+    "bill": "HB 38 (Laws 2026, ch. 41)",
+    "u": "https://www.nmlegis.gov/Publications/Session/26/Highlights%2026.pdf",
+    "src": "New Mexico Legislative Council Service"
+   },
+   {
+    "t": "Driver's ed on pedestrian and cyclist safety",
+    "d": "Driver education and motorcycle courses must include at least three hours on driving safely around vulnerable road users such as pedestrians, cyclists and wheelchair users.",
+    "bill": "SB 73 (Laws 2026, ch. 57)",
+    "u": "https://www.nmlegis.gov/Publications/Session/26/Highlights%2026.pdf",
+    "src": "New Mexico Legislative Council Service"
+   },
+   {
+    "t": "Process to remove Wildlife Commission members",
+    "d": "Creates a way to remove State Wildlife Commission members, modeled on the constitutional process for removing university regents.",
+    "bill": "SB 104 (Laws 2026, ch. 7)",
+    "u": "https://www.nmlegis.gov/Publications/Session/26/Highlights%2026.pdf",
+    "src": "New Mexico Legislative Council Service"
+   }
+  ],
+  "NV": [
+   {
+    "t": "Fertility preservation coverage for cancer patients",
+    "d": "Insurers, including Medicaid and most employer plans, must cover fertility preservation for breast or ovarian cancer patients whose treatment may cause infertility; religious insurers can opt out.",
+    "bill": "AB 428",
+    "u": "https://www.2news.com/townnews/economics/five-new-laws-take-effect-january-1st-in-nevada/article_2440ad1c-3a11-4f8e-b3c6-b9e33a18968e.html",
+    "src": "KTVN 2 News"
+   },
+   {
+    "t": "Medicaid pay for family caregivers",
+    "d": "Trained family members can be paid by Medicaid to care for children with disabilities, though federal approval means payments likely won't start until 2028.",
+    "bill": "SB 185",
+    "u": "https://www.2news.com/townnews/economics/five-new-laws-take-effect-january-1st-in-nevada/article_2440ad1c-3a11-4f8e-b3c6-b9e33a18968e.html",
+    "src": "KTVN 2 News"
+   },
+   {
+    "t": "Residential mental health facilities need licenses",
+    "d": "Providers of rehabilitative residential mental health care that were operating under a grace period must now hold a state health facility license.",
+    "bill": "AB 514",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/nevada-new-laws/",
+    "src": "RecordingLaw (citing Statutes of Nevada 2025)"
+   },
+   {
+    "t": "Tickets for parking near crosswalks",
+    "d": "Police can ticket, not just warn, drivers parked within 20 feet of any crosswalk, marked or unmarked, and repeat violations can lead to towing.",
+    "bill": "SB 320",
+    "u": "https://www.2news.com/townnews/economics/five-new-laws-take-effect-january-1st-in-nevada/article_2440ad1c-3a11-4f8e-b3c6-b9e33a18968e.html",
+    "src": "KTVN 2 News"
+   },
+   {
+    "t": "Free new license number for ID theft victims",
+    "d": "The DMV must let identity-theft victims get a new driver's license number without paying the usual fee.",
+    "bill": "SB 291",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/nevada-new-laws/",
+    "src": "RecordingLaw (citing Statutes of Nevada 2025)"
+   },
+   {
+    "t": "Cannabis sellers need per-store tax permits",
+    "d": "Cannabis sellers need a separate tax permit for each location, and those who haven't cured unpaid excise taxes have their sales licenses suspended.",
+    "bill": "SB 41",
+    "u": "https://www.2news.com/townnews/economics/five-new-laws-take-effect-january-1st-in-nevada/article_2440ad1c-3a11-4f8e-b3c6-b9e33a18968e.html",
+    "src": "KTVN 2 News"
+   }
+  ],
+  "NY": [
+   {
+    "t": "RAISE Act AI safety rules",
+    "d": "The largest advanced AI developers must publish safety protocols and report serious safety incidents to the state within 72 hours.",
+    "bill": "RAISE Act",
+    "u": "https://fox5ny.com/news/new-laws-new-york-new-jersey-2027-heres-what-changes",
+    "src": "FOX 5 NY"
+   },
+   {
+    "t": "Home care aide minimum wage rises",
+    "d": "Home care aides' minimum wage rises to $20 an hour in NYC, Long Island and Westchester and $19 elsewhere; the general minimum wage stays at $17/$16.",
+    "bill": "",
+    "u": "https://fox5ny.com/news/new-laws-new-york-new-jersey-2027-heres-what-changes",
+    "src": "FOX 5 NY"
+   },
+   {
+    "t": "Free asthma inhalers under insurance",
+    "d": "State-regulated insurers must cover one rescue inhaler and one maintenance inhaler at no cost to the patient.",
+    "bill": "",
+    "u": "https://fox5ny.com/news/new-laws-new-york-new-jersey-2027-heres-what-changes",
+    "src": "FOX 5 NY"
+   },
+   {
+    "t": "Longer care with out-of-network doctors",
+    "d": "Patients switching health plans can keep seeing an out-of-network provider during treatment for up to 90 days instead of 60, with expanded protections for pregnant and postpartum patients.",
+    "bill": "FY2027 state budget",
+    "u": "https://fox5ny.com/news/new-laws-new-york-new-jersey-2027-heres-what-changes",
+    "src": "FOX 5 NY"
+   },
+   {
+    "t": "No-cost lung cancer follow-up screening",
+    "d": "Insurers must cover recommended follow-up lung cancer screening and diagnostic services without cost sharing.",
+    "bill": "",
+    "u": "https://fox5ny.com/news/new-laws-new-york-new-jersey-2027-heres-what-changes",
+    "src": "FOX 5 NY"
+   },
+   {
+    "t": "Silent panic buttons for big retailers",
+    "d": "Retail employers with 500 or more employees statewide must provide workers with silent response buttons to call for help.",
+    "bill": "Retail Worker Safety Act (as amended by S740)",
+    "u": "https://secretnyc.co/new-york-city-laws-drivers-shoppers-renters/",
+    "src": "Secret NYC"
+   }
+  ],
+  "OH": [
+   {
+    "t": "Minimum wage rises to $11.40",
+    "d": "Ohio's inflation-indexed minimum wage rises from $11.00 to $11.40 an hour, and from $5.50 to $5.70 for tipped workers.",
+    "bill": "Ohio Constitution, Art. II, Sec. 34a (annual inflation adjustment)",
+    "u": "https://www.ohio.edu/news/2026/12/minimum-wage-increases-jan-1-2027",
+    "src": "Ohio University"
+   }
+  ],
+  "OK": [
+   {
+    "t": "Comprehensive consumer data privacy law",
+    "d": "Lets Oklahomans see, correct, delete and copy personal data held by large data businesses and opt out of data sales and targeted ads; the attorney general enforces it.",
+    "bill": "SB 546",
+    "u": "https://www.okhouse.gov/posts/news-20260323_2",
+    "src": "Oklahoma House of Representatives"
+   },
+   {
+    "t": "Dealer temporary tags last 60 days",
+    "d": "Paper tags issued by licensed dealers for newly bought vehicles stay valid for 60 days instead of 10; private-party sales are unchanged.",
+    "bill": "HB 3982",
+    "u": "https://www.news9.com/oklahoma-city-news/oklahoma-drivers-60-days-temporary-dealership-tags",
+    "src": "News 9"
+   },
+   {
+    "t": "Voter forms cancel prior registrations",
+    "d": "New voter registration forms ask about prior registration and treat a completed form as a request to cancel the voter's old registration in another county or state.",
+    "bill": "SB 1451",
+    "u": "https://oksenate.gov/sites/default/files/2026-08/2026%20Session%20Overview%20Final%20Draft.pdf",
+    "src": "Oklahoma Senate 2026 Session Overview"
+   },
+   {
+    "t": "Gambling losses fully deductible",
+    "d": "Starting with tax year 2027, taxpayers can itemize all gambling losses without counting them toward the state's $17,000 cap on itemized deductions.",
+    "bill": "HB 4432",
+    "u": "https://oksenate.gov/sites/default/files/2026-08/2026%20Session%20Overview%20Final%20Draft.pdf",
+    "src": "Oklahoma Senate 2026 Session Overview"
+   }
+  ],
+  "OR": [
+   {
+    "t": "Wage theft becomes a crime",
+    "d": "Expands theft of services to cover full or partial nonpayment of wages, adds penalties for contractors using unlicensed labor contractors, and keeps civil suits and fines available.",
+    "bill": "HB 4089",
+    "u": "https://www.oregon.gov/boli/employers/Pages/legislative-updates.aspx",
+    "src": "Oregon Bureau of Labor and Industries"
+   },
+   {
+    "t": "No cost for follow-up cervical cancer tests",
+    "d": "State-regulated health plans can no longer charge out-of-pocket costs for follow-up cervical cancer testing.",
+    "bill": "SB 1527",
+    "u": "https://www.oregonlegislature.gov/senatedemocrats/Documents/On%20Jan.%201,%20Oregon%20Has%20New%20Tools%20for%20Affordability,%20Children%E2%80%99s%20Futures,%20and%20Corporate%20Accountability.pdf",
+    "src": "Oregon Senate Democrats"
+   },
+   {
+    "t": "Waiting period for big investor home buys",
+    "d": "Large institutional investors must wait 90 days before buying single-family homes, giving other buyers a first chance.",
+    "bill": "HB 4128",
+    "u": "https://www.oregonlegislature.gov/senatedemocrats/Documents/On%20Jan.%201,%20Oregon%20Has%20New%20Tools%20for%20Affordability,%20Children%E2%80%99s%20Futures,%20and%20Corporate%20Accountability.pdf",
+    "src": "Oregon Senate Democrats"
+   },
+   {
+    "t": "AI chatbot safety rules for kids",
+    "d": "AI chatbots must respond safely to users who express suicidal thoughts or self-harm, may not show sexual content to minors, and may not manipulate kids to stay online.",
+    "bill": "SB 1546",
+    "u": "https://www.oregonlegislature.gov/senatedemocrats/Documents/On%20Jan.%201,%20Oregon%20Has%20New%20Tools%20for%20Affordability,%20Children%E2%80%99s%20Futures,%20and%20Corporate%20Accountability.pdf",
+    "src": "Oregon Senate Democrats"
+   },
+   {
+    "t": "Home care workers gain wage protections",
+    "d": "Narrows the minimum wage and overtime exemption for companionship services and bars third-party home care agencies from using it.",
+    "bill": "SB 1518",
+    "u": "https://www.oregon.gov/boli/employers/Pages/legislative-updates.aspx",
+    "src": "Oregon Bureau of Labor and Industries"
+   },
+   {
+    "t": "Child labor hour limits locked in",
+    "d": "Oregon's limits on minors' work hours can be no looser than federal rules as of Jan. 1, 2026, and may change only to add protections.",
+    "bill": "HB 4013",
+    "u": "https://www.oregon.gov/boli/employers/Pages/legislative-updates.aspx",
+    "src": "Oregon Bureau of Labor and Industries"
+   },
+   {
+    "t": "Affordable housing code fix",
+    "d": "Changes an affordable housing code provision so it no longer discourages building or pushes rents up.",
+    "bill": "SB 1521",
+    "u": "https://www.oregonlegislature.gov/senatedemocrats/Documents/On%20Jan.%201,%20Oregon%20Has%20New%20Tools%20for%20Affordability,%20Children%E2%80%99s%20Futures,%20and%20Corporate%20Accountability.pdf",
+    "src": "Oregon Senate Democrats"
+   },
+   {
+    "t": "Counterfeit car seat sales banned",
+    "d": "Bans selling counterfeit child car seats and lets retailers that sell them be sued.",
+    "bill": "HB 4092",
+    "u": "https://www.oregonlegislature.gov/senatedemocrats/Documents/On%20Jan.%201,%20Oregon%20Has%20New%20Tools%20for%20Affordability,%20Children%E2%80%99s%20Futures,%20and%20Corporate%20Accountability.pdf",
+    "src": "Oregon Senate Democrats"
+   },
+   {
+    "t": "Play-based learning counts as class time",
+    "d": "Play-based learning counts toward required instructional time in kindergarten through fifth grade.",
+    "bill": "SB 1596",
+    "u": "https://www.oregonlegislature.gov/senatedemocrats/Documents/On%20Jan.%201,%20Oregon%20Has%20New%20Tools%20for%20Affordability,%20Children%E2%80%99s%20Futures,%20and%20Corporate%20Accountability.pdf",
+    "src": "Oregon Senate Democrats"
+   },
+   {
+    "t": "Nasal epinephrine allowed in schools",
+    "d": "Schools may give students with severe allergies epinephrine as a nasal spray, not only by injection.",
+    "bill": "SB 1504",
+    "u": "https://www.oregonlegislature.gov/senatedemocrats/Documents/On%20Jan.%201,%20Oregon%20Has%20New%20Tools%20for%20Affordability,%20Children%E2%80%99s%20Futures,%20and%20Corporate%20Accountability.pdf",
+    "src": "Oregon Senate Democrats"
+   }
+  ],
+  "PA": [
+   {
+    "t": "Corporate income tax falls to 6.99%",
+    "d": "The corporate net income tax rate drops from 7.49% to 6.99%, the next step in a 2022 phase-down that reaches 4.99% in 2031.",
+    "bill": "",
+    "u": "https://www.fox29.com/news/new-laws-pennsylvania-new-jersey-delaware-2027-heres-what-changes",
+    "src": "FOX 29 Philadelphia"
+   },
+   {
+    "t": "EV road fee indexed to inflation",
+    "d": "The annual road user charge on electric and plug-in hybrid vehicles begins adjusting each year with the consumer price index, set by PennDOT.",
+    "bill": "",
+    "u": "https://www.fox29.com/news/new-laws-pennsylvania-new-jersey-delaware-2027-heres-what-changes",
+    "src": "FOX 29 Philadelphia"
+   },
+   {
+    "t": "Nursing home Medicaid pay changes",
+    "d": "Changes how certain nursing homes are reimbursed through Medicaid.",
+    "bill": "Act 21 of 2026",
+    "u": "https://northeasttimes.com/2026/12/11/new-laws-2027-pennsylvania-new-jersey-delaware/",
+    "src": "Northeast Times"
+   }
+  ],
+  "RI": [
+   {
+    "t": "Minimum wage rises to $17",
+    "d": "Rhode Island's minimum wage goes from $16 to $17 an hour, the second step of a 2025 law.",
+    "bill": "2025 Public Law 222",
+    "u": "https://webserver.rilegislature.gov/PublicLaws/law25/law25222.htm",
+    "src": "Rhode Island General Assembly"
+   },
+   {
+    "t": "Bigger paid caregiver leave benefits",
+    "d": "Temporary Caregiver Insurance pays 70% of usual wages instead of 60%, siblings become covered family, and the disability insurance wage base rises to $100,000.",
+    "bill": "S 974 / H 6066 (2025)",
+    "u": "https://www.yahoo.com/news/articles/expanded-caregiver-family-leave-bills-213823346.html",
+    "src": "Rhode Island Current via Yahoo News"
+   },
+   {
+    "t": "New $330 refundable child tax credit",
+    "d": "Resident filers get a refundable $330 credit per child 18 or under, phasing out above $88,500 income ($110,640 for joint filers).",
+    "bill": "H 7127 Sub A (FY2027 budget), Art. 6",
+    "u": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-07/2026_summary_of_legislative_changes.pdf",
+    "src": "Rhode Island Division of Taxation"
+   },
+   {
+    "t": "Surtax on income over $1 million",
+    "d": "A new surtax on personal income above $1 million starts at 1% for 2027, rising to 2% in 2028 and 3% from 2029.",
+    "bill": "H 7127 Sub A (FY2027 budget), Art. 6",
+    "u": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-07/2026_summary_of_legislative_changes.pdf",
+    "src": "Rhode Island Division of Taxation"
+   },
+   {
+    "t": "Social Security tax break widened",
+    "d": "Drops the full-retirement-age requirement for the state Social Security income exemption; income limits of $80,000 single and $100,000 joint remain.",
+    "bill": "H 7127 Sub A (FY2027 budget), Art. 6",
+    "u": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-07/2026_summary_of_legislative_changes.pdf",
+    "src": "Rhode Island Division of Taxation"
+   },
+   {
+    "t": "Warehouse worker quota protections",
+    "d": "Warehouse employers must disclose each quota in writing and cannot set quotas that block meal breaks, rest periods or bathroom use.",
+    "bill": "S 2504 Sub A / H 7364 Sub A",
+    "u": "https://ogletree.com/insights-resources/blog-posts/rhode-island-employment-legislation-update-2026/",
+    "src": "Ogletree Deakins"
+   },
+   {
+    "t": "Grocery self-checkout limits",
+    "d": "Grocery stores must keep at least one staffed checkout lane for every three self-checkout stations, and limits how many self-checkouts one worker monitors.",
+    "bill": "S 2342 Sub B / H 7290 Sub A",
+    "u": "https://ogletree.com/insights-resources/blog-posts/rhode-island-employment-legislation-update-2026/",
+    "src": "Ogletree Deakins"
+   }
+  ],
+  "SC": [
+   {
+    "t": "Social media limits for under-16s",
+    "d": "Large platforms must get parental consent for accounts of users under 16, default kids to the most private settings, and drop features like infinite scroll and autoplay.",
+    "bill": "H 4591 (Act 237), Stop Harm from Addictive Social Media Act",
+    "u": "https://wrdw.com/2026/12/03/here-are-some-new-laws-coming-south-carolina/",
+    "src": "WRDW"
+   },
+   {
+    "t": "Old eviction records removed from public view",
+    "d": "Eviction filings and records come off the public index seven years after final disposition or filing if nothing new is filed.",
+    "bill": "H 4270 (Act 214)",
+    "u": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4270.htm",
+    "src": "South Carolina General Assembly"
+   },
+   {
+    "t": "Small-town elections move to county boards",
+    "d": "County boards take over elections in towns under 10,000, partisan municipal nominations are limited to cities under 39,000, and odd-year municipal election dates are standardized.",
+    "bill": "H 3556 (Act 213), Sections 7, 8, 9 and 13",
+    "u": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3556.htm",
+    "src": "South Carolina General Assembly"
+   },
+   {
+    "t": "Drone limits near prisons and bases",
+    "d": "Bans flying drones within 1,500 feet of prisons and military installations and adds felony penalties for using drones to carry contraband or as weapons.",
+    "bill": "H 4679 (Act 150), Drone Regulation and Public Safety Act",
+    "u": "https://wrdw.com/2026/12/03/here-are-some-new-laws-coming-south-carolina/",
+    "src": "WRDW"
+   },
+   {
+    "t": "New magistrate court fees",
+    "d": "Resets magistrate court civil filing and service fees, including $65 to issue a summons and $40 for landlord-tenant cases, plus a $40 filing assessment.",
+    "bill": "H 4813 (Act 155)",
+    "u": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4813.htm",
+    "src": "South Carolina General Assembly"
+   },
+   {
+    "t": "No net loss of public hunting land",
+    "d": "The wildlife department must avoid decisions that shrink hunting land on its wildlife management areas and report acreage to lawmakers each year.",
+    "bill": "H 3872 (Act 143), Hunting Heritage Protection Act",
+    "u": "https://www.scstatehouse.gov/sess126_2025-2026/bills/3872.htm",
+    "src": "South Carolina General Assembly"
+   }
+  ],
+  "SD": [
+   {
+    "t": "Minimum wage rises to $12.30",
+    "d": "The annual inflation adjustment lifts South Dakota's minimum wage from $11.85 to $12.30 an hour and the tipped wage to $6.15.",
+    "bill": "Indexed minimum wage (2014 Initiated Measure 18)",
+    "u": "https://www.dakotanewsnow.com/2026/11/17/south-dakota-minimum-wage-increase-2027/",
+    "src": "Dakota News Now"
+   },
+   {
+    "t": "Ban on intoxicating hemp-derived THC products",
+    "d": "Bars delta-8, delta-10, THC-O, HHC and THCP products from being sold as legal hemp and limits hemp growing to licensed producers.",
+    "bill": "SB 39 (2026)",
+    "u": "https://mylrc.sdlegislature.gov/api/Documents/306612.pdf",
+    "src": "South Dakota Legislature"
+   },
+   {
+    "t": "State license required to sell nicotine and vapes",
+    "d": "Retailers need a state nicotine license per location, with no online or mail sales, no free samples, and fines rising to license revocation.",
+    "bill": "SB 221 (2026)",
+    "u": "https://dor.sd.gov/newsroom/south-dakota-s-sb-221-retailers-new-nicotine-regulations/",
+    "src": "South Dakota Department of Revenue"
+   },
+   {
+    "t": "Farm processor liens filed statewide",
+    "d": "Agricultural processor and thresher liens are perfected by filing with the secretary of state's central UCC system instead of county registers of deeds.",
+    "bill": "HB 1083 (2025)",
+    "u": "https://mylrc.sdlegislature.gov/api/Documents/285313.pdf",
+    "src": "South Dakota Legislative Research Council"
+   }
+  ],
+  "TN": [
+   {
+    "t": "Proof of lawful status to register vehicles",
+    "d": "Drivers must prove citizenship or lawful presence before a first vehicle registration; limited-English applicants get one-year restricted licenses.",
+    "bill": "HB 1708 / SB 1889 (Pub. Ch. 954)",
+    "u": "https://www.citizentribune.com/?p=100787",
+    "src": "Citizen Tribune"
+   },
+   {
+    "t": "Sales tax on international money transfers",
+    "d": "Applies state sales and use tax to money transfers sent outside the United States and its territories.",
+    "bill": "HB 2502",
+    "u": "https://wsmv.com/2026/12/16/these-new-tennessee-laws-go-into-effect-january-1-2027/",
+    "src": "WSMV"
+   },
+   {
+    "t": "Cancer drug step-therapy protections for all cancers",
+    "d": "Extends protections to every type of cancer and bars insurers from requiring step therapy before approved cancer drugs.",
+    "bill": "HB 1956",
+    "u": "https://wsmv.com/2026/12/16/these-new-tennessee-laws-go-into-effect-january-1-2027/",
+    "src": "WSMV"
+   },
+   {
+    "t": "Free child care for child care workers",
+    "d": "The Promising Futures Act creates a fund for free child care for child care workers who work at least 30 hours a week.",
+    "bill": "HB 1979",
+    "u": "https://wsmv.com/2026/12/16/these-new-tennessee-laws-go-into-effect-january-1-2027/",
+    "src": "WSMV"
+   },
+   {
+    "t": "Landlords can't ban tenants' guns",
+    "d": "Bars landlords from preventing tenants from lawfully keeping firearms and ammunition in their homes or vehicles in designated parking areas.",
+    "bill": "SB 350",
+    "u": "https://wsmv.com/2026/12/16/these-new-tennessee-laws-go-into-effect-january-1-2027/",
+    "src": "WSMV"
+   },
+   {
+    "t": "Data centers pay for their own grid upgrades",
+    "d": "Cities and electric utilities can't absorb the cost of electrical infrastructure built for data centers; those facilities must cover it.",
+    "bill": "",
+    "u": "https://kutv.com/news/nation-world/new-laws-take-effect-jan-1-across-tennessee-georgia-and-alabama",
+    "src": "KUTV / The National Desk"
+   },
+   {
+    "t": "Employment verification expands to more private employers",
+    "d": "Changes the Lawful Employment Act's definition of private employer so verification rules reach any employer reporting pay for at least one worker.",
+    "bill": "HB 1194",
+    "u": "https://wsmv.com/2026/12/16/these-new-tennessee-laws-go-into-effect-january-1-2027/",
+    "src": "WSMV"
+   },
+   {
+    "t": "Chiropractors paid same as physicians",
+    "d": "Requires certain insurers to pay chiropractors the same rate as physicians for the same covered service, excluding TennCare and government plans.",
+    "bill": "HB 29",
+    "u": "https://wsmv.com/2026/12/16/these-new-tennessee-laws-go-into-effect-january-1-2027/",
+    "src": "WSMV"
+   },
+   {
+    "t": "30-day deadline on developer applications",
+    "d": "Local governments must approve, deny or list deficiencies in developer applications within 30 days.",
+    "bill": "HB 2552",
+    "u": "https://wsmv.com/2026/12/16/these-new-tennessee-laws-go-into-effect-january-1-2027/",
+    "src": "WSMV"
+   },
+   {
+    "t": "No holding state and local office at once",
+    "d": "Bars elected officials from serving in a local and a state office at the same time, letting current dual officeholders finish their terms.",
+    "bill": "HB 618",
+    "u": "https://wsmv.com/2026/12/16/these-new-tennessee-laws-go-into-effect-january-1-2027/",
+    "src": "WSMV"
+   }
+  ],
+  "TX": [
+   {
+    "t": "20% appraisal cap on non-homestead property expires",
+    "d": "The temporary 2023 limit holding appraisal increases to 20% a year on qualifying non-homestead property under about $5 million ends; the homestead cap stays.",
+    "bill": "SB 2 (88th Leg., 2nd Called Session, 2023)",
+    "u": "https://www.fox4news.com/news/texas-laws-taking-effect-jan-1-2027-whats-changing",
+    "src": "FOX 4 Dallas-Fort Worth"
+   },
+   {
+    "t": "Warning labels for 44 food ingredients",
+    "d": "Food labels developed on or after this date must warn about any of 44 listed additives, though a federal court has blocked enforcement against the suing industry groups.",
+    "bill": "SB 25 (2025)",
+    "u": "https://www.hlc.com/en/publications/texas-issues-final-rule-on-sb-25-ingredient-warning-labeling-law",
+    "src": "Hogan Lovells"
+   },
+   {
+    "t": "Lower franchise tax rate for uniform-rental firms",
+    "d": "Counts industrial uniform, garment and linen rental businesses as retail trade, qualifying them for the lower retail franchise tax rate on reports due from this date.",
+    "bill": "SB 2774 (2025)",
+    "u": "https://lrl.texas.gov/sessions/effDates/billsEffective89.cfm",
+    "src": "Texas Legislative Reference Library"
+   },
+   {
+    "t": "522nd Judicial District redrawn",
+    "d": "Changes the name and county makeup of the 522nd Judicial District, which now includes Gonzales and Guadalupe counties.",
+    "bill": "HB 16 (89th Leg., 2nd Called Session), Secs. 1.01-1.02",
+    "u": "https://www.fox4news.com/news/texas-laws-taking-effect-jan-1-2027-whats-changing",
+    "src": "FOX 4 Dallas-Fort Worth"
+   }
+  ],
+  "UT": [
+   {
+    "t": "Medicaid work requirements and six-month reviews",
+    "d": "Expansion adults 19 to 64 must meet verified work requirements, face eligibility checks every six months, and get at most one month of retroactive coverage.",
+    "bill": "HB 471 (2026)",
+    "u": "https://obbba.medicaid.utah.gov/",
+    "src": "Utah Department of Health and Human Services"
+   },
+   {
+    "t": "Physical therapy copays capped at primary-care level",
+    "d": "Health plans renewed from this date can't charge more copay, coinsurance or office-visit deductible for physical therapy than for a primary care visit.",
+    "bill": "SB 204 (2026)",
+    "u": "https://le.utah.gov/Session/2026/bills/enrolled/SB0204.pdf",
+    "src": "Utah Legislature"
+   },
+   {
+    "t": "Timely behavioral health care, even out of network",
+    "d": "Insurers must arrange out-of-network mental health care when no in-network provider is available in time, and keep provider directories updated every 60 days.",
+    "bill": "HB 71 (2026)",
+    "u": "https://le.utah.gov/Session/2026/bills/enrolled/HB0071.pdf",
+    "src": "Utah Legislature"
+   },
+   {
+    "t": "New owners must apply for homeowner tax break",
+    "d": "After an ownership change, homeowners must apply to the county to keep the 45% primary residence property tax exemption.",
+    "bill": "SB 238 (2026)",
+    "u": "https://le.utah.gov/Session/2026/bills/enrolled/SB0238.pdf",
+    "src": "Utah Legislature"
+   },
+   {
+    "t": "Wildfire-zone fee and new building code",
+    "d": "Counties begin charging an annual fee on high-risk wildland-urban interface properties, and the state adopts the 2024 wildland-urban interface building code.",
+    "bill": "HB 41 (2026)",
+    "u": "https://le.utah.gov/Session/2026/bills/enrolled/HB0041.pdf",
+    "src": "Utah Legislature"
+   },
+   {
+    "t": "Hemp tax cut to 5.3%, kratom taxed",
+    "d": "Cuts the specialized product tax on hemp cannabinoid products to 5.3% of retail price, extends it to kratom, and adds kratom registration and fines.",
+    "bill": "SB 101 (2026)",
+    "u": "https://le.utah.gov/Session/2026/bills/enrolled/SB0101.pdf",
+    "src": "Utah Legislature"
+   },
+   {
+    "t": "Carmakers covered by consumer privacy law",
+    "d": "Applies the Utah Consumer Privacy Act to vehicle manufacturers and requires in-car privacy controls on model-year 2030 and later vehicles.",
+    "bill": "HB 357 (2026)",
+    "u": "https://le.utah.gov/Session/2026/bills/enrolled/HB0357.pdf",
+    "src": "Utah Legislature"
+   },
+   {
+    "t": "Property managers need a state license",
+    "d": "Managing other people's residential rentals for pay requires a state license with 24 hours of education and an exam; owners managing their own are exempt.",
+    "bill": "HB 377 (2026)",
+    "u": "https://le.utah.gov/Session/2026/bills/enrolled/HB0377.pdf",
+    "src": "Utah Legislature"
+   },
+   {
+    "t": "Gas tax rises to 35.5 cents a gallon",
+    "d": "Utah's indexed motor fuel tax adjusts, with gasoline rising to 35.5 cents a gallon.",
+    "bill": "",
+    "u": "https://bestutahrealestate.com/news/new-utah-laws-january-2027-homeowners-landlords",
+    "src": "Best Utah Real Estate"
+   },
+   {
+    "t": "Tobacco and vape licenses jump to $250 a year",
+    "d": "Cigarette, tobacco and e-cigarette retail licenses move to one-year terms costing $250, with most fees funding vape enforcement and disposal.",
+    "bill": "SB 210 (2026)",
+    "u": "https://le.utah.gov/Session/2026/bills/enrolled/SB0210.pdf",
+    "src": "Utah Legislature"
+   }
+  ],
+  "VA": [
+   {
+    "t": "Minimum wage rises to $13.75",
+    "d": "The state minimum wage goes from $12.77 to $13.75 an hour, the first step toward $15 on January 1, 2028.",
+    "bill": "HB 1 / SB 1",
+    "u": "https://www.wric.com/news/politics/capitol-connection/new-laws-virginia-jan-1-2027/amp/",
+    "src": "WRIC ABC 8News"
+   },
+   {
+    "t": "Farmworkers get the minimum wage",
+    "d": "Most farm laborers lose their exemption from the Virginia Minimum Wage Act and must be paid at least the state minimum.",
+    "bill": "HB 20 / SB 121",
+    "u": "https://www.fox5dc.com/news/new-laws-virginia-maryland-dc-2027-heres-what-changes",
+    "src": "FOX 5 DC"
+   },
+   {
+    "t": "Ban on selling ghost guns",
+    "d": "Making, buying, selling or transferring unserialized firearms, frames or receivers becomes a crime; the ban on simply possessing them starts July 1, 2027.",
+    "bill": "HB 40 / SB 323",
+    "u": "https://www.wric.com/news/politics/capitol-connection/new-laws-virginia-jan-1-2027/amp/",
+    "src": "WRIC ABC 8News"
+   },
+   {
+    "t": "Wider help with electric bills",
+    "d": "Households at or below 200% of the federal poverty level qualify for bill assistance, with payments capped at 3% of income (5% if electricity is the main heat).",
+    "bill": "HB 884",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/virginia-new-laws/",
+    "src": "RecordingLaw (tracker citing Virginia LIS)"
+   },
+   {
+    "t": "Insurers can't drop homes over roof age",
+    "d": "Insurers can't refuse, cancel or non-renew an owner-occupied homeowners policy solely because an asphalt shingle roof is under 15 years old.",
+    "bill": "HB 677 / SB 402",
+    "u": "https://www.fox5dc.com/news/new-laws-virginia-maryland-dc-2027-heres-what-changes",
+    "src": "FOX 5 DC"
+   },
+   {
+    "t": "Driver's ed required for new adult drivers",
+    "d": "First-time license applicants aged 18 to 20 must finish driver education and hold a learner's permit for at least 90 days.",
+    "bill": "HB 1224 / SB 396",
+    "u": "https://www.wric.com/news/politics/capitol-connection/new-laws-virginia-jan-1-2027/amp/",
+    "src": "WRIC ABC 8News"
+   },
+   {
+    "t": "Rideshare driver pay and deactivation rules",
+    "d": "Uber, Lyft and similar companies must give drivers weekly earnings summaries, itemized ride receipts, a deactivation appeal process and prompt payouts after deactivation.",
+    "bill": "HB 1270 (Ch. 1094)",
+    "u": "https://lis.blob.core.windows.net/files/1225317.HTML",
+    "src": "Virginia Legislative Information System"
+   },
+   {
+    "t": "PTSD workers' comp for police, firefighters",
+    "d": "Police officers and firefighters can claim workers' compensation for PTSD from listed traumatic events even without an accompanying physical injury.",
+    "bill": "HB 1313",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/virginia-new-laws/",
+    "src": "RecordingLaw (tracker citing Virginia LIS)"
+   },
+   {
+    "t": "Easier tenant repair complaints",
+    "d": "Tenants no longer have to pay back rent before filing a tenant's assertion over repairs, but must pay ongoing rent into court escrow.",
+    "bill": "HB 848",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/virginia-new-laws/",
+    "src": "RecordingLaw (tracker citing Virginia LIS)"
+   },
+   {
+    "t": "Later deadlines for mailed absentee ballots",
+    "d": "Postmarked absentee ballots count if received by 5 p.m. on the third day after the election, with later deadlines for ballot cures and provisional-ballot ID.",
+    "bill": "HB 82 / SB 58",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/virginia-new-laws/",
+    "src": "RecordingLaw (tracker citing Virginia LIS)"
+   }
+  ],
+  "VT": [
+   {
+    "t": "Minimum wage rises to $14.91",
+    "d": "The annual inflation adjustment raises Vermont's minimum wage to $14.91 an hour and the tipped wage to $7.46.",
+    "bill": "21 V.S.A. § 384 (indexed)",
+    "u": "https://www.wcax.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
+    "src": "WCAX"
+   },
+   {
+    "t": "Kids' online design code takes effect",
+    "d": "Online services likely used by minors must avoid designs causing compulsive use and can't use minors' data to personalize feeds; NetChoice has sued to block it.",
+    "bill": "Act 63 (S.69, 2025)",
+    "u": "https://mayerbrown.com/insights/publications/2026/11/vermonts-final-aadc-rules-what-changes-on-january-1-2027",
+    "src": "Mayer Brown"
+   },
+   {
+    "t": "Per-mile road fee for electric vehicles",
+    "d": "Battery electric vehicles pay 1.4 cents per mile driven, capped at $178, to replace lost gas tax revenue.",
+    "bill": "Act 168 (H.944, 2026)",
+    "u": "https://ljfo.vermont.gov/assets/Publications/2025-2026-House-Bills/H.944-Fiscal-Note-as-passed-GA.pdf",
+    "src": "Vermont Joint Fiscal Office"
+   },
+   {
+    "t": "Limits on toxic metals in baby food",
+    "d": "Bans selling baby food with arsenic, cadmium, lead or mercury above FDA limits and requires testing, labeling and consumer information.",
+    "bill": "Act 110 (H.536, 2026)",
+    "u": "https://legislature.vermont.gov/assets/Legislative-Reports/2026-Act-Summary-Book.pdf",
+    "src": "Vermont Legislature"
+   },
+   {
+    "t": "Tougher rules and fees for data brokers",
+    "d": "Revises data broker registration, breach notice and disclosure rules, including higher registration requirements for companies selling personal information.",
+    "bill": "Act 138 (H.211, 2026)",
+    "u": "https://legislature.vermont.gov/bill/status/2026/H.211",
+    "src": "Vermont Legislature"
+   },
+   {
+    "t": "Limits on restraining and secluding children in custody",
+    "d": "New rules restrict restraint, seclusion and transport practices for children in state custody or DCF-licensed programs.",
+    "bill": "Act 136 (H.657, 2026)",
+    "u": "https://legislature.vermont.gov/bill/status/2026/H.657",
+    "src": "Vermont Legislature"
+   },
+   {
+    "t": "Freestanding birth centers must be licensed",
+    "d": "Creates a state licensing system for freestanding birth centers, with applications, inspections and revocation rules, effective Jan. 1, 2027 or when rules take effect.",
+    "bill": "Act 19 (S.18, 2025)",
+    "u": "https://legislature.vermont.gov/bill/status/2026/S.18",
+    "src": "Vermont Legislature"
+   },
+   {
+    "t": "Franchise status disclosed in state filings",
+    "d": "Franchisors and franchisees doing business in Vermont must say so when filing registrations and reports with the Secretary of State.",
+    "bill": "Act 82 (H.733, 2026)",
+    "u": "https://legislature.vermont.gov/assets/Legislative-Reports/2026-Act-Summary-Book.pdf",
+    "src": "Vermont Legislature"
+   },
+   {
+    "t": "Ban on taking wild reptiles and amphibians",
+    "d": "Bars intentionally taking reptiles or amphibians in Vermont unless allowed by Fish and Wildlife Department rules.",
+    "bill": "Act 47 (H.231, 2025)",
+    "u": "https://legislature.vermont.gov/assets/Legislative-Reports/2025_Act_Summary_book-v2.pdf",
+    "src": "Vermont Legislature"
+   }
+  ],
+  "WA": [
+   {
+    "t": "Minimum wage rises to $17.73",
+    "d": "The statewide minimum wage goes from $17.13 to $17.73 an hour under the annual inflation adjustment; 14- and 15-year-olds get $15.07.",
+    "bill": "",
+    "u": "https://www.kiro7.com/news/local/new-washington-laws-2027-higher-minimum-wages-changes-drivers-renters-workers/LSSUOUDJVZHZ3AD476SBR6SYNY/",
+    "src": "KIRO 7"
+   },
+   {
+    "t": "Paid leave premium rises to 1.2%",
+    "d": "The paid family and medical leave premium rises to 1.2% of gross wages from 1.13%, and updated job-restoration rules apply to employers with 15 or more workers.",
+    "bill": "",
+    "u": "https://www.fox13seattle.com/news/new-2027-wa-laws",
+    "src": "FOX 13 Seattle"
+   },
+   {
+    "t": "Pregnancy and lactation accommodations for all employers",
+    "d": "Employers of every size must give pregnancy and lactation accommodations, including paid lactation breaks, and can't demand written proof for lifting limits.",
+    "bill": "SB 5217 / SB 6014",
+    "u": "https://www.fox13seattle.com/news/new-2027-wa-laws",
+    "src": "FOX 13 Seattle"
+   },
+   {
+    "t": "Higher salary floor for overtime exemption",
+    "d": "Exempt salaried workers must earn at least $92,196 a year at employers with 51+ workers, or $82,976 at smaller ones, to be denied overtime.",
+    "bill": "",
+    "u": "https://www.kiro7.com/news/local/new-washington-laws-2027-higher-minimum-wages-changes-drivers-renters-workers/LSSUOUDJVZHZ3AD476SBR6SYNY/",
+    "src": "KIRO 7"
+   },
+   {
+    "t": "Fair Chance Act covers small employers",
+    "d": "Limits on asking about criminal records before a conditional job offer, and on blanket record exclusions, extend to employers with fewer than 15 employees.",
+    "bill": "HB 1747",
+    "u": "https://www.fox13seattle.com/news/new-2027-wa-laws",
+    "src": "FOX 13 Seattle"
+   },
+   {
+    "t": "Rules for AI companion chatbots",
+    "d": "Chatbot operators must disclose the bot isn't human, follow suicide and self-harm response protocols, and add protections for minors; violations are consumer-protection offenses.",
+    "bill": "ESHB 2225",
+    "u": "https://www.fox13seattle.com/news/new-2027-wa-laws",
+    "src": "FOX 13 Seattle"
+   },
+   {
+    "t": "Driver's ed required for 18-year-olds",
+    "d": "New drivers aged 18 must complete driver education before getting a license, with the exempt age rising each year until everyone under 22 is covered in 2030.",
+    "bill": "HB 1878",
+    "u": "https://www.fox13seattle.com/news/new-2027-wa-laws",
+    "src": "FOX 13 Seattle"
+   },
+   {
+    "t": "Renters can refuse smart locks",
+    "d": "Landlords must offer a non-app, non-biometric entry option on request, disclose the lock system's privacy policy and limit the data collected.",
+    "bill": "ESSB 5937",
+    "u": "https://www.fox13seattle.com/news/new-2027-wa-laws",
+    "src": "FOX 13 Seattle"
+   },
+   {
+    "t": "New real estate excise tax brackets",
+    "d": "Home-sale excise tax brackets are adjusted: 1.1% up to $551,000, 1.28% to $1.551 million, 2.75% to $3.051 million, and 3% above.",
+    "bill": "",
+    "u": "https://www.fox13seattle.com/news/new-2027-wa-laws",
+    "src": "FOX 13 Seattle"
+   },
+   {
+    "t": "Higher pay rates for rideshare drivers",
+    "d": "Minimum per-minute, per-mile and per-trip pay for Uber and Lyft drivers rises, both in Seattle and statewide.",
+    "bill": "",
+    "u": "https://www.kiro7.com/news/local/new-washington-laws-2027-higher-minimum-wages-changes-drivers-renters-workers/LSSUOUDJVZHZ3AD476SBR6SYNY/",
+    "src": "KIRO 7"
+   }
+  ],
+  "WI": [
+   {
+    "t": "Wider consumer protection and small claims",
+    "d": "The Wisconsin Consumer Act covers transactions up to $50,000 instead of $25,000, and the small claims court limit rises from $10,000 to $15,000.",
+    "bill": "2025 Act 105 (SB 787)",
+    "u": "https://www.wisbank.com/wp-content/uploads/2026/03/March-2026-Compliance-Journal.pdf",
+    "src": "Wisconsin Bankers Association"
+   },
+   {
+    "t": "New rules for home listings and AI photos",
+    "d": "Homes listed for sale must be publicly marketed unless owners opt out, agents must disclose AI-altered photos, and firm-to-firm broker payments are restricted.",
+    "bill": "2025 Act 69 (AB 456)",
+    "u": "https://www.wisbank.com/wp-content/uploads/2026/03/March-2026-Compliance-Journal.pdf",
+    "src": "Wisconsin Bankers Association"
+   },
+   {
+    "t": "Higher workers' comp disability benefit",
+    "d": "For permanent partial disability injuries on or after this date, the maximum weekly workers' compensation benefit rises to $462 from $454.",
+    "bill": "2025 Act 145 (AB 651)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/wisconsin-new-laws/",
+    "src": "RecordingLaw (tracker citing Wisconsin LRB)"
+   }
+  ],
+  "WV": [
+   {
+    "t": "No surprise bills for ground ambulances",
+    "d": "Insurers must pay out-of-network ground ambulances directly, capped at 200% of Medicare or billed charges, and patients can't be balance-billed beyond normal cost-sharing.",
+    "bill": "SB 645",
+    "u": "https://blog.wvlegislature.gov/headline/2026/03/31/2026-completed-legislation-part-5/",
+    "src": "West Virginia Legislature"
+   },
+   {
+    "t": "Stricter voter residency rules",
+    "d": "Voters must be legal residents where they vote, and election officials can challenge a registrant's residency and decline registrations that aren't proven within 30 days.",
+    "bill": "SB 59",
+    "u": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=59&year=2026&sessiontype=RS&btype=bill",
+    "src": "West Virginia Legislature"
+   },
+   {
+    "t": "Insurance must cover chemo scalp cooling",
+    "d": "Health plans that cover chemotherapy must cover scalp cooling to reduce hair loss for 2027 policies, with normal deductibles and copays.",
+    "bill": "HB 4089",
+    "u": "https://wvmetronews.com/2026/06/08/new-law-takes-effect-mandating-health-insurance-coverage-for-scalp-cooling-systems-to-help-cancer-patients/",
+    "src": "WV MetroNews"
+   },
+   {
+    "t": "Local limits on backyard homes voided",
+    "d": "City and town rules that conflict with the new statewide accessory dwelling unit law become invalid, easing limits on size, parking and fees.",
+    "bill": "SB 659",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/west-virginia-new-laws/",
+    "src": "RecordingLaw (tracker citing WV Legislature)"
+   },
+   {
+    "t": "Limits on voting from overseas",
+    "d": "Citizens abroad who never lived in West Virginia can't vote in state or local elections there; some may vote by mail in federal races only.",
+    "bill": "HB 5401",
+    "u": "https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5401&year=2026&sessiontype=RS&btype=bill",
+    "src": "West Virginia Legislature"
+   },
+   {
+    "t": "Campaign donor addresses kept private",
+    "d": "Contributors' home addresses and employers, and treasurers' addresses, are kept out of public campaign finance records filed on or after this date.",
+    "bill": "SB 640",
+    "u": "https://blog.wvlegislature.gov/headline/2026/03/31/2026-completed-legislation-part-5/",
+    "src": "West Virginia Legislature"
+   },
+   {
+    "t": "Refunds when state permits run late",
+    "d": "State permitting agencies that miss their deadlines must refund the applicant's fees for applications filed through the online Permitting Dashboard.",
+    "bill": "HB 2002 (2025)",
+    "u": "https://www.recordinglaw.com/us-laws/new-laws/west-virginia-new-laws/",
+    "src": "RecordingLaw (tracker citing WV Legislature)"
+   },
+   {
+    "t": "Autism trust tax break ends",
+    "d": "The state income tax subtraction for contributions to a trust for a child with autism ends for tax periods starting on or after this date.",
+    "bill": "HB 5364",
+    "u": "https://code.wvlegislature.gov/signed_bills/2026/2026-RS-HB5364-SUB%20ENR_signed.pdf",
+    "src": "West Virginia Legislature"
+   },
+   {
+    "t": "Tax credit for short line railroads",
+    "d": "Creates a tax credit for short line railroad maintenance and new rail infrastructure, running through July 1, 2031.",
+    "bill": "SB 592",
+    "u": "https://blog.wvlegislature.gov/headline/2026/03/31/2026-completed-legislation-part-5/",
+    "src": "West Virginia Legislature"
+   }
+  ],
+  "WY": [
+   {
+    "t": "Tighter checks on welfare eligibility",
+    "d": "Adds citizenship and immigration checks, more data matching and limits on retroactive Medicaid for SNAP and Medicaid, and requires some hospitals to report patients' citizenship status in aggregate.",
+    "bill": "SF 106 (2026 Ch. 106)",
+    "u": "https://www.wyoleg.gov/2026/Digest/SF0106.pdf",
+    "src": "Wyoming Legislature"
+   },
+   {
+    "t": "Game and Fish land tax exemption",
+    "d": "Exempts specified Game and Fish Commission land from property tax and changes the special tax on commission property used for other purposes.",
+    "bill": "SF 26 (2026 Ch. 49)",
+    "u": "https://wyoleg.gov/2026/Enroll/SF0026.pdf",
+    "src": "Wyoming Legislature"
+   }
+  ]
+ }
+}
