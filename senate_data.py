@@ -162,7 +162,7 @@ ROSTER = [
  ("MA","Markey","Ed Markey","D","Re-elected 2026"),
  ("MI","Slotkin","Elissa Slotkin","D","Continuing"),
  ("MI","El-Sayed","Abdul El-Sayed","D","Senator-elect (succeeds Peters)"),
- ("MN","MN appointee","TBD — Klobuchar appointee","D (expected)","Gov.-elect Klobuchar will appoint her own successor (Jan 2027)"),
+ ("MN","MN appointee","TBD — Klobuchar appointee","D (expected)","Appointee named: Rep. Kelly Morrison (D), picked by Gov.-elect Klobuchar Dec 21, 2026; takes the seat when Klobuchar resigns in Jan 2027; special election Nov 2027"),
  ("MN","Flanagan","Peggy Flanagan","D","Senator-elect (succeeds Tina Smith)"),
  ("MS","Wicker","Roger Wicker","R","Continuing"),
  ("MS","Colom","Scott Colom","D","Senator-elect (flip; AP call Nov 11, 2026)"),

@@ -60,6 +60,7 @@ HOPE = [
    "ice": ["Lean support", "Backed Chicago's Welcoming City Ordinance limiting police help to ICE (2012); not a sensitive-locations rule.", W + "Rahm_Emanuel", ""],
    "roe": ["Lean support", "Had a 100% pro-choice voting record in Congress; no state-law action.", W + "Rahm_Emanuel", ""],
    "millionaire": ["Lean support", "Backed raising corporate and capital gains taxes on a South Carolina trip (Post and Courier paraphrase, Nov 18, 2026); federal, not a state millionaire's tax.", "https://www.yahoo.com/news/politics/articles/rahm-emanuel-says-sc-dems-100000485.html", ""],
+   "pubopt": ["Lean oppose", "Told a Washington Post columnist the idea of the government having 'its own insurance company is crazy' (Dec 21, 2026, via Common Dreams, Dec 22); federal, not a state public option.", "https://www.commondreams.org/news/rahm-emanuel-medicare-for-all", ""],
  }},
 ]
 

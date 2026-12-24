@@ -5481,5 +5481,74 @@
   "url": "https://dailysignal.com/2026/12/18/senate-dems-outline-plans-for-majority-but-are-light-on-specifics/",
   "why": "Weekly review, Dec 20 2026: stays Support; evidence only. Same stance. The recorded URL (ifttt.itbehere.com) is a weak aggregator I could not open (permission blocked); this is a named outlet with a newer statement. Keeps 'pledged'.",
   "note": "The same Dec 18 press conference also listed AI guardrails ('highest priority'), reversing the Medicaid cuts, restoring ACA credits, raising the minimum wage, and restraining the Iran war; all of these cells are already Support. Could not open the recorded forth.news URL (used for gerry/imm/ai) or the ifttt URL: both were permission-blocked, so they're unverified. Previous source: https://ifttt.itbehere.com/2026/11/15/schumer-jeffries-pledge-to-ban-stock-trading-by-members-of-congress/"
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "ai",
+  "new_stance": "Lean support",
+  "evidence": "Signed laws requiring AI training-data summaries (A6578) and provenance tags on AI content (S6954), but vetoed AI bills on news disclosure and hiring reports the same day (Dec 19, 2026).",
+  "url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-19/",
+  "hedge": "Vetoed a general AI accuracy-warning bill (S934A) on Nov 20, 2026 as 'one-size-fits-all', then the FAIR News Act (S8451) and an AI hiring-report bill (A9581) on Dec 19, 2026, the day she signed two AI transparency laws.",
+  "hedge_url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-19/",
+  "why": "Daily run, Dec 21 2026: stance unchanged (Lean support); evidence updated to her latest action, which cut both ways.",
+  "note": "Sources: New York Focus veto tracker, Dec 19, 2026 (link above; A6578 is Chapter 507; S6954 is Chapter 573, signed with amendments agreed); AI Brief, Dec 20, 2026, https://dailyaibrief.com/news/new-york-hochul-signs-ai-training-data-transparency-deepfake-provenance-laws-0aJgj9xo . She earlier signed the AI chatbot-toy ban S9408A (Nov 24, 2026) and minors' chatbot rules S9051B (Oct 28, 2026)."
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "utility",
+  "new_stance": "Lean support",
+  "evidence": "Signed, with changes agreed, bills barring shutoffs in extreme temperatures (S120) and having regulators weigh rates' economic impact (A2400), but vetoed a utility-penalties bill (Dec 19, 2026).",
+  "url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-19/",
+  "why": "Daily run, Dec 21 2026: stance unchanged (Lean support); evidence updated from her Jan 2026 State of the State to signed laws. Shutoff and rate-review rules, not a cap or freeze, and she vetoed S8908 the same day.",
+  "note": "Source: New York Focus veto tracker, Dec 19, 2026 (link above). S120 is Chapter 552 and A2400 is Chapter 488, both signed with chapter amendments to come. Vetoed the same day: S8908 (PSC civil penalties; she said the PSC needs 'enforcement discretion') and S1327 (payment-plan standards; 'largely duplicative')."
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "renter",
+  "new_stance": "Lean support",
+  "evidence": "Signed, with changes agreed, bills giving tenants 90 days to answer improvement rent hikes (S1461) and vetting mobile-home rent hikes over 3% (S228), but vetoed a ban on online rent-payment fees (Dec 19, 2026).",
+  "url": "https://nysfocus.com/interactives/2026-veto-watch/days/2026-12-19/",
+  "why": "Daily run, Dec 21 2026: stance unchanged (Lean support); evidence updated from her Jan 2026 State of the State to signed laws. Narrow tenant protections, and she vetoed a junk-fee ban the same day.",
+  "note": "Source: New York Focus veto tracker, Dec 19, 2026 (link above). S1461 is Chapter 557 and S228 is Chapter 553, both signed with chapter amendments to come. S947 (no fees for paying rent online or by ACH) was Veto 124; she said it 'could eliminate tenant access to payment methods.'"
+ },
+ {
+  "who": "Mikie Sherrill",
+  "key": "vouchers",
+  "new_stance": "Lean oppose",
+  "evidence": "Opted New Jersey into Trump's federal tax-credit scholarship program for 2027, which can fund private school tuition: 'we can keep more of our tax dollars here at home' (Dec 21, 2026).",
+  "url": "https://newjerseymonitor.com/2026/12/21/governor-sherrill-federal-scholarship-credits/",
+  "hedge": "Said on the 2025 campaign trail that vouchers 'all too often take funding dollars away from our public schools', then opted in for 2027 only, after saying since May she'd wait for the final rules (Dec 21, 2026).",
+  "hedge_url": "https://www.yahoo.com/news/politics/articles/sherrill-campaigned-against-vouchers-now-031430701.html",
+  "why": "Daily run, Dec 22 2026: Lean support → Lean oppose. Opting in is an action against the measure (Shapiro, Lamont precedent); a Lean because it's the federal tax-credit program, not a state voucher law (Spanberger precedent). The old Lean rested only on her K-12 funding budget, with no voucher statement. Self-started written statement; her base (teachers' unions, Education Law Center) objected.",
+  "note": "Sources: New Jersey Monitor, Dec 21, 2026 (link above); NJ.com via Yahoo, Dec 21, 2026 (hedge link; first year only, she 'would have to opt in again for 2028'). New Jersey Globe first reported it Dec 20."
+ },
+ {
+  "who": "Josh Green",
+  "key": "rural",
+  "new_stance": "Support",
+  "evidence": "His 2027-29 budget proposes nearly $100M to sustain public hospitals and rural health care access, incl. regional Hawaii Health Systems Corp. facilities, plus $15M a year for health-worker loan repayment (Dec 21, 2026).",
+  "url": "https://www.hawaiinewsnow.com/2026/12/22/green-proposes-hawaii-budget-focused-affordability-disaster-preparedness/",
+  "why": "Daily run, Dec 22 2026: Lean support → Support. Self-started, specific budget proposal of direct state money for public and rural hospitals (the measure itself), going past the old cell's federal Rural Health Transformation funds (Jan 2026). Ferguson datactr precedent for a budget proposal; unlike Spanberger's clinic-only money.",
+  "note": "Sources: Hawaii News Now, Dec 21, 2026 (link above; 'Nearly $100 million to sustain public hospitals and rural healthcare access statewide'; also ~$3M a year for ambulances and $12M a year for adult mental health); Honolulu Civil Beat/Yahoo, Dec 21, 2026, https://www.yahoo.com/news/politics/articles/gov-green-unveils-23-2b-032208224.html . A proposal; the Legislature acts from January."
+ },
+ {
+  "who": "Matt Meyer",
+  "key": "meddebt",
+  "new_stance": "Support",
+  "evidence": "Announced Delaware erased another $33.7M in medical debt for 15,577 residents through its Undue Medical Debt partnership, over $52.5M in all; signed SB 156 keeping medical debt off credit reports (Jul 2025) (Dec 22, 2026).",
+  "url": "https://news.delaware.gov/2026/12/22/governor-meyer-announces-33-7-million-in-medical-debt-eliminated-for-more-than-15000-delawareans/",
+  "why": "Daily run, Dec 23 2026: Unclear → Support. Actions on the measure itself, both halves: state-funded medical debt cancellation (second round, $500K state money) and a signed credit-report ban (SB 156, Jul 2025), which the old Unclear cell missed. Self-started release; Spanberger precedent for a debt-buying program.",
+  "note": "Source: Delaware news release, Dec 22, 2026 (link above): 'No Delawarean should go broke because they accessed the medical care they needed.' First round (Dec 2025) erased nearly $19M for over 18,000 people. The release also cites the July 2026 health package incl. SB 13 (hospital financial assistance standards)."
+ },
+ {
+  "who": "Maura Healey",
+  "key": "vouchers",
+  "new_stance": "Lean oppose",
+  "evidence": "Opted Massachusetts into Trump's federal tax-credit scholarship program, which can fund private school tuition, starting in 2028 if draft rules become final: 'This is not a rejection' of the credit (Dec 23, 2026).",
+  "url": "https://www.cbsnews.com/boston/news/federal-scholarship-tax-credit-massachusetts-opt-in/",
+  "hedge": "At the Oct 8, 2026 debate she brushed the program off ('A federal tax credit is not an education plan') and tied it to Project 2025, then opted in, delayed to 2028 and conditioned on the final regulations (Dec 23, 2026).",
+  "hedge_url": "https://www.massdailynews.com/2026/12/23/healey-trump-school-scholarship-tax-credit-massachusetts-minogue",
+  "why": "Daily run, Dec 24 2026: Unclear → Lean oppose. Opting in is an action against the measure (Shapiro, Lamont, Sherrill precedent); a Lean because it's the federal tax-credit program, not a state voucher law (Spanberger precedent). Self-started Substack post; her base (Massachusetts Teachers Association, dozens of lawmakers) had urged her to reject it.",
+  "note": "Sources: CBS Boston, Dec 23, 2026 (link above; 'I am opting in because, based on what we know today, if the draft regulations become final'; MTA: 'a reduction in public dollars for public schools'); Mass Daily News, Dec 23, 2026 (hedge link; state portal for scholarship groups by spring 2027); Boston Globe, Dec 23, 2026, https://www.bostonglobe.com/2026/12/23/metro/healey-opts-in-federal-scholarship-tax-credit/ ."
  }
 ]
