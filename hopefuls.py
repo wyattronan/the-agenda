@@ -174,6 +174,12 @@ R3B = {
   ]
  },
  "Rahm Emanuel": {
+  "fil": [
+   "Lean support",
+   "Called the filibuster status quo 'unacceptable' on Meet the Press and laid out four fixes, from abolition to a three-filibuster cap per senator, without committing to one (Dec 13, 2026).",
+   "https://political.org/2026/12/13/rahm-emanuel-calls-senate-filibuster-status-quo-unacceptable-lays-out-four-reform-options/",
+   ""
+  ],
   "schools": [
    "Lean support",
    "As mayor, ended Chicago's shortest-in-nation school day, a change that sparked the 2012 teachers strike; not a funding change.",
@@ -224,6 +230,12 @@ R3B = {
   ]
  },
  "Kamala Harris": {
+  "medicaid": [
+   "Lean support",
+   "Called for reversing Trump's Medicaid cuts as part of the new Democratic majorities' health agenda, on the Parnas Perspective podcast (Dec 16, 2026; reporter's paraphrase).",
+   "https://www.yahoo.com/news/politics/articles/kamala-harris-says-she-actively-014240262.html",
+   ""
+  ],
   "schools": [
    "Lean support",
    "2024 plan touted 'the largest investment in public education' (federal aid) but proposed no new K-12 funding (Sep 2024).",
