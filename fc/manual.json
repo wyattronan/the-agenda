@@ -5559,5 +5559,844 @@
   "url": "https://www.yahoo.com/news/politics/articles/hochul-signs-data-center-moratorium-150152636.html",
   "why": "Daily run, Dec 25 2026: stance unchanged (Support); evidence updated from Executive Order 62 (Jul 2026) to the signed law, an action on the measure itself. Self-started approval memo and statement ('these companies will have to pay their own electric bills').",
   "note": "Sources: POLITICO via Yahoo News, Dec 24, 2026 (link above; signed Wednesday, Dec 23; approval memo: 'I am proud to have partnered with the Legislature to strengthen this law' and 'many parts of this bill were duplicative and needed amended'); FingerLakes1, Dec 24, 2026, https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/ (A11560 is Chapter 595 of 2026; the agreed terms need a chapter-amendment bill in January: 36 MW threshold for hearings and community-benefit agreements, $1M per MW community fund, 70% renewable by 2040 for 20 MW+, a separate utility rate class by Jun 2030). Confirms what the Dec 24 run flagged from financialmarkets.com. No hedge added: she narrowed parts of the bill but didn't take the other side."
+ },
+ {
+  "who": "Mark Kelly",
+  "key": "ice",
+  "new_stance": "Support",
+  "evidence": "Co-introduced the Stop Excessive Force in Immigration Act with Gallego, limiting ICE masks and requiring clear ID and body cameras (Jan 15, 2026); voted no on $70B ICE/CBP bill (Jun 5, 2026).",
+  "url": "https://www.gallego.senate.gov/?p=10244",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stance unchanged. Replaces a Fox News roundup of caucus demands with his own sponsorship, which engages masks, ID and cameras directly.",
+  "note": "Source: Gallego press release, Jan 15, 2026: 'Gallego, Kelly Introduce Bicameral Bill to Increase ICE Accountability'. Kelly's own copy (kelly.senate.gov/?p=85105) appeared in search but wasn't opened. No warrant provision."
+ },
+ {
+  "who": "Ruben Gallego",
+  "key": "ice",
+  "new_stance": "Support",
+  "evidence": "Introduced the Stop Excessive Force in Immigration Act with Kelly, limiting ICE masks and requiring clear ID and body cameras (Jan 15, 2026); voted no on $70B ICE/CBP bill (Jun 5, 2026).",
+  "url": "https://www.gallego.senate.gov/?p=10244",
+  "why": "Weekly run, Dec 27 2026: Lean support → Support. His own sponsored bill covers masks, visible ID and body cameras, core parts of the measure, and nothing points the other way. Self-started, specific: initiative 1.0 × specificity 1.0. No warrant or right-to-sue provision, but sponsorship of the core limits is an explicit commitment.",
+  "note": "Source: Gallego press release, Jan 15, 2026 (opened): bill 'Limits the use of face masks', requires body-worn cameras. House companion by Reps. Peters, Goldman, Krishnamoorthi."
+ },
+ {
+  "who": "Chris Murphy",
+  "key": "fil",
+  "new_stance": "Lean support",
+  "evidence": "Said rules should let both parties pass their agenda with 50 votes, though he'd prefer reform such as a talking filibuster first (Jul 3, 2026).",
+  "url": "https://www.mediaite.com/politics/chris-murphy-insists-dems-must-nuke-the-filibuster-or-nobody-is-going-to-vote-for-us-ever-again/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stance unchanged. Replaces a Jan 2022 vote and 'no 2025-26 statement found' with a 2026 statement. Self-started podcast remarks, specific, to a friendly audience: about 1.0 × 1.0 × 0.5. Reform-first rather than outright elimination, so still Lean.",
+  "note": "Source: Mediaite, Jul 3, 2026, on the Nobody Knows Anything podcast: 'prefer the idea of reform first'."
+ },
+ {
+  "who": "Tammy Duckworth",
+  "key": "iran",
+  "new_stance": "Support",
+  "evidence": "Sought a floor vote on her amendment cutting off funds for offensive Iran operations until Congress authorizes the war (Dec 11, 2026); sponsored an Iran war powers resolution (Apr 2026).",
+  "url": "https://www.commondreams.org/news/duckworth-announces-last-ditch-push-to-defund-iran-war-as-democratic-leaders-cave",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stance unchanged. The recorded evidence is only her Nov 19 vote. Her own self-started push to defund the war, made against her party leaders' stopgap, is stronger evidence: initiative 1.0 × specificity 1.0 × audience cost ~0.75. It uses the power of the purse rather than the War Powers Resolution itself, so the WPR sponsorship is kept in the text.",
+  "note": "Source: Common Dreams, Dec 11, 2026: 'I refuse to be complicit.' Amendment details from her Jul 14, 2026 release (opened): halts offensive-operation funds until Congress authorizes. WPR sponsorship: her Apr 15, 2026 release title ('vote for her war powers resolution'), seen in search; S.J.Res.123 per Murphy's cell, not opened."
+ },
+ {
+  "who": "Barry Moore",
+  "key": "fil",
+  "new_stance": "Lean support",
+  "evidence": "Said on WVNN radio 'We need to nuke the filibuster' to pass Trump's agenda (Nov 12, 2025); later said ending or reforming it may be needed (Jan 2026 podcast).",
+  "url": "https://yellowhammernews.com/barry-moore-agrees-with-tuberville-we-need-to-nuke-the-filibuster",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Kept at Lean support, but with a stronger, verified source. Moore explicitly called for full elimination, which on its face is Support. Weighting: answering a host 0.7 × specific 1.0 × telling a friendly GOP radio audience what it wants 0.5 ≈ 0.35. His later remark ('ending or reforming') is softer. The reviewer may reasonably move this to Support.",
+  "note": "Source: Yellowhammer News, Nov 13, 2025 (opened): interview aired Nov 12, 2025 on The Yaffee Program. The later Alabama Gazette podcast page couldn't be opened (fetch blocked)."
+ },
+ {
+  "who": "TBD — Klobuchar appointee",
+  "key": "roe",
+  "new_stance": "Support",
+  "evidence": "Kelly Morrison cosponsored the Women's Health Protection Act of 2025 (H.R. 12) as a House member; an OB-GYN who made abortion rights central to her 2024 race (bill introduced Jun 24, 2025).",
+  "url": "https://fastdemocracy.com/bill/us/119/bills/USB00096647/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Support. Cosponsorship of the exact bill is an action.",
+  "note": "FastDemocracy lists 'Rep. Morrison, Kelly' as cosponsor of H.R. 12 (intro Jun 24, 2025); her exact cosponsor date not shown."
+ },
+ {
+  "who": "TBD — Klobuchar appointee",
+  "key": "ivf",
+  "new_stance": "Support",
+  "evidence": "Kelly Morrison cosponsored the Right to IVF Act of 2026 (H.R. 9941) in the House; also introduced the bipartisan Warrior Infertility Act on veterans' IVF (bill introduced Jul 23, 2026).",
+  "url": "https://fastdemocracy.com/bill-search/us/119/bills/USB00107170/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Support. Cosponsor of the House companion of the Right to IVF Act.",
+  "note": "FastDemocracy lists Morrison as cosponsor of H.R. 9941; veterans IVF bill: morrison.house.gov release Mar 12, 2026 (title from search listing)."
+ },
+ {
+  "who": "TBD — Klobuchar appointee",
+  "key": "aca",
+  "new_stance": "Support",
+  "evidence": "Kelly Morrison cosponsored the Protecting Health Care and Lowering Costs Act to permanently extend the enhanced ACA tax credits (Sep 11, 2025); urged Speaker Johnson to allow a clean extension vote (Dec 19, 2025).",
+  "url": "https://morrison.house.gov/media/press-releases/us-rep-kelly-morrison-introduces-bill-reverse-trumps-medicaid-cuts-and-stop",
+  "why": "Weekly run, Dec 27 2026: Unclear → Support. Cosponsorship plus repeated self-started floor pushes.",
+  "note": "Second source: https://morrison.house.gov/media/press-releases/us-rep-kelly-morrison-calls-out-backdoor-abortion-ban-republicans-health-care ('bring the bipartisan clean extension to the floor')."
+ },
+ {
+  "who": "TBD — Klobuchar appointee",
+  "key": "medicaid",
+  "new_stance": "Support",
+  "evidence": "Kelly Morrison cosponsored the Protecting Health Care and Lowering Costs Act to reverse the OBBBA Medicaid cuts, calling it 'the bare minimum' Congress should do (Sep 11, 2025).",
+  "url": "https://morrison.house.gov/media/press-releases/us-rep-kelly-morrison-introduces-bill-reverse-trumps-medicaid-cuts-and-stop",
+  "why": "Weekly run, Dec 27 2026: Unclear → Support. Cosponsored a repeal of the OBBBA Medicaid cuts; release doesn't name work requirements specifically, but the bill reverses the law's Medicaid provisions.",
+  "note": "Release Sep 11, 2025: 'the bare minimum of what we should be doing'."
+ },
+ {
+  "who": "TBD — Klobuchar appointee",
+  "key": "gun",
+  "new_stance": "Support",
+  "evidence": "Kelly Morrison original cosponsor of the Bipartisan Background Checks Act of 2025 (H.R. 18) requiring checks on nearly all gun sales (Jun 10, 2025).",
+  "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr18ih/html/BILLS-119hr18ih.htm",
+  "why": "Weekly run, Dec 27 2026: Unclear → Support. Original cosponsor of the House universal background check bill.",
+  "note": "Bill text header lists 'Ms. Morrison' among cosponsors. CNN (Dec 21, 2026) also says she backs a federal assault weapons ban and red flag law."
+ },
+ {
+  "who": "TBD — Klobuchar appointee",
+  "key": "stock",
+  "new_stance": "Support",
+  "evidence": "Kelly Morrison divested all individual stocks and signed the discharge petition to force a vote on the Restore Trust in Government Act banning lawmakers and the President from owning stocks (Apr 21, 2026).",
+  "url": "https://morrison.house.gov/media/press-releases/us-rep-kelly-morrison-divest-ownership-all-individual-stocks",
+  "why": "Weekly run, Dec 27 2026: Unclear → Support. Signing a discharge petition is an action; the House bill covers the President, like the Senate measure.",
+  "note": "Release Apr 21, 2026. See flag on NOTUS stock-purchase story."
+ },
+ {
+  "who": "TBD — Klobuchar appointee",
+  "key": "iran",
+  "new_stance": "Support",
+  "evidence": "Kelly Morrison cosponsored the No Funds for Iran War Act and says she has voted for every War Powers Resolution to end the Iran war (Jul 14, 2026).",
+  "url": "https://morrison.house.gov/media/press-releases/us-rep-kelly-morrison-cosponsors-bill-block-iran-war-funding",
+  "why": "Weekly run, Dec 27 2026: Unclear → Support. War Powers votes (per her own release) plus a funding cutoff cosponsorship.",
+  "note": "Release Jul 14, 2026: 'Not one dollar more for this illegal war.' Roll-call numbers not checked separately."
+ },
+ {
+  "who": "TBD — Klobuchar appointee",
+  "key": "ice",
+  "new_stance": "Lean support",
+  "evidence": "Kelly Morrison cosponsored the Ban Warehouse Detention Act barring ICE warehouse detention (Apr 30, 2026); voted no on DHS funding that failed to bring 'this lawless agency' under control (Jan 22, 2026).",
+  "url": "https://morrison.house.gov/media/press-releases/us-rep-kelly-morrison-cosponsors-bill-ban-ice-warehouse-detention-facilities",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. Real actions to rein in ICE, but none on the measure's specifics (masks, body cams, ID, warrants), so capped at Lean.",
+  "note": "DHS vote: https://morrison.house.gov/media/press-releases/us-rep-kelly-morrison-statement-dhs-funding-bill ('I am voting NO'). Also cosponsored impeachment articles against the DHS secretary (title from search listing)."
+ },
+ {
+  "who": "TBD — Klobuchar appointee",
+  "key": "tariff",
+  "new_stance": "Lean support",
+  "evidence": "Kelly Morrison introduced the Small Business Liberation Act with Rep. Pappas to exempt small businesses from Trump's tariffs (Jun 12, 2025); has spoken out against the tariffs (CNN, Dec 21, 2026).",
+  "url": "https://www.dakotanewsnow.com/2026/12/21/heres-who-minnesota-gov-elect-amy-klobuchar-is-appointing-replace-her-senate/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. A narrower exemption bill, not ending the emergencies/Trade Review Act, so capped at Lean.",
+  "note": "Small Business Liberation Act listed on morrison.house.gov press page (Jun 12, 2025): https://morrison.house.gov/media/press-releases?page=1"
+ },
+ {
+  "who": "TBD — Klobuchar appointee",
+  "key": "snap",
+  "new_stance": "Lean support",
+  "evidence": "Kelly Morrison spoke out against the OBBBA's cuts to Medicaid and food assistance (CNN profile, Dec 21, 2026).",
+  "url": "https://www.dakotanewsnow.com/2026/12/21/heres-who-minnesota-gov-elect-amy-klobuchar-is-appointing-replace-her-senate/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. Opposed the cuts (reporter's summary) but no repeal bill or vote found, so Lean.",
+  "note": "CNN wire on Dakota News Now, Dec 21, 2026; reporter paraphrase, no direct quote."
+ },
+ {
+  "who": "Juliana Stratton",
+  "key": "gun",
+  "new_stance": "Lean support",
+  "evidence": "Said she wants to bring Illinois-style gun laws, including its assault weapons ban, to Washington in outlining her Senate platform (Jul 20, 2025).",
+  "url": "https://ontheissues.org/Domestic/Juliana_Stratton_Gun_Control.htm",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. A related but different gun-safety policy (assault weapons ban, not universal background checks), so capped at Lean. Self-started, specific.",
+  "note": "OnTheIssues citing Windy City Times, Jul 20, 2025: 'continue to do that kind of work in D.C.' Giffords endorsement page (https://giffords.org/candidates/juliana-stratton-2/) also cites assault-weapon and ghost-gun bans; neither mentions background checks."
+ },
+ {
+  "who": "Chuck Grassley",
+  "key": "drugneg",
+  "new_stance": "Lean support",
+  "evidence": "Chaired a Judiciary hearing pressing his PBM accountability and drug-competition bills, saying Congress needs a way to hold PBMs accountable (Nov 17, 2026); original cosponsor of the PBM Price Transparency and Accountability Act (Dec 4, 2025).",
+  "url": "https://www.judiciary.senate.gov/press/rep/releases/judiciary-committee-witnesses-urge-congress-to-pass-grassley-backed-bills-to-lower-prescription-drug-costs-echo-grassleys-calls-for-pbm-transparency-and-accountability",
+  "why": "Weekly run, Dec 27 2026: Lean oppose → Lean support. His latest actions (cosponsorship, hearing) push the PBM part of the measure; his earlier vote against the IRA's Medicare negotiation conflicts, so it stays a Lean. Self-started and specific, but only one of three parts of the measure.",
+  "note": "Judiciary release Nov 17, 2026: 'hold these PBMs accountable.' Cosponsorship: https://www.grassley.senate.gov/news/news-releases/key-grassley-provisions-included-in-new-bipartisan-legislation-to-lower-prescription-drug-costs-and-make-health-care-more-affordable (Dec 4, 2025). Reviewer: last week's evidence used only the 2022 IRA vote.",
+  "hedge": "Leads on PBM reform (2025-26) but voted against Medicare drug-price negotiation in the IRA (Aug 7, 2022); backs only the PBM part.",
+  "hedge_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00325.htm"
+ },
+ {
+  "who": "Elizabeth Warren",
+  "key": "gerry",
+  "new_stance": "Support",
+  "evidence": "As incoming No. 3 Democrat and Banking chair, named ending gerrymandering among the new majority's priorities at the Democrats' 2027 agenda press conference (Dec 18, 2026).",
+  "url": "https://dailysignal.com/2026/12/18/senate-dems-outline-plans-for-majority-but-are-light-on-specifics/",
+  "why": "Weekly run, Dec 27 2026: Lean support → Support. A self-started commitment to end gerrymandering as a majority priority, on top of her 2022 Freedom to Vote vote. Reporter's paraphrase; no bill named, so the reviewer may prefer to keep Lean until a bill is cosponsored.",
+  "note": "Daily Signal/DCNF, Dec 18, 2026: Warren 'reiterated' a stock trading ban, student-debt relief and 'ending gerrymandering' (paraphrase, no direct quote)."
+ },
+ {
+  "who": "Ed Markey",
+  "key": "datactr",
+  "new_stance": "Support",
+  "evidence": "Released his Protecting Communities from Data Center Impacts Act, which would require data centers to pay for needed grid infrastructure and fund their own clean power (Jul 10, 2026); still pushing it (Dec 7, 2026).",
+  "url": "https://www.markey.senate.gov/news/press-releases/senator-markey-releases-the-ai-accountability-agenda-taking-power-back-from-big-tech",
+  "why": "Weekly run, Dec 27 2026: Lean support → Support. His own bill engages the core of the measure (data centers pay their grid costs), and he's kept pushing it since. It's a discussion draft, not yet formally introduced, so the reviewer may keep Lean until it gets a number.",
+  "note": "Markey release Jul 10, 2026: 'require data centers pay for necessary grid infrastructure.' The current Dec 7 evidence (Broadband Breakfast) mentions FERC certification and a federal floor for ratepayer protections."
+ },
+ {
+  "who": "Josh Hawley",
+  "key": "stock",
+  "new_stance": "Support",
+  "evidence": "Forced a Senate vote on his stock trading ban, which senators blocked (Dec 10, 2026); sponsor of the HONEST Act S.1498 covering members, the President and VP.",
+  "url": "https://www.hawley.senate.gov/press-releases/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Unchanged Support; a newer action supersedes the Jul 2025 committee vote.",
+  "note": "Seen only as a title on his press list ('Hawley Forces Vote on Stock Trading Ban, Senators Block It', Dec 10, 2026); release not opened, so the procedural form (UC request vs roll call) is unconfirmed."
+ },
+ {
+  "who": "Chris Van Hollen",
+  "key": "rural",
+  "new_stance": "Lean support",
+  "evidence": "Introduced the bipartisan 340B Rebate Model Delay Act with Sen. Hawley to protect rural hospitals (Dec 3, 2026); voted against the OBBBA and its Medicaid cuts (Jul 1, 2025).",
+  "url": "https://www.hawley.senate.gov/press-releases/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stays Lean support: a narrower rural-hospital bill (340B), not added funding or undoing the Medicaid cuts. Adds his own action to a vote-only cell.",
+  "note": "Seen as a title on Hawley's press list ('Hawley, Van Hollen Introduce Bipartisan Bill to Protect Rural Hospitals', Dec 3, 2026); release not opened."
+ },
+ {
+  "who": "Jacky Rosen",
+  "key": "stock",
+  "new_stance": "Lean support",
+  "evidence": "Cosponsored the ETHICS Act, banning members of Congress and their families from owning or trading individual stocks (May 24, 2024).",
+  "url": "https://rosen.senate.gov/es/?p=12792",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. Her own cosponsorship of a congressional stock-trading ban, but an older (118th Congress), narrower bill without President/VP coverage, so capped at Lean. She voted with all Democrats against cloture on the GOP Stop Insider Trading Act (Sep 30, 2026), which Democrats called too weak, so that vote doesn't conflict with backing a stronger ban.",
+  "note": "Source: Rosen press release (Spanish-language mirror of rosen.senate.gov), May 24, 2024: Rosen cosponsored the ETHICS Act. Context on the Sep 30, 2026 vote: https://www.newsweek.com/every-senate-democrat-just-voted-against-stock-trading-ban-heres-why-12508386 (from search result; page didn't open)."
+ },
+ {
+  "who": "Kirsten Gillibrand",
+  "key": "datactr",
+  "new_stance": "Lean support",
+  "evidence": "Said New Yorkers need 'ironclad guarantees' their energy bills won't spike from hyperscale data centers, praising Hochul's one-year moratorium (Jul 14, 2026).",
+  "url": "https://www.gillibrand.senate.gov/?p=39682",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. A self-started statement that engages the bill-impact goal, but it backs a state moratorium and names no federal mechanism making data centers pay their own costs or capping rates, so Lean.",
+  "note": "Source: Gillibrand press release, Jul 14, 2026, 'Gillibrand Statement On New York State Data Center Moratorium'."
+ },
+ {
+  "who": "Kirsten Gillibrand",
+  "key": "fil",
+  "new_stance": "Lean support",
+  "hedge": "Said she has long backed changing the 60-vote rule but now says Democrats 'may be able to deliver… by building consensus too' (CNN interview, c. Dec 13, 2026).",
+  "hedge_url": "https://keyt.com/politics/cnn-us-politics/2026/12/13/every-states-on-the-table-kirsten-gillibrand-on-2028-strategy-schumers-retirement-and-aoc/",
+  "why": "Weekly run, Dec 27 2026: hedge added, stance unchanged. Now that Democrats hold the majority, she is softening a long-held pro-reform position. Stance stays Lean support (2022 rules vote plus her own claim of long support). Page shows no explicit date; the URL path is dated Dec 13, 2026."
+ },
+ {
+  "who": "Kirsten Gillibrand",
+  "key": "pubopt",
+  "new_stance": "Support",
+  "evidence": "Pushed her Medicare at 50 Act, letting people aged 50-64 buy into Medicare, and called for reversing the OBBBA Medicaid cuts (Dec 2, 2026); cosponsor of S.5700 (Nov 13, 2026).",
+  "url": "https://www.wcax.com/2026/12/02/gillibrand-calls-reversal-medicaid-cuts-expanded-medicare-access/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stance unchanged; adds a newer self-started statement. WCAX calls it 'her' Medicare at 50 Act, while the cell cites Reed's release for S.5700; she may be a co-lead.",
+  "note": "Source: WCAX, Dec 2, 2026."
+ },
+ {
+  "who": "Ted Budd",
+  "key": "ice",
+  "new_stance": "Lean oppose",
+  "hedge": "Called for ICE and Border Patrol agents to wear body cameras and get more training, with tactics 'less visceral' (Jan 30, 2026), then voted for S.2's ICE funding with no new limits (Jun 5, 2026).",
+  "hedge_url": "https://www.wfae.org/politics/2026-01-30/sen-ted-budd-calls-for-changes-to-immigration-enforcement-votes-against-dhs-funding-bill",
+  "why": "Weekly run, Dec 27 2026: hedge added, stance unchanged. He has been on both sides. Stance stays Lean oppose because the latest action, the S.2 vote, governs. His Jan 2026 call engaged one of the measure's limits (body cameras) at some cost with a GOP audience. He voted against the Jan DHS funding bill, though 'in part' over abortion and trans-care funding."
+ },
+ {
+  "who": "Sherrod Brown",
+  "key": "pubopt",
+  "new_stance": "Support",
+  "evidence": "Said he still wants people over 50, police and firefighters to be able to buy into Medicare early (Dec 31, 2025); as senator introduced the Medicare at 50 Act for ages 50-64.",
+  "url": "https://www.wyso.org/2025-12-31/ohios-2026-us-senate-race-husted-brown-focus-in-on-health-care-cost",
+  "why": "Weekly run, Dec 27 2026: Unclear → Support. A Medicare buy-in is exactly this measure. He sponsored the bill as senator and reaffirmed it as a 2026 candidate, unprompted and on the record.",
+  "note": "Source: WYSO, Dec 31, 2025. Bill: https://votesmart.org/public-statement/1522351/brown-introduces-medicare-at-50-act (VoteSmart copy, undated; says 'reintroduced today')."
+ },
+ {
+  "who": "James Lankford",
+  "key": "drugneg",
+  "new_stance": "Lean support",
+  "evidence": "Touted pharmacy benefit manager reform as an Oklahoma priority he secured in the FY26 funding package passed by the Senate (Jan 30, 2026).",
+  "url": "https://www.lankford.senate.gov/?p=16570",
+  "why": "Weekly run, Dec 27 2026: Lean oppose → Lean support. Reining in PBMs is one of the measure's three parts, and his own self-started release claims credit for it. That is a narrower, related piece and more recent than his 2022 vote against the IRA's Medicare negotiation, so it's softened to Lean, with a hedge for the IRA vote. Other GOP senators who voted for the same Jan 2026 package (e.g., Fischer, Hoeven, Cramer, all Lean oppose on IRA votes) may merit a look for consistency, but only Lankford's own claim is recorded here.",
+  "note": "Source: Lankford press release, Jan 30, 2026. Lists 'pharmacy benefit manager reform' among priorities; specific PBM provisions not detailed on the page.",
+  "hedge": "Voted against the Inflation Reduction Act, which created Medicare drug-price negotiation (Aug 7, 2022), while later claiming credit for PBM reform (Jan 30, 2026).",
+  "hedge_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00325.htm"
+ },
+ {
+  "who": "Ron Wyden",
+  "key": "m4a",
+  "new_stance": "Support",
+  "evidence": "Joined Sanders at a press conference backing the Medicare for All bill to be reintroduced early next year, calling it 'bold and it's needed' (Dec 9, 2026); cosponsor of S.1506 (Sep 2026).",
+  "url": "https://opb.org/article/2026/12/10/medicare-for-all-ron-wyden-oregon-bernie-sanders-politics",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stance unchanged. Adds a newer, self-started public commitment from the incoming Finance chair, which strengthens the Support.",
+  "note": "Source: OPB, Dec 10, 2026 (press conference Dec 9)."
+ },
+ {
+  "who": "John Fetterman",
+  "key": "ice",
+  "new_stance": "Lean support",
+  "evidence": "Voted NO on S.2, the $70B ICE/CBP reconciliation bill passed with no new limits on agents (Jun 5, 2026), after calling ICE's Minneapolis tactics wrong (Jan 2026).",
+  "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00163.htm",
+  "why": "Weekly run, Dec 27 2026: Mixed → Lean support under the most-recent-action rule. His latest action, the NO vote on S.2, points toward limits (other Democrats' ice cells count that vote as support). His earlier refusal to risk a shutdown to block ICE funding (Jan 2026) conflicts, so softened to Lean. Mixed applies only when the latest action is itself mixed, and it isn't here. Hedge carries the Jan 2026 stance.",
+  "note": "Vote URL is from the existing cell; I didn't re-open it (senate.gov fetches blocked by permissions).",
+  "hedge": "Called ICE's Minneapolis tactics wrong but refused to risk a shutdown to block ICE funding (Jan 2026).",
+  "hedge_url": "https://wjla.com/news/nation-world/pennsylvania-democratic-senator-john-fetterman-says-he-wont-risk-partial-government-shutdown-to-block-ice-homeland-security-funding"
+ },
+ {
+  "who": "Jack Reed",
+  "key": "fil",
+  "new_stance": "Lean support",
+  "evidence": "Said filibuster reform 'should be studied' in a Washington Examiner hallway tally, listed as open to reform; voted to change the rules in 2022 (Dec 7, 2026).",
+  "url": "https://www.denvergazette.com/2026/12/07/where-every-senate-democrat-stands-on-the-filibuster/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stays Lean support. Newer statement replaces the 'no 2025-26 statement found' text. Answer to a question, about the policy, mixed audience (0.7×1×0.75); open to reform, not committed to ending it. Yahoo/Washington Examiner (Dec 16) also lists him among five Democrats who 'signaled openness to reform'.",
+  "note": "Source: Denver Gazette republishing Washington Examiner tally, Dec 7, 2026: 'I think it should be studied.' Quote is undated in the piece (hallway interviews the week before).",
+  "hedge": "Voted in 2022 to change the rules for voting rights but now says only that reform 'should be studied' (Dec 2026).",
+  "hedge_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00010.htm"
+ },
+ {
+  "who": "Sheldon Whitehouse",
+  "key": "fil",
+  "new_stance": "Lean support",
+  "hedge": "Voted in 2022 to change the rules but is now noncommittal, saying the conversation belongs 'among members' rather than in the press (Dec 2026).",
+  "hedge_url": "https://www.denvergazette.com/2026/12/07/where-every-senate-democrat-stands-on-the-filibuster/",
+  "why": "Weekly run, Dec 27 2026: hedge added, stance unchanged. Washington Examiner tally (Dec 7, 2026) lists Whitehouse as noncommittal. Prompted answer. Doesn't reverse the 2022 vote, so Lean support stays, but the position is soft."
+ },
+ {
+  "who": "John Thune",
+  "key": "fil",
+  "new_stance": "Oppose",
+  "evidence": "Said Republicans are 'not going to hand them the keys' and warned that ending the filibuster would 'permanently change the country' (Dec 1, 2026).",
+  "url": "https://twitchy.com/brettt/2026/12/02/john-thune-pleads-with-democrats-not-to-nuke-the-filibuster-n2434981",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stays Oppose. Newer, more specific statement replaces the Mar 2026 quote, whose recorded source URL is a Nov 2025 article (see flag). Asked by reporters, engages the policy. Also: The Hill, 'John Thune warns ending the Senate filibuster would blow up the chamber' (podcast, ~Dec 9, 2026; page didn't open).",
+  "note": "Source: Twitchy, Dec 2, 2026, quoting Thune's remarks to reporters on Tue Dec 1. The 'permanently change' line comes via an X post, not a transcript. Better source if reachable: https://thehill.com/homenews/senate/6270269-john-thune-filibuster-warning/ (from search result; page didn't open)."
+ },
+ {
+  "who": "Mike Lee",
+  "key": "pro",
+  "new_stance": "Lean oppose",
+  "evidence": "Introduced the Protecting American Jobs Act, stripping the NLRB of power to prosecute and decide unfair-labor-practice cases (Jul 31, 2025).",
+  "url": "https://www.lee.senate.gov/2025/7/lee-introduces-protecting-american-jobs-act",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean oppose. Self-started sponsorship that weakens the NLRB enforcement the PRO Act would strengthen. A related but different bill, so capped at Lean. He also introduced the No Union Time on the Taxpayer's Dime Act (Apr 2025).",
+  "note": "Source: Lee press release, Jul 31, 2025: 'The NLRB should never be allowed to adjudicate the very cases it is prosecuting.'"
+ },
+ {
+  "who": "Mike Lee",
+  "key": "equality",
+  "new_stance": "Lean oppose",
+  "evidence": "Voted against the Respect for Marriage Act after his religious-liberty amendment failed, warning of lost tax-exempt status for objectors (Nov 29, 2022, passed 61-36).",
+  "url": "https://www.ksl.com/article/50528536/utah-sens-lee-romney-divided-in-vote-as-senate-passes-respect-for-marriage-act",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean oppose. A vote against a related LGBTQ civil-rights bill, on the same religious-liberty grounds used against the Equality Act. A different bill, so capped at Lean.",
+  "note": "Source: KSL, Nov 29, 2022: called it 'a discouraging development' for religious free exercise."
+ },
+ {
+  "who": "Mike Lee",
+  "key": "tariff",
+  "new_stance": "Lean oppose",
+  "evidence": "Voted against ending the Brazil tariff emergency (Oct 28 2025, 52–48), though he had sponsored bills requiring Congress to approve tariffs (2017–2021).",
+  "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00594.htm",
+  "why": "Weekly run, Dec 27 2026: Oppose → Lean oppose (judgment call for the reviewer). Latest action is the Oct 2025 vote against, but an earlier action points the other way: he sponsored the Global Trade Accountability Act (2017, 2019, Mar 11 2021), requiring both chambers to approve any unilateral tariff. That is the core of the Trade Review Act. Standing rule: follow the latest action, softened to a Lean when an earlier action conflicts. No 2025-26 reintroduction found (Cato, Nov 30, 2026 history mentions only the 2017 version).",
+  "note": "Source: Lee release, Mar 11, 2021: 'Congress has ceded far too much of its lawmaking power.'",
+  "hedge": "Sponsored bills requiring congressional approval of tariffs (2017–2021) but voted against ending Trump's tariff emergencies (Oct 2025).",
+  "hedge_url": "https://www.lee.senate.gov/2021/3/sen-lee-reintroduces-global-trade-accountability-act"
+ },
+ {
+  "who": "Mike Lee",
+  "key": "ice",
+  "new_stance": "Oppose",
+  "evidence": "Voted for $70B in ICE/CBP funding with no reforms (Jun 5 2026, 52-47), and posted, then deleted, 'Cartel hitmen wear masks… Leftists aren't complaining' amid the ICE mask fight (Feb 22, 2026).",
+  "url": "https://www.axios.com/local/salt-lake-city/2026/02/23/mike-lee-cartel-masks-ice-x-post-el-mencho",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stays Oppose, but the funding vote alone is capped at Lean oppose for every other Republican in this file. Oppose needs his own words, and the self-started, deleted X post mocking mask critics is the best found. If the reviewer finds the post too indirect (Axios says it 'appeared to compare' ICE masks to cartel masks), drop to Lean oppose for consistency.",
+  "note": "Source: Axios Salt Lake City, Feb 23, 2026; post since deleted. Office didn't respond."
+ },
+ {
+  "who": "John Curtis",
+  "key": "fil",
+  "new_stance": "Oppose",
+  "evidence": "Wrote in a WSJ op-ed that 'under no circumstance' will he support ending or altering the filibuster (Jul 30, 2026).",
+  "url": "https://www.deseret.com/politics/2026/07/30/john-curtis-defends-filibuster/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stays Oppose. Stronger and newer than the recorded Feb/Apr 2026 evidence: a self-started op-ed, specific, and costly with a GOP base pushing to nuke it (1.0×1.0×1.0).",
+  "note": "Source: Deseret News, Jul 30, 2026, on Curtis's WSJ op-ed: 'Under no circumstance will I support any effort.'"
+ },
+ {
+  "who": "Bernie Sanders",
+  "key": "fil",
+  "new_stance": "Support",
+  "hedge": "Called for ending the filibuster in 2020–2022 and voted to change the rules, but with a Democratic majority coming says 'I haven't reached an answer on it' (C-SPAN, Nov 10, 2026).",
+  "hedge_url": "https://www.denvergazette.com/2026/12/07/where-every-senate-democrat-stands-on-the-filibuster/",
+  "why": "Weekly run, Dec 27 2026: hedge added, stance unchanged. Washington Examiner tally (Denver Gazette, Dec 7) and Yahoo (Dec 16, 'a former reform proponent', listed noncommittal) both put Sanders in the noncommittal group. The newest words withdraw an explicit commitment, so the reviewer may want Support → Lean support. Support means 'explicit commitment', and he now explicitly declines one. No new action, so I left the stance and added the hedge."
+ },
+ {
+  "who": "Mark Warner",
+  "key": "fil",
+  "new_stance": "Lean support",
+  "evidence": "Voted Jan 19 2022 to change Senate rules to pass a voting-rights bill by simple majority; in Nov 2026 said Democrats shouldn't get rid of the filibuster (see hedge).",
+  "hedge": "Voted in 2022 to change the rules for voting-rights legislation but now says Democrats shouldn't get rid of the filibuster (Nov 18, 2026).",
+  "hedge_url": "https://www.denvergazette.com/2026/12/07/where-every-senate-democrat-stands-on-the-filibuster/",
+  "why": "Weekly run, Dec 27 2026: stays Lean support, evidence and hedge updated. His Nov 18 CNBC remark rejects elimination, but actions outrank words and his latest action is the 2022 rules vote, so the stance holds with a Hedging tag (Angus King precedent). Proposed Lean oppose is flagged for Wyatt.",
+  "note": "Sources: Denver Gazette/Washington Examiner tally, Dec 7, 2026, quoting CNBC Nov 18, 2026: 'I don't think we ought to get rid of the filibuster' (original clip not found). 2022 vote: senate.gov roll call 10 (117th, 2nd)."
+ },
+ {
+  "who": "Mark Warner",
+  "key": "ai",
+  "new_stance": "Support",
+  "evidence": "Introduced the AI Risk Management and Security Act, S.5576: mandatory frontier-model testing standards, 45-day pre-release access, safety plans, incident reporting, fines (Sep 29, 2026).",
+  "url": "https://www.quiverquant.com/news/Senator+Mark+R.+Warner+introduces+S.+5576%3A+Artificial+Intelligence+Risk+Management+and+Security+Act+of+2026",
+  "why": "Weekly run, Dec 27 2026: Lean support → Support. Self-started sponsorship of binding federal AI safety and accountability rules is the core of this measure, and he voted to strip the state-law moratorium (Jul 2025). Caveat: Steptoe's Dec 2026 tracker says his AI AGENT Act S.5051 preempts state laws 'inconsistent with its provisions', which cuts against 'keeps states free'. Hence the hedge; drop back to Lean if the reviewer weighs that heavily.",
+  "note": "Source: QuiverQuant bill summary (received Sep 29, 2026); also listed in Steptoe Federal AI Legislative Tracker, Dec 2026. Warner's Jul 21, 2026 AI agenda release (warner.senate.gov/?p=36957) adds the SAFE AI Act and Secure AI Development Act.",
+  "hedge": "Sponsors binding AI safety rules (S.5576, Sep 2026) but his AI AGENT Act (S.5051, 2026) would preempt state laws inconsistent with it.",
+  "hedge_url": "https://www.steptoe.com/a/web/2PMZcac7Ai5vvuQ1bWYb26/steptoe-federal-ai-legislative-tracker_december-2026.pdf"
+ },
+ {
+  "who": "Jim Justice",
+  "key": "ai",
+  "new_stance": "Lean support",
+  "evidence": "Co-introduced the Senior Chatbot Protection Act with Kelly, requiring AI disclosure, crisis safeguards and data limits for chatbots used by seniors (Jul 24, 2026).",
+  "url": "https://www.justice.senate.gov/?p=10353",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stays Lean support. A newer, self-started action (co-lead sponsorship) setting federal AI accountability rules, but narrow (seniors/chatbots), so capped at Lean. Stronger than the 99-1 moratorium vote now recorded.",
+  "note": "Source: Justice press release, Jul 24, 2026: 'A.I. chatbots are an incredible tool for older Americans.' Bill: S.5117."
+ },
+ {
+  "who": "Tammy Baldwin",
+  "key": "fil",
+  "new_stance": "Lean support",
+  "evidence": "Said she's 'willing to support reform' such as a talking filibuster, which she voted for in 2022, but hasn't taken a position for the next Congress (Dec 16, 2026).",
+  "url": "https://newrepublic.com/post/219148/baldwin-democrats-filibuster-reform",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stays Lean support. Newer statement replaces 'no 2025-26 statement found'. Prompted (TNR interview), engages the policy, open to a talking-filibuster reform short of elimination, so a Lean. Earlier Washington Examiner tally (Dec 7) has her saying 'we have to have a further discussion'.",
+  "note": "Source: The New Republic (TNR Blue Book), Dec 17, 2026, interview Wed Dec 16: 'I'm willing to support reform, but I haven't taken a specific position.'"
+ },
+ {
+  "who": "Keisha Lance Bottoms",
+  "key": "datactr",
+  "new_stance": "Lean support",
+  "evidence": "Told reporters 'I still want a moratorium on new data center construction' after telling lawmakers she'd pause state data-center incentives by executive action (Dec 17, 2026).",
+  "url": "https://www.wabe.org/bottoms-reaffirms-pledge-to-pause-data-centers/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Carried-over item confirmed. Her own words now replace the Nov 19 spokeswoman line. Stays Lean support: a moratorium and a pause on incentives are both related to, not the same as, making data centers pay their full costs. She did promise 'bipartisan action to ensure accountability and protect... ratepayers' but gave no cost-recovery plan. Weight: answering reporters (0.7) x specific (1.0) x mixed audience (0.75).",
+  "note": "Source: Georgia Recorder via WABE, Dec 21, 2026: 'my position has not changed on that.' Remarks were made outside the Capitol on Thu Dec 17. No formal executive order issued yet.",
+  "hedge": "In her Dec 6, 2026 speech to legislators she dropped the moratorium and promised only an executive pause on state incentives, then told reporters Dec 17 she still wants a moratorium.",
+  "hedge_url": "https://www.wabe.org/bottoms-reaffirms-pledge-to-pause-data-centers/"
+ },
+ {
+  "who": "Matt Meyer",
+  "key": "medicaid",
+  "new_stance": "Lean support",
+  "evidence": "His administration delayed enforcing the new federal Medicaid work rules, keeping current enrollees covered through July 1, 2027; he backed it in the release (Dec 2, 2026).",
+  "url": "https://www.newsfromthestates.com/article/delaware-offers-6-month-reprieve-new-medicaid-work-requirements",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. An action that protects existing coverage; Delaware already expanded, and nothing was done on provider rates, so it's related and caps at Lean. DHSS announced it, with Meyer quoted in the state press release.",
+  "note": "Source: Delaware Public Media/States Newsroom, Dec 3, 2026 (announced Wed Dec 2): about 250,000 Delawareans affected. Meyer is quoted: 'reward prevention and early intervention.' The state release is titled 'Del. Protects Medicaid Coverage Through June 2027 Under Hold Harmless Option' (news.delaware.gov, Dec 2; I didn't open that page)."
+ },
+ {
+  "who": "Josh Green",
+  "key": "vouchers",
+  "new_stance": "Lean support",
+  "evidence": "Declined to opt Hawaii into the federal scholarship tax credit for 2027, citing the state constitution's ban on public support for private schools (Dec 24, 2026).",
+  "url": "https://www.bigislandvideonews.com/2026/12/26/governor-hawai%CA%BBi-will-not-participate-in-federal-education-freedom-tax-credit/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. Opting out is an action against vouchers (Moore/Meyer precedent). He framed it as a constitutional bar rather than opposition to vouchers, so a hedge is added.",
+  "note": "Source: Big Island Video News, Dec 26, 2026, from the governor's Thursday (Dec 24) release: 'the current program does not allow Hawaiʻi to participate.' Also covered by HSTA ('Green opts out of risky federal school voucher program') and Yahoo; I didn't open those.",
+  "hedge": "Said the 'concept of this federal initiative has merit' and called for a program that works for Hawaii (Dec 24, 2026), after spending months reconsidering his Nov 2025 refusal.",
+  "hedge_url": "https://www.bigislandvideonews.com/2026/12/26/governor-hawai%CA%BBi-will-not-participate-in-federal-education-freedom-tax-credit/"
+ },
+ {
+  "who": "Josh Green",
+  "key": "mental",
+  "new_stance": "Lean support",
+  "evidence": "Proposed $12M a year for adult mental health services, about $5M a year for behavioral health staff in prisons and $1M for substance-use treatment in his 2027-29 budget (Dec 21, 2026).",
+  "url": "https://mauinow.com/2026/12/21/gov-green-proposes-biennium-budget-focused-on-housing-resilience-and-essential-services/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer budget action that is more specific than the Jan 2026 speech line. Stays Lean support because it funds existing services and includes no crisis-line, school-counselor or parity expansion.",
+  "note": "Source: Maui Now, Dec 21, 2026 (budget submitted that day)."
+ },
+ {
+  "who": "Josh Green",
+  "key": "house",
+  "new_stance": "Support",
+  "evidence": "Proposed $125M for affordable and workforce housing production and $100M for Hawaiian Home Lands homesteads in his 2027-29 budget, continuing his emergency housing proclamations (Dec 21, 2026).",
+  "url": "https://mauinow.com/2026/12/21/gov-green-proposes-biennium-budget-focused-on-housing-resilience-and-essential-services/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer and more concrete than the undated 2023– proclamation text. Supply spending reinforces Support.",
+  "note": "Source: Maui Now, Dec 21, 2026. The emergency proclamations remain the zoning/permitting piece."
+ },
+ {
+  "who": "Katie Hobbs",
+  "key": "vouchers",
+  "new_stance": "Lean support",
+  "evidence": "Declined to opt Arizona into the federal scholarship tax credit for 2027, calling it 'an untested experiment right now'; still seeks ESA eligibility limits (reported Dec 5, 2026).",
+  "url": "https://redriverparishjournal.com/2026/12/09/31-states-opt-into-federal-scholarship-tax-credit-for-2027/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. A newer action (opting out) reinforces the stance, which stays Lean support. She is reforming the universal ESA, not repealing it, and the opt-out is a Lean per the brief.",
+  "note": "Source: Center Square, Dec 5, 2026, republished by Red River Parish Journal, Dec 9; lists Arizona as not opted in. The Nov 9 azfamily interview has her saying reforms should protect ESA's 'original intent'."
+ },
+ {
+  "who": "Tommy Tuberville",
+  "key": "fraud",
+  "new_stance": "Support",
+  "evidence": "Said his day-one executive order will audit every agency, grant and contract, with real-time Comptroller audits and a public results dashboard (reported Dec 22, 2026).",
+  "url": "https://www.westernjournal.com/tubervilles-first-exec-order-new-governorship-called-ultra-maga-possible-template-every-gop-gov/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer and more specific than the Oct 2026 playbook line, and it reinforces Support. The audit overhaul is his own written statement. There's no inspector general, but the audits are explicit.",
+  "note": "Source: Western Journal, Dec 22, 2026, quoting Tuberville: 'starts an audit of every agency, grant, and contract.' Montgomery Advertiser, Dec 18 (via Joe.My.God.; original not opened): on a radio show he pledged to review every state contract and halve the number of agencies."
+ },
+ {
+  "who": "Phil Weiser",
+  "key": "ai",
+  "new_stance": "Support",
+  "evidence": "Said as governor-elect he'll sign the social media accountability bill Polis vetoed, setting 'accountable, enforceable standards' on platforms that expose kids to guns and fentanyl (Dec 14, 2026).",
+  "url": "https://www.kunc.org/politics/2026-12-14/gov-elect-phil-weiser-on-trump-affordability-and-how-hell-govern-colorado",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. A newer, specific post-election commitment that reinforces Support. Answering an interviewer (0.7), but specific, and it breaks with the outgoing Democratic governor.",
+  "note": "Source: KUNC, Dec 14, 2026 (interview at the DGA conference). The vetoed bill isn't named on the page; it is presumably the 2025 social media bill (SB 25-086)."
+ },
+ {
+  "who": "Byron Donalds",
+  "key": "datactr",
+  "new_stance": "Support",
+  "evidence": "Said as governor-elect he'll allow data centers only if they cover their full utility costs, shift no grid costs to customers, including in co-op areas, and win local approval (Dec 24, 2026).",
+  "url": "https://www.fox13news.com/news/florida-data-centers-gov-elect-byron-donalds-sets-conditions-construction.amp",
+  "why": "Weekly run, Dec 27 2026: Lean support → Support. This is now an explicit governing condition that data centers pay their full power and infrastructure costs, which is the core of the measure, and he extends it past the existing law's IOU-only coverage to rural co-ops. He still names no tax-break rollback, but that isn't required by the measure. Judgment call: the reviewer may keep Lean if they read it as endorsing existing Florida law.",
+  "note": "Source: FOX 13 Tampa, Dec 24, 2026: 'We're not going to preempt local governments.' The article says it's unclear how co-op and municipal areas would be enforced."
+ },
+ {
+  "who": "Mike Braun",
+  "key": "utility",
+  "new_stance": "Lean support",
+  "evidence": "Said Duke Energy's $431M-a-year rate request is 'tone deaf,' told it to cut costs and said the state will look at which parts it can challenge (Dec 17, 2026).",
+  "url": "https://indianacapitalchronicle.com/2026/12/17/braun-pressures-duke-energy-to-back-off-proposed-indiana-rate-increase/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newest action on utility accountability: a self-started news conference that pressures a utility. It reinforces Lean support but stays Lean: no freeze, cap or formal challenge requested, and he concedes much of the hike is already approved.",
+  "note": "Source: Indiana Capital Chronicle, Dec 17, 2026. FOX19 (Dec 18) and IBJ also covered it; not opened."
+ },
+ {
+  "who": "Andy Beshear",
+  "key": "vouchers",
+  "new_stance": "Support",
+  "evidence": "Vetoed HB 1, which requires Kentucky to opt into the federal scholarship tax credit each year; the Legislature overrode him (Mar 17, 2026).",
+  "url": "https://ballotpedia.org/State_participation_in_the_federal_K-12_education_tax_credit_program",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. A newer action (2026 veto) than the recorded 2024 anti-Amendment 2 spending, and it reinforces Support. EdWeek (Dec 18, 2026) also lists Kentucky among the states opted in over a Democratic governor's veto.",
+  "note": "Source: Ballotpedia participation page (override date Mar 17, 2026), corroborated by EdWeek, Dec 18, 2026. The veto message itself wasn't opened. Suggest keeping the 2024 PAC fact in the note."
+ },
+ {
+  "who": "Wes Moore",
+  "key": "datactr",
+  "new_stance": "Support",
+  "evidence": "Signed an executive order tying state incentives and permit speed to protecting ratepayers ('pay their own way, or... go away') and backed repealing the data center sales-tax exemption (Sep 23, 2026).",
+  "url": "https://marylandmatters.org/2026/09/23/data-centers-moore-executive-order/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. A newer action (executive order) than the Feb 2026 State of the State line, and it reinforces Support. Self-started, specific, and costly to the industry.",
+  "note": "Source: Maryland Matters, Sep 23, 2026. A Dec 18, 2026 Maryland Matters piece confirms he 'threw his support behind a repeal' of the exemption ahead of the 2027 session. The order is at governor.maryland.gov/media/1083 (not opened)."
+ },
+ {
+  "who": "Maura Healey",
+  "key": "ai",
+  "new_stance": "Support",
+  "evidence": "Signed a law barring under-14s from addictive social media accounts, requiring safer defaults for minors and banning student phones in schools; social media rules take effect Jan 2028 (Dec 17, 2026).",
+  "url": "https://www.boston.com/news/local-news/2026/12/17/healey-signs-bill-restricting-childrens-social-media-use-bans-phones-in-schools/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Source correction, no stance change. The recorded URL is NBC Boston's 'to sign... today' preview; Boston.com confirms she signed on Thu Dec 17, 2026.",
+  "note": "Source: Boston.com, Dec 17, 2026: 'Our kids deserve to be able to focus.'"
+ },
+ {
+  "who": "Tate Reeves",
+  "key": "datactr",
+  "new_stance": "Lean oppose",
+  "evidence": "Announced CoreWeave's $6.1B AI data center in Ellisville under a multiyear state agreement backed by the state's data center sales-tax exemption (Dec 21, 2026).",
+  "url": "https://environmentenergyleader.com/articles/45714-coreweave-ellisville-mississippi-grid-costs",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. A newer action of the same kind as the 2024 AWS package (recruiting data centers with tax breaks), so it stays Lean oppose. CoreWeave, not Reeves, says it will pay for the power infrastructure it needs; Reeves gave no ratepayer pledge.",
+  "note": "Source: Environment+Energy Leader, Dec 22, 2026. The announcement appears on governorreeves.ms.gov, dated Dec 21 (not opened directly). Incentive amounts aren't disclosed."
+ },
+ {
+  "who": "Tate Reeves",
+  "key": "vouchers",
+  "new_stance": "Lean oppose",
+  "evidence": "Formally opted Mississippi into the federal scholarship tax credit (Jan 19, 2026); Mississippi remains on the IRS list of states participating in 2027 (Dec 2026).",
+  "url": "https://ballotpedia.org/State_participation_in_the_federal_K-12_education_tax_credit_program",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean oppose. Opting in is the brief's rule for this measure (Lamont/Healey precedent). It's his own action, and the cell had missed it. The Center Square's Dec 5, 2026 list of 31 opted-in states includes Mississippi.",
+  "note": "Source: Ballotpedia participation page: 'Gov. Tate Reeves (R), formally opted in Jan. 19, 2026.' Corroborated by Red River Parish Journal/Center Square, Dec 9, 2026 (31-state list). I didn't open the original opt-in letter."
+ },
+ {
+  "who": "Sarah Huckabee Sanders",
+  "key": "medicaid",
+  "new_stance": "Lean support",
+  "evidence": "Proposed $150M in new general revenue for Medicaid, her budget's biggest increase, plus $200M one-time for 'Medicaid sustainability' and waiver-waitlist services (Nov 6, 2026).",
+  "url": "https://www.axios.com/local/nw-arkansas/2026/11/06/budget-proposes-increases-to-medicaid-school-vouchers",
+  "why": "Weekly run, Dec 27 2026: Mixed → Lean support. The cell's evidence was from Feb 2025 and missed this newer budget action. The latest action funds Medicaid's growth, so it leads; it stays a Lean because it sustains existing coverage with no provider-rate increase named, and earlier moves conflict. Same treatment as Moore's 'fully funds Medicaid' cell.",
+  "note": "Source: Axios NW Arkansas, Nov 6, 2026. The $34M/yr for Community and Employment Support waiver waitlist services is part of the recurring increase. The hedge_url is the State of the State source already recorded on her pubopt cell; I didn't re-open it.",
+  "hedge": "Her Apr 2026 State of the State promised 'No new Medicaid coverage mandates,' and in 2025 she called a 12-month postpartum extension duplicative.",
+  "hedge_url": "https://governor.arkansas.gov/news_post/governor-sanders-delivers-state-of-the-state-address-3/"
+ },
+ {
+  "who": "Bob Ferguson",
+  "key": "vouchers",
+  "new_stance": "Lean support",
+  "evidence": "Opted Washington out of the federal scholarship tax credit for 2027, calling it the only responsible course while rules are unfinished (Dec 18, 2026).",
+  "url": "https://washingtonstatestandard.com/2026/12/18/ferguson-says-no-to-federal-education-tax-credit/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. Opting out is an action against the voucher-style credit (Moore/Meyer precedent). Self-started announcement; one-year-only and explicitly open to later opt-in, so hedge.",
+  "note": "Source: Washington State Standard, Dec 18, 2026 (opened): opt-out for 2027, can opt in for 2028 starting July. Exact quote confirmed via CPA Practice Advisor, Dec 21, 2026 (opened): 'I remain open-minded about this program, but must see the final rules before making a decision.' The governor.wa.gov release and MyNorthwest link were blocked by the fetch tool.",
+  "hedge": "Opt-out covers 2027 only; he said he remains open-minded about the program and will weigh opting in for 2028 once federal rules are final (Dec 18, 2026).",
+  "hedge_url": "https://www.cpapracticeadvisor.com/2026/12/21/three-more-out-one-more-in-democrats-continue-to-split-on-federal-scholarship-tax-credit/196535/"
+ },
+ {
+  "who": "Josh Stein",
+  "key": "wage",
+  "new_stance": "Lean support",
+  "evidence": "Said he will pursue raising North Carolina's $7.25 minimum wage in 2027, per AP's roundup of Democrats' affordability plans (Dec 23, 2026); no $15 target stated.",
+  "url": "https://www.wcax.com/2026/12/23/democrats-who-campaigned-affordability-lay-out-2027-plans-wages-childcare-housing/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. Self-started plan to raise the wage, but no commitment to $15, so capped at Lean. Audience cost moderate (NC GOP legislature opposes).",
+  "note": "Source: AP via WCAX, Dec 23, 2026 (opened): he 'will pursue an increase' from $7.25. The Dec 1 News & Observer interview ('$7.25 is a joke', staff studying Virginia's path to $15) via Yahoo was blocked by the fetch tool and not seen; the alexandriabrief.com link was also blocked. Sep 17, 2026 AFL-CIO speech (NC Newsline, opened) said the legislature hasn't raised it in 17 years: supports the direction."
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "utility",
+  "new_stance": "Lean support",
+  "evidence": "Signed seven utility bills incl. a ban on shutoffs at 32°F or below (S120-B), PSC review of rate hikes' economic impact (A2400-A) and a 24/7 outage line (Dec 21, 2026).",
+  "url": "https://www.governor.ny.gov/news/governor-hochul-signs-bills-protect-energy-customers-and-hold-utilities-more-accountable",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Date correction: the governor's release announcing S120-B/A5786-B and S1847-A/A2400-A is dated Dec 21, 2026 (Monday), not Dec 19. Kept Lean support: accountability and shutoff protections, no rate freeze or fee cap. The recorded utility-penalties veto could not be confirmed (see flag), so it's left out of this text pending review; if it's confirmed, restore the 'but vetoed' clause.",
+  "note": "Source: governor.ny.gov release, Dec 21, 2026 (opened): 'Too many New Yorkers are struggling with high utility bills.' Release lists no chapter amendments, so 'with changes agreed' is unverified. LongIsland.com (Dec 21) and FingerLakes1 (Dec 22, 24) match."
+ },
+ {
+  "who": "Kathy Hochul",
+  "key": "clean",
+  "new_stance": "Support",
+  "hedge": "Vetoed the SUNNY Act plug-in (balcony) solar bill, citing fire safety, while saying she supports safe use of such devices and ordering a state review (Dec 19, 2026).",
+  "hedge_url": "https://mgrid.org/2026/12/21/hochul-vetoes-new-yorks-1200-w-plug-in-solar-bill-the-first-governor-to-block-one/",
+  "why": "Weekly run, Dec 27 2026: hedge added, stance unchanged. Latest clean-energy action is a veto of a small-scale solar buildout bill, which conflicts with her pro-clean record (nuclear goal, efficiency). Under the strict latest-action rule a reviewer could argue Lean support. I kept Support plus a hedge because it's one narrow bill vetoed on safety grounds with a study ordered. Flagged for judgment.",
+  "note": "mgrid.org Dec 21, 2026 (opened) quotes the veto memo: 'presents real safety risks'. FingerLakes1/New York Focus Dec 24 (opened) confirms veto on/before Dec 21."
+ },
+ {
+  "who": "Greg Gianforte",
+  "key": "mental",
+  "new_stance": "Support",
+  "evidence": "Proposed $25 million for the Behavioral Health Systems for Future Generations Fund in his 2027 budget priorities (Nov 12, 2026).",
+  "url": "https://dailymontanan.com/2026/11/12/governor-seeks-more-tax-cuts-in-budget-priorities/?channel=brytalocals",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer spending proposal that reinforces the 2025 record (crisis beds, $124M package). Stance unchanged.",
+  "note": "Daily Montanan, Nov 12, 2026 (opened)."
+ },
+ {
+  "who": "Jim Pillen",
+  "key": "ptax",
+  "new_stance": "Lean support",
+  "evidence": "Laid out a 'cap, cover, cut' property-tax plan for 2027, capping valuations and local spending with the state covering more school costs; vowed a 2028 ballot push if lawmakers stall (Nov 6, 2026).",
+  "url": "https://www.newsfromthestates.com/article/pillen-eyes-2028-ballot-if-nebraska-lawmakers-again-stall-property-tax-reform",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer, more specific plan; relief is broad (caps plus shifting to sales tax), not targeted, so Lean holds.",
+  "note": "Nebraska Examiner via NFTS, Nov 6, 2026 (opened); WOWT Nov 6 (opened): 'Cap valuations, cap local government spending.'"
+ },
+ {
+  "who": "Aaron Ford",
+  "key": "utility",
+  "new_stance": "Lean support",
+  "evidence": "Said he got NV Energy's residential demand charge pushed from Jan 1 to Jul 1 and wants lawmakers to find a permanent fix (Dec 14, 2026); no rate freeze or fee cap.",
+  "url": "https://news3lv.com/news/local/nevada-gov-elect-aaron-ford-addresses-ethics-settlement-affordability-and-education-fund",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer, concrete follow-through on his pledge to stop the demand charge. Fee relief, not a cap or freeze, so Lean holds.",
+  "note": "KSNV News 3, Dec 14, 2026 (opened); the article attributes the postponement to Ford's efforts."
+ },
+ {
+  "who": "Kelly Ayotte",
+  "key": "renter",
+  "new_stance": "Lean support",
+  "evidence": "Vetoed HB 1336, which would have roughly doubled renters' upfront move-in costs, faulting its demand for 'thousands of dollars more' (Jul 2, 2026).",
+  "url": "https://indepthnh.org/2026/07/02/ayotte-vetoes-toll-hikes-for-out-of-staters-doubled-up-front-rental-costs-school-book-bans-signs-74-into-law/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. A veto blocking a landlord-friendly cost increase; it protects renters but adds no new protection (fees, algorithmic pricing, evictions), so Lean. Action, self-started veto message, against her own party's legislature.",
+  "note": "InDepthNH, Jul 2, 2026 (opened). Veto message: 'potentially thousands of dollars more than current law upfront.' Older than this week's window but missed earlier."
+ },
+ {
+  "who": "Kelly Ayotte",
+  "key": "avr",
+  "new_stance": "Lean oppose",
+  "evidence": "Signed SB 223 requiring photo ID to obtain a ballot (Jul 2, 2026); no AVR or voting-rights-act stance.",
+  "url": "https://indepthnh.org/2026/07/02/ayotte-vetoes-toll-hikes-for-out-of-staters-doubled-up-front-rental-costs-school-book-bans-signs-74-into-law/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean oppose. Signing a voting restriction runs against the measure's direction, but voter ID is a related policy, not AVR itself, so capped at Lean.",
+  "note": "InDepthNH, Jul 2, 2026 (opened), list of signed bills: 'SB 223 (photo ID for obtaining a ballot)'. Bill text not checked."
+ },
+ {
+  "who": "Kelly Ayotte",
+  "key": "roe",
+  "new_stance": "Lean support",
+  "evidence": "Vetoed HB 232, an anti-abortion bill requiring Attorney General reports on abortion providers (Jul 2, 2026); keeps current law, no codification.",
+  "url": "https://indepthnh.org/2026/07/02/ayotte-vetoes-toll-hikes-for-out-of-staters-doubled-up-front-rental-costs-school-book-bans-signs-74-into-law/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. An action (veto) that follows through on her 2024 pledge to block new restrictions. Replaces campaign-era evidence. Still Lean: no move to codify a right.",
+  "note": "InDepthNH, Jul 2, 2026 (opened)."
+ },
+ {
+  "who": "Kelly Ayotte",
+  "key": "childcare",
+  "new_stance": "Lean support",
+  "evidence": "Signed HB 1433, a child care tax credit for businesses, and HB 1195 easing local zoning for child day care providers (Jul 2, 2026); not a universal subsidy.",
+  "url": "https://indepthnh.org/2026/07/02/ayotte-vetoes-toll-hikes-for-out-of-staters-doubled-up-front-rental-costs-school-book-bans-signs-74-into-law/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Signed version of her State of the State proposal: an action, but narrow, so Lean holds.",
+  "note": "InDepthNH, Jul 2, 2026 (opened)."
+ },
+ {
+  "who": "Deb Haaland",
+  "key": "prek",
+  "new_stance": "Support",
+  "evidence": "Campaign education platform put universal pre-K among its top items (Jan 14, 2026); as governor-elect vowed to 'protect and expand' NM's early-childhood legacy (Nov 6, 2026).",
+  "url": "https://www.yahoo.com/news/articles/haaland-unveils-education-policy-plan-201742934.html",
+  "why": "Weekly run, Dec 27 2026: Lean support → Support. The recorded evidence said no universal pre-K plan was named, but her Jan 2026 platform explicitly backs universal pre-K (Source NM headline: 'doubles down on universal pre-k'). Self-started platform commitment plus a consistent post-election restatement. If the reviewer reads platform text as Talk rather than Commit, keep Lean.",
+  "note": "Source NM via Yahoo, Jan 15, 2026 (opened): 'universal pre-k' among top platform items. Platform text itself not opened."
+ },
+ {
+  "who": "Josh Stein",
+  "key": "datactr",
+  "new_stance": "Support",
+  "evidence": "Said lawmakers should make data centers 'pay for every cost they do to the system' and bring their own clean power, a 2027 priority (Dec 3, 2026).",
+  "url": "https://wlos.com/news/local/governor-josh-stein-north-carolina-2027-data-centers-duke-energy-helene-cannabis-hemp-community-western-wnc-congress",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Stein's own words, more specific than the May 2026 spokesperson line. Stance unchanged.",
+  "note": "WLOS, Dec 3, 2026 (opened)."
+ },
+ {
+  "who": "Kelly Armstrong",
+  "key": "vouchers",
+  "new_stance": "Lean oppose",
+  "evidence": "Opted North Dakota into the federal scholarship tax credit, which can fund private-school scholarships (Jan 26, 2026); earlier vetoed a narrow ESA bill while urging a broader one (Apr 2025).",
+  "url": "https://ballotpedia.org/State_participation_in_the_federal_K-12_education_tax_credit_program",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. The opt-in is a newer, direct action that maps to Lean oppose per the brief, and it's better evidence than the 2025 veto. Stance unchanged.",
+  "note": "Ballotpedia tracker (opened; status as of Mar 18, 2026) lists ND opted in, announced Jan 26, 2026 by Armstrong. The governor's own release wasn't opened."
+ },
+ {
+  "who": "Amy Acton",
+  "key": "vouchers",
+  "new_stance": "Lean support",
+  "evidence": "As governor-elect said voucher-taking private schools should meet public-school standards and pushed for more transparency on EdChoice spending; no plan to end vouchers (Nov 10, 2026).",
+  "url": "https://www.nbc4i.com/news/politics/amy-acton-wants-more-oversight-of-ohio-school-vouchers-what-could-change/amp/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. The recorded evidence (fully fund the Fair School Funding Plan) is a schools item, not a voucher position. This replaces it with her own voucher-specific stance: accountability and limits, not repeal, so Lean holds.",
+  "note": "NBC4 WCMH, Nov 10, 2026 (opened); paraphrase, no direct quote. Ohio is opted into the federal tax credit (Ballotpedia; DeWine's decision). No Acton statement on it found."
+ },
+ {
+  "who": "Tina Kotek",
+  "key": "vouchers",
+  "new_stance": "Lean support",
+  "evidence": "Said Oregon won't opt in to the federal school choice tax credit, citing a lack of flexibility 'in alignment with our values' (Jun 12, 2026).",
+  "url": "https://www.edweek.org/policy-politics/another-democratic-leaning-state-will-pass-on-the-federal-school-choice-program/2026/06",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. Opting out is an action against the voucher-style credit (per the brief's mapping). Self-started statement; a federal program, not a state voucher repeal, so Lean.",
+  "note": "Education Week, Jun 12, 2026 (opened): 'I simply cannot trust' Trump education policy. No reversal found through Dec 27 (Fox's Dec 21 roundup of Democratic opt-ins doesn't list Oregon). Ballotpedia (Mar 2026) said she was reconsidering before the June decision."
+ },
+ {
+  "who": "Tina Kotek",
+  "key": "clean",
+  "new_stance": "Lean support",
+  "evidence": "Proposed replacing Oregon's Climate Protection Program with a cap-and-invest system linked to California, Washington and Quebec (Dec 7, 2026); no clean-power standard or rebates.",
+  "url": "https://opb.org/article/2026/12/12/koteks-economic-agenda-for-oregon-inspires-hope-skepticism",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer, specific climate proposal. Carbon pricing is related to, not the same as, a clean-power buildout or standard, so Lean holds.",
+  "note": "OPB, Dec 12, 2026 (opened), on her Dec 7 Oregon Business Plan summit speech."
+ },
+ {
+  "who": "Josh Shapiro",
+  "key": "meddebt",
+  "new_stance": "Lean support",
+  "evidence": "Proposed $4 million in his 2024-25 budget to buy and erase Pennsylvanians' medical debt, saying 'we can start wiping out medical debt' (Feb 6, 2024).",
+  "url": "https://whyy.org/articles/medical-debt-pennsylvania-governor-josh-shapiro-budget-address-4-million",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. Self-started, specific budget proposal that directly matches debt cancellation. Softened to Lean because it's from 2024, I found no sign it was enacted or re-proposed in 2026, and it has no credit-report piece. Reviewer could argue Support (a budget proposal is a Commit).",
+  "note": "WHYY, Feb 6, 2024 (opened). Advocates estimated it could clear up to $400M of debt."
+ },
+ {
+  "who": "Josh Shapiro",
+  "key": "mctax",
+  "new_stance": "Lean support",
+  "evidence": "Signed the 2026-27 budget continuing his Working Pennsylvanians Tax Credit, $216.7 million in relief for 876,000+ workers, and the child care tax credit boost (Jul 12, 2026).",
+  "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/governor-shapiro-signs-bipartisan-2026-27-budget--securing-major",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. A signed, refundable worker tax credit (state EITC) aimed at low and moderate earners: a related form of middle-class relief, not a rate cut or bigger standard deduction, so Lean.",
+  "note": "pa.gov release, Jul 12, 2026 (opened): '$216.7 million in tax relief'."
+ },
+ {
+  "who": "Josh Shapiro",
+  "key": "college",
+  "new_stance": "Lean support",
+  "evidence": "Signed the 2026-27 budget adding $10 million for Grow PA scholarships ($42.5M total) and $5.9 million so PA State Grants keep maximum awards (Jul 12, 2026); no free or capped tuition.",
+  "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/governor-shapiro-signs-bipartisan-2026-27-budget--securing-major",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. Signed new college aid money; it's financial aid, not free/capped tuition, so Lean.",
+  "note": "pa.gov release, Jul 12, 2026 (opened)."
+ },
+ {
+  "who": "Josh Shapiro",
+  "key": "medicaid",
+  "new_stance": "Lean support",
+  "evidence": "Signed the 2026-27 budget raising the nursing-home Medicaid minimum reimbursement to 86 cents on the dollar (Jul 12, 2026); PA already expanded Medicaid.",
+  "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/governor-shapiro-signs-bipartisan-2026-27-budget--securing-major",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean support. A signed provider-rate increase in one Medicaid sector. His Feb 2026 proposal added ~$1B for Medicaid growth but skipped home-care rate hikes. Narrow, so Lean.",
+  "note": "pa.gov release, Jul 12, 2026 (opened). Feb 3, 2026 budget details from Penn Capital-Star via Yahoo (opened): ~$1B more for Medicaid; home care association criticized the missing rate increase."
+ },
+ {
+  "who": "Josh Shapiro",
+  "key": "datactr",
+  "new_stance": "Support",
+  "evidence": "Signed an executive order requiring data centers to bring their own power, pay for grid upgrades and get local approval, with penalties via consent orders (Aug 18, 2026).",
+  "url": "https://whyy.org/articles/shapiro-data-centers-executive-order-pennsylvania/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. An action (EO) that replaces the Feb 2026 budget-address proposal. Stance unchanged.",
+  "note": "WHYY, Aug 18, 2026 (opened): 'No one's utility bill should go up because these wealthy companies don't pay their fair share.'"
+ },
+ {
+  "who": "Josh Shapiro",
+  "key": "utility",
+  "new_stance": "Support",
+  "evidence": "Secured a White House and multistate statement of principles to extend the PJM wholesale price cap two more years, est. $27B in savings (Jan 16, 2026).",
+  "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-secures-federal-support-to-extend-pjm-price-cap",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Concrete action behind the recorded 'called for' line. Stance unchanged. Note: the extension still depended on PJM board adoption.",
+  "note": "pa.gov release, Jan 16, 2026 (opened)."
+ },
+ {
+  "who": "Helena Foulkes",
+  "key": "millionaire",
+  "new_stance": "Support",
+  "evidence": "As governor-elect said she'll work to steer Rhode Island's new millionaire's tax, now going to the general fund, toward building 20,000 homes (Dec 22, 2026).",
+  "url": "https://turnto10.com/politics/foulkes-responds-to-skepticism-for-lawmakers-over-housing-and-truck-toll-plans",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer statement: she embraces the now-enacted tax and wants it dedicated to housing. Stance unchanged.",
+  "note": "WJAR, Dec 22, 2026 (opened): 'I think we will create shared alignment around that idea.' The article implies RI's top-bracket tax already exists; the old evidence ('backs a new 8.99% bracket') may need wording that reflects enactment. Not verified when it passed."
+ },
+ {
+  "who": "Marsha Blackburn",
+  "key": "fraud",
+  "new_stance": "Lean support",
+  "evidence": "Had every state department prepare 5% budget cuts and flag low-performing or duplicate programs for her 'Tennessee-style DOGE' review (Nov 18, 2026; reported Dec 14).",
+  "url": "https://www.wsmv.com/2026/12/14/tennessee-is-weeks-away-its-first-ever-female-governor-heres-what-we-know-about-her-plans/",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer action implementing the DOGE pledge. It's spending cuts and efficiency review, not an IG/audit overhaul, so Lean holds.",
+  "note": "WSMV, Dec 14, 2026 (opened); Times Free Press/Nashville Banner Dec 1, 2026 (opened, paywalled after lead)."
+ },
+ {
+  "who": "Spencer Cox",
+  "key": "house",
+  "new_stance": "Support",
+  "evidence": "Proposed $200 million in housing infrastructure loans and a pre-approved starter-home plan portfolio cities can adopt for fast review in his FY28 budget (Dec 2, 2026).",
+  "url": "https://www.deseret.com/utah/2026/12/02/coxs-budget-takes-another-swing-at-utahs-housing-crisis",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer, funded proposal adding to his zoning and permitting push. Stance unchanged.",
+  "note": "Deseret News, Dec 2, 2026 (opened). The state 'is assembling a pre-approved starter home plan portfolio'."
+ },
+ {
+  "who": "Phil Scott",
+  "key": "vouchers",
+  "new_stance": "Lean oppose",
+  "evidence": "Called the federal school choice tax credit 'a win-win' and said his administration may pursue it, though he hasn't opted in (Dec 23, 2026).",
+  "url": "https://wcax.com/2026/12/23/gov-scott-open-federal-school-choice-tax-credit-vermont-debate-grows/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean oppose. He praises the voucher-style credit and signals he may opt in. Words, not an action, said on a friendly talk-radio show (lower weight), so Lean. Hedge: he signed the Democratic legislature's law restricting where the scholarships can go.",
+  "note": "WCAX, Dec 23, 2026 (opened), on his WVMT 'Morning Drive' interview: 'it's a win-win.' Decision due by Dec 31: re-check next run; an opt-in would confirm Lean oppose.",
+  "hedge": "Signed the 2026 law putting guardrails on which schools and programs federal tax-credit scholarships can fund, which conflicts with federal rules, while praising the credit on talk radio (Dec 23, 2026).",
+  "hedge_url": "https://www.cpapracticeadvisor.com/2026/12/21/three-more-out-one-more-in-democrats-continue-to-split-on-federal-scholarship-tax-credit/196535/"
+ },
+ {
+  "who": "Patrick Morrisey",
+  "key": "rural",
+  "new_stance": "Lean support",
+  "evidence": "Touted nearly $200 million in first-year Rural Health Transformation awards across all 55 counties, incl. EMS expansion and reopened labor and delivery units (Dec 14, 2026); federal funds, no state hospital money.",
+  "url": "https://governor.wv.gov/news?page=0",
+  "why": "Weekly run, Dec 27 2026: stance unchanged, evidence refreshed. Newer action: his administration is deploying the federal rural health plan he urged lawmakers to authorize. It's federal money with no state appropriation or Medicaid-rate change, so Lean holds; Support is arguable.",
+  "note": "governor.wv.gov newsroom list (opened); Dec 14, 2026 release titles: 'Nearly $200M in first-year Rural Health investments' and $5.7M Eastern Panhandle awards. Individual releases not opened."
+ },
+ {
+  "who": "Eric Barlow",
+  "key": "vouchers",
+  "new_stance": "Lean oppose",
+  "evidence": "Said he'll support restoring funding for the Steamboat Legacy private-school scholarship program if lawmakers reinstate it, citing families' plans built on state commitments (Dec 10, 2026).",
+  "url": "https://cowboystatedaily.com/2026/12/11/now-with-barlows-backing-degenfelder-asks-lawmakers-to-fund-school-choice-program/",
+  "why": "Weekly run, Dec 27 2026: Unclear → Lean oppose. Self-started backing of continued ESA voucher funding, plus a joint statement with Supt. Degenfelder supporting the program (Dec 11-12). Conditional and framed as honoring commitments. He voted against the final 2025 bill, so softened to Lean with a hedge.",
+  "note": "Cowboy State Daily, Dec 11/12, 2026 (opened): 'Wyoming families made plans for their children's education based on commitments the state made.' The Dec 10 announcement itself wasn't opened.",
+  "hedge": "As a senator he voted against the final Steamboat Legacy voucher bill in 2025, backing it only when tied to income limits; now supports funding it (Dec 10, 2026).",
+  "hedge_url": "https://cowboystatedaily.com/2026/12/11/now-with-barlows-backing-degenfelder-asks-lawmakers-to-fund-school-choice-program/"
+ },
+ {
+  "who": "David Crowley",
+  "key": "renter",
+  "new_stance": "Support",
+  "evidence": "As governor-elect said he wants to ban hedge funds from buying single-family homes, as part of an affordability package he's urging lawmakers to pass (Dec 21, 2026).",
+  "url": "https://urbanmilwaukee.com/2026/12/21/david-crowley-plans-day-1-changes/",
+  "why": "Weekly run, Dec 27 2026: Lean support → Support. A specific, self-started pledge that directly matches the measure's limits on corporate landlords buying homes, adding to his earlier eviction-prevention plank. Audience cost moderate (statewide interview).",
+  "note": "WPR via Urban Milwaukee, Dec 21, 2026 (opened). The article also notes he wants to crack down on AI-driven price manipulation; not rent-specific."
+ },
+ {
+  "who": "Bob Ferguson",
+  "key": "mctax",
+  "new_stance": "Lean support",
+  "hedge": "His 2027-29 budget halves Working Families Tax Credit benefits and narrows eligibility for one year to save $373M (Dec 18, 2026), cutting a tax credit for lower-income workers.",
+  "hedge_url": "https://www.seattleschild.com/washington-state-budget-cuts-2027-families-education/",
+  "why": "Weekly run, Dec 27 2026: hedge added, stance unchanged. A newer action cuts a worker tax credit, which conflicts with the consumption-tax cut behind the Lean support. Temporary, and pitched as a bridge to Millionaires Tax-funded expansion in 2029, so I added a hedge rather than changing the stance."
+ },
+ {
+  "who": "Abigail Spanberger",
+  "key": "datactr",
+  "new_stance": "Lean support",
+  "hedge": "Her first budget amendments kept Virginia's data-center sales-tax exemption (over $1.4B in forgone revenue in FY2025) despite Senate Democrats' push to end it, saying talks continue (Dec 17, 2026).",
+  "hedge_url": "https://www.whro.org/2026-12-17/spanberger-budget-amendments-set-up-free-school-meals-familiar-fight-over-data-center-tax-break",
+  "why": "Weekly run, Dec 27 2026: hedge added, stance unchanged. EO 22 and the rate push support making data centers pay their way, but keeping the largest tax break shows the commitment is soft. Lean holds.",
+  "note": "WHRO Dec 17, 2026 (opened); Virginia Mercury Dec 17, 2026 (opened) gives the $1.4B FY2025 figure."
  }
 ]

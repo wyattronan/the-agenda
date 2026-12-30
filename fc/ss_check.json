@@ -12665,5 +12665,61 @@
   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB561",
   "date": "2026-12-17",
   "note": "Opened via the TLO daily bill-text report (rolling); link is the standard TLO bill page for the first bill named."
+ },
+ {
+  "st": "TX",
+  "district": 29,
+  "name": "César Blanco",
+  "key": "utility",
+  "new": "Lean support",
+  "evidence": "Filed SB 607 (Dec 18 2026), 'relating to bill payment assistance programs for utility customers offered by certain municipalities', a refile of his 2025 SB 907 letting qualifying city-owned utilities set up bill help for low-income customers cut off three or more times a year and for customers 75 and older facing disconnection. Bill-payment help, not fee caps or rate freezes, so Lean.",
+  "url": "https://fastdemocracy.com/bill-search/tx/90/bills/TXB00085784/",
+  "date": "2026-12-18",
+  "note": "Filing date, author and caption come from the FastDemocracy page (opened) and the TLO 'Filed Senate Bills' report (opened). The 90R text page (capitol.texas.gov/tlodocs/90R/billtext/html/SB00607I.htm) was blocked. The provisions are taken from the 89R SB 907 text, which has the same caption and author (https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00907I.htm, opened). Filed Dec 18, inside last week's window, but it isn't in ss_check.json."
+ },
+ {
+  "st": "TX",
+  "district": 9,
+  "name": "Taylor Rehmet",
+  "key": "wage",
+  "new": "Support",
+  "evidence": "Filed SJR 17 (Dec 1 2026), a constitutional amendment raising the Texas minimum wage to $14 in 2028, $17.50 in 2029 and $20 from 2030, then indexed to inflation every year.",
+  "url": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SJ00017I.htm",
+  "date": "2026-12-01",
+  "note": "Bill text opened; filing date from FastDemocracy (https://fastdemocracy.com/bill-search/tx/90/bills/TXB00085393/, opened). This is a missed item from before this week's window: the current cell cites only SB 253. SJR 17 goes past $15, so it is a direct match."
+ },
+ {
+  "st": "GA",
+  "district": 7,
+  "name": "Ruwa Romman",
+  "key": "datactr",
+  "new": "Support",
+  "evidence": "Told the Daily Signal she backs a data center moratorium 'because the legislature continues to fail to pass legislation to protect Georgia' from data centers 'raising our utility bills, massive water usage, and high-pitched noise pollution'. She said she and colleagues will file a moratorium bill and a repeal of data center tax breaks (Dec 26 2026).",
+  "url": "https://www.dailysignal.com/2026/12/26/georgia-lawmakers-weigh-data-center-rules-2027/",
+  "date": "2026-12-26",
+  "note": "Senator-elect for SD-7; takes office Jan 2027."
+ },
+ {
+  "st": "GA",
+  "district": 52,
+  "name": "Chuck Hufstetler",
+  "key": "utility",
+  "new": "Lean support",
+  "evidence": "Senate Finance chair said he will revive a consumer utility counsel proposal and reintroduce ratepayer protections: 'Right now, there's no transparency. The consumers don't have an advocate on their behalf' (Georgia Recorder, Dec 21 2026). He repeated to the Daily Signal (Dec 26) that he will file a bill for consumer advocates who 'represent residential ratepayers'. A planned accountability bill, not yet filed, and no fee caps or freezes, so Lean.",
+  "url": "https://georgiarecorder.com/2026/12/21/bottoms-reaffirms-pledge-to-pause-data-centers-as-georgia-advocates-press-for-action/",
+  "date": "2026-12-21",
+  "note": "His datactr cell stays Support. In the same article he said 'I don't support a moratorium', but he backs ending data center tax breaks 'on day one' and keeping data center power costs off residential customers. That fits the 'pay full costs' half of the measure."
+ },
+ {
+  "st": "GA",
+  "district": 56,
+  "name": "John Albers",
+  "key": "datactr",
+  "new": "Lean support",
+  "evidence": "Told the Daily Signal that data centers should 'return the subsidies already taken' and 'pay full commercial power rates and prove residential bills go down and not up', and that 'if a community says no, the answer is no' (Dec 27 2026). He earlier voted to engross SB 410, blocking stronger ratepayer amendments (Mar 2026), so it stays Lean.",
+  "url": "https://www.dailysignal.com/2026/12/26/georgia-lawmakers-weigh-data-center-rules-2027/",
+  "date": "2026-12-27",
+  "hedge": "Voted to engross SB 410 in March 2026, which blocked stronger ratepayer-protection amendments. After the election (Dec 27 2026) he called for data centers to pay full commercial power rates and return their subsidies (Daily Signal).",
+  "note": "Adds a hedge only; the stance doesn't change. The quote was added in the article's Dec 27 update."
  }
 ]
