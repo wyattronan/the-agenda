@@ -24,7 +24,7 @@ def build(d):
     return out
 
 
-ENACTED = {"sen": {"datactr"}, "gov": set()}   # already law; keep in sync with ENACTED in template.html
+ENACTED = {"sen": {"datactr", "priorauth"}, "gov": set()}   # already law; keep in sync with ENACTED in template.html
 
 
 def rank(d, camp):
