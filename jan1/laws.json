@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-31",
  "effective": "2027-01-01",
  "rules": "Top 10 per state by how many people a law affects and how much. Only state laws (or scheduled changes under existing state law) confirmed for Jan 1, 2027 by a source we read; federal rules that start the same day, like the Medicaid work requirements in the 2025 federal budget law, are left out unless a state law of its own carries them out. Lists are never padded: some states have fewer than 10.",
  "states": {
@@ -2234,6 +2234,27 @@
     "src": "WRIC ABC 8News"
    },
    {
+    "t": "Reproductive freedom in state constitution",
+    "d": "Adds a right to reproductive freedom to the Virginia constitution. A legal challenge to the amendment is pending.",
+    "bill": "Constitutional amendment (voters approved Nov. 2026)",
+    "u": "https://www.vpm.org/news/2026-12-29/virginia-constitution-new-laws-marriage-healthcare-reproductive-rights-drivers-licenses-data-centers/",
+    "src": "VPM News"
+   },
+   {
+    "t": "Voting rights restored after prison",
+    "d": "People convicted of felonies automatically get their voting rights back when they are released from incarceration.",
+    "bill": "Constitutional amendment (voters approved Nov. 2026)",
+    "u": "https://www.vpm.org/news/2026-12-29/virginia-constitution-new-laws-marriage-healthcare-reproductive-rights-drivers-licenses-data-centers/",
+    "src": "VPM News"
+   },
+   {
+    "t": "Marriage equality in state constitution",
+    "d": "Puts marriage equality into the Virginia constitution.",
+    "bill": "Constitutional amendment (voters approved Nov. 2026)",
+    "u": "https://www.vpm.org/news/2026-12-29/virginia-constitution-new-laws-marriage-healthcare-reproductive-rights-drivers-licenses-data-centers/",
+    "src": "VPM News"
+   },
+   {
     "t": "Farmworkers get the minimum wage",
     "d": "Most farm laborers lose their exemption from the Virginia Minimum Wage Act and must be paid at least the state minimum.",
     "bill": "HB 20 / SB 121",
@@ -2274,27 +2295,6 @@
     "bill": "HB 1270 (Ch. 1094)",
     "u": "https://lis.blob.core.windows.net/files/1225317.HTML",
     "src": "Virginia Legislative Information System"
-   },
-   {
-    "t": "PTSD workers' comp for police, firefighters",
-    "d": "Police officers and firefighters can claim workers' compensation for PTSD from listed traumatic events even without an accompanying physical injury.",
-    "bill": "HB 1313",
-    "u": "https://www.recordinglaw.com/us-laws/new-laws/virginia-new-laws/",
-    "src": "RecordingLaw (tracker citing Virginia LIS)"
-   },
-   {
-    "t": "Easier tenant repair complaints",
-    "d": "Tenants no longer have to pay back rent before filing a tenant's assertion over repairs, but must pay ongoing rent into court escrow.",
-    "bill": "HB 848",
-    "u": "https://www.recordinglaw.com/us-laws/new-laws/virginia-new-laws/",
-    "src": "RecordingLaw (tracker citing Virginia LIS)"
-   },
-   {
-    "t": "Later deadlines for mailed absentee ballots",
-    "d": "Postmarked absentee ballots count if received by 5 p.m. on the third day after the election, with later deadlines for ballot cures and provisional-ballot ID.",
-    "bill": "HB 82 / SB 58",
-    "u": "https://www.recordinglaw.com/us-laws/new-laws/virginia-new-laws/",
-    "src": "RecordingLaw (tracker citing Virginia LIS)"
    }
   ],
   "VT": [
