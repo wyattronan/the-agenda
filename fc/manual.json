@@ -6418,5 +6418,32 @@
   "hedge_url": "https://www.bostonglobe.com/2026/06/18/metro/ri-bill-trump-school-voucher-program/",
   "why": "Daily run, Jan 1 2027: Unclear → Lean oppose. Backing the opt-in cuts against the measure (Shapiro, Lamont, Sherrill, Healey precedent). A Lean because it's words, not an action, about a federal tax credit rather than a state voucher law, and it reverses her June position. She pitched it as money for tutoring, special education and after-school programs.",
   "note": "B101/iHeart Providence, Dec 31, 2026 (opened): statement released overnight, 'Rhode Island's students deserve all the resources available to them.' WPRI headline, same story: 'Gov-elect Foulkes says RI should opt-into school choice tax credit program' (page wouldn't open). State law requires both the General Assembly and the governor to approve joining."
+ },
+ {
+  "who": "Peggy Flanagan",
+  "key": "iran",
+  "new_stance": "Support",
+  "evidence": "After the Jan 1, 2027 strikes on Iran, wrote that Congress has hard power over the president 'for a reason, now we must use it'; earlier said she won't vote for more Iran war funding (Oct 2026).",
+  "url": "https://www.yahoo.com/news/politics/articles/old-war-congress-trump-israel-033625900.html",
+  "why": "Daily run, Jan 2 2027: Lean support → Support. The cell was a Lean because she had no stance on Congress's war powers; this self-started post says Congress must use its power over the president to stop the war, on top of her pledge to deny funding.",
+  "note": "USA TODAY via Yahoo, Jan 2, 2027 (opened): 'Congress has hard power over the President for a reason, now we must use it. No more endless wars.' The post itself wasn't opened, and she didn't name a specific resolution. Earlier: https://www.newsfromthestates.com/node/436851"
+ },
+ {
+  "who": "Troy Jackson",
+  "key": "iran",
+  "new_stance": "Lean support",
+  "evidence": "After the Jan 1, 2027 strikes said Americans are 'sick and tired of endless wars' and that he'd push to reassert Congress's authority over war; in Oct 2026 faulted Collins for not stopping the Iran war.",
+  "url": "https://www.yahoo.com/news/politics/articles/old-war-congress-trump-israel-033625900.html",
+  "why": "Daily run, Jan 2 2027: stays Lean support; evidence only. The commitment on congressional authority is the reporter's paraphrase, and no war powers vote is named.",
+  "note": "USA TODAY via Yahoo, Jan 2, 2027 (opened)."
+ },
+ {
+  "who": "Deb Haaland",
+  "key": "datactr",
+  "new_stance": "Support",
+  "evidence": "Signed Executive Order 2027-001 on her first day, pausing new data centers over 20 MW until standards become law: families 'shouldn't foot the bill for a tech company's power' (Jan 1, 2027).",
+  "url": "https://www.governor.state.nm.us/newsroom/governor-haaland-signs-executive-order-placing-a-moratorium-on-large-scale-data-centers",
+  "why": "Daily run, Jan 2 2027: stance unchanged (Support); evidence updated from her Nov 6 pledge to the signed order.",
+  "note": "Governor's release, Jan 1, 2027 (opened). Permits already granted, applications already complete and incentives already awarded aren't paused; the Albuquerque Journal (Jan 1, 2027) says Project Jupiter is exempt. The order ends when she signs legislation setting standards."
  }
 ]

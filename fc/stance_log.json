@@ -1337,7 +1337,7 @@
  "sen:Flanagan|heg": ["Unclear", null],
  "sen:Flanagan|ice": ["Support", null],
  "sen:Flanagan|imm": ["Support", null],
- "sen:Flanagan|iran": ["Lean support", null],
+ "sen:Flanagan|iran": ["Support", "2027-01-02"],
  "sen:Flanagan|isr": ["Support", null],
  "sen:Flanagan|ivf": ["Support", null],
  "sen:Flanagan|m4a": ["Support", null],
